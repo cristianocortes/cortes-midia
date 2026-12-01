@@ -42,7 +42,7 @@ Candidatos levantados em 01/12/2026 (código · preço no site · nº de fotos):
 - ~260 mil: 179903 casa c/ piscina 906 m² Parada Ideal R$ 260.000 (foi o Reel de maior alcance em 29/11 — repetir a partir de 06/12) ·
   169476 duplex Bananal R$ 249.999 (35 fotos) · 52586 Caneca Fina R$ 230.000 (22)
 - ~300–380 mil: 154218 Cotia R$ 348.000 (37 fotos) · 177730 condomínio Limoeiro R$ 348.000 (título fala 360 mil, confirmar) ·
-  174569 casa moderna Centro R$ 360.000 (15) · 175730 casa nova Cotia R$ 369.000 (10) · 175672 Cotia R$ 325.000 (13) ·
+  174569 casa moderna Centro R$ 360.000 (15) · 175672 Cotia R$ 325.000 (13) ·
   49479 Jd. Guapimirim R$ 300.000 (25, não aceita financiamento) · 159731 Quinta Mariana R$ 300.000 (10) · 180765 duas casas Quinta Mariana R$ 380.000
 - ~400–500 mil: 49323 Jd. Guapimirim R$ 450.000 (30, não aceita financiamento) · 49325 casa moderna Cotia R$ 459.000 (25) ·
   116563 Santo Aleixo/Magé R$ 399.000 (36) · 151311 Magé 4 suítes R$ 400.000 (28) · 179222 Búzios condomínio R$ 449.000
@@ -51,6 +51,7 @@ Candidatos levantados em 01/12/2026 (código · preço no site · nº de fotos):
 Imóveis com essa logo (ex.: 49323, 174569, 177730, 52586) ficam de fora até ter fotos originais sem logo.
 Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 foto 03, 175730 foto 01 — não usar).
 
-## Fatos confirmados pelo Cristiano (valem mais que o site)
+## Fatos confirmados pelo Cristiano
+- **175730 (casa nova Cotia R$ 369.000) foi VENDIDA (01/12/2026)** — não postar, mesmo que ainda apareça no site. (valem mais que o site)
 - Barreira (174998): o rio fica **nos fundos** do terreno (não "dentro"/"cortando").
 - Casa Bananal (169955): R$ 849.000, aberto a propostas, documentação OK.

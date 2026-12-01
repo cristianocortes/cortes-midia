@@ -39,13 +39,7 @@
    "codigo": "175672",
    "imovel": "Casa Cotia já alugada R$ 325.000",
    "ultimo_post": "2026-12-05",
-   "observacao": "carrossel IG + TT 12h (prévia enviada, aguardando OK)"
-  },
-  {
-   "codigo": "175730",
-   "imovel": "Casa nova Cotia R$ 369.000",
-   "ultimo_post": "2026-12-05",
-   "observacao": "vídeo IG 19h + TT 20h30 (prévia enviada, aguardando OK)"
+   "observacao": "VÍDEO IG 19h + TT 20h30 em 05/12 (trocado de carrossel para vídeo após 175730 ser vendido; aguardando OK)"
   }
  ],
  "testes_horario": [
@@ -131,5 +125,12 @@
  ],
  "aprendizados": [
   "Semana até 30/11: Reel descritivo 'Refúgio/casa de campo 906 m²' às 12h11 = 829 de alcance (melhor). Gancho 'Quanto você acha que custa?' às 11h30 = 87 de alcance e 3,8 s de retenção (pior). TikTok ainda sem tração."
+ ],
+ "vendidos": [
+  {
+   "codigo": "175730",
+   "imovel": "Casa nova Cotia R$ 369.000",
+   "informado": "2026-12-01"
+  }
  ]
 }
