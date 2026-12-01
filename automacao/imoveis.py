@@ -1,0 +1,47 @@
+"""Lista e baixa imoveis A VENDA do site imobiliariacortes.com.br
+Uso:
+  python3 imoveis.py listar > lista.json          # todos os imoveis a venda (codigo, url, titulo, preco, bairro)
+  python3 imoveis.py baixar URL_OU_CODIGO pasta    # baixa todas as fotos em resolucao maxima + info.json
+"""
+import sys, re, json, html, os, subprocess, urllib.parse
+BASE='https://www.imobiliariacortes.com.br'
+def get(url):
+    return subprocess.run(['curl','-sL','--max-time','60',url],capture_output=True).stdout.decode('utf-8','ignore')
+def listar():
+    vistos={}; pag=1
+    while pag<40:
+        url=BASE+'/imoveis-a-venda-para-comprar'+('' if pag==1 else f'?pagina={pag}')
+        t=get(url)
+        links=re.findall(r'href="(/imovel/[^"]+?/(\d+)\?compra)"',t)
+        novos=[l for l in links if l[1] not in vistos]
+        if not novos: break
+        for href,cod in novos:
+            vistos[cod]={'codigo':cod,'url':BASE+href}
+        pag+=1
+    return list(vistos.values())
+def texto(t):
+    d=re.sub(r'<script.*?</script>|<style.*?</style>','',t,flags=re.S); d=re.sub('<[^>]+>','\n',d); d=html.unescape(d)
+    return '\n'.join(l.strip() for l in d.split('\n') if l.strip())
+def baixar(alvo,pasta):
+    if alvo.isdigit():
+        lst=listar(); alvo=[x['url'] for x in lst if x['codigo']==alvo][0]
+    os.makedirs(pasta+'/orig',exist_ok=True)
+    t=get(alvo)
+    if '?compra' not in alvo: raise SystemExit('So imoveis A VENDA (?compra)')
+    fotos=[]; 
+    for p in re.findall(r'(picture/image/\d+/[a-f0-9]+\.(?:jpg|jpeg|png|webp))',t):
+        if p not in fotos: fotos.append(p)
+    for i,p in enumerate(fotos):
+        dst=f'{pasta}/orig/{i+1:02d}.jpg'
+        if not os.path.exists(dst): subprocess.run(['curl','-sL','--max-time','120','-o',dst,'https://cdn.vivalisto.com.br/uploads/'+p])
+    tx=texto(t)
+    preco=re.findall(r'R\$ ?[\d\.]+(?:,\d{2})?',tx)
+    i=tx.find('Código do Imóvel'); j=tx.find('Anterior\nPróximo\nAnterior\nPróximo')
+    desc=tx[j:i+40] if j>=0 and i>j else tx[max(0,i-4000):i+40]
+    cod=re.search(r'/(\d+)\?compra',alvo).group(1)
+    info={'codigo':cod,'url':alvo,'precos_encontrados':list(dict.fromkeys(preco)),'descricao':desc,'n_fotos':len(fotos)}
+    json.dump(info,open(pasta+'/info.json','w'),ensure_ascii=False,indent=1)
+    print(json.dumps({k:v for k,v in info.items() if k!='descricao'},ensure_ascii=False))
+if __name__=='__main__':
+    if sys.argv[1]=='listar': print(json.dumps(listar(),ensure_ascii=False,indent=1))
+    else: baixar(sys.argv[2],sys.argv[3])
