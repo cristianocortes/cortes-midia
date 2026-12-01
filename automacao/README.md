@@ -13,9 +13,9 @@ Regras de marca, contato, legendas e vídeo: skill **anuncio-imovel-cortes** (se
 | `video.py config.json` | Reel/TikTok 9:16 1080x1920 com pan/Ken Burns, gancho, legendas por cena, tela final e música original |
 | `musica.py saida.wav seg estilo seed` | trilha original (tropical, lofi, house, cinematic), termina com fade de 5 s |
 
-Hospedagem da mídia para o Buffer: commitar em uma branch órfã por dia `midia-AAAA-MM-DD` deste repositório
-(público) e usar `https://raw.githubusercontent.com/cristianocortes/cortes-midia/<branch>/<arquivo>`.
-Arquivo < 95 MB. Apagar branches de mídia cujos posts já saíram há mais de 3 dias (limpeza).
+Hospedagem da mídia para o Buffer: commitar na branch `midia-diaria` deste repositório (público), na pasta
+`midia/AAAA-MM-DD/<codigo>/`, e usar `https://raw.githubusercontent.com/cristianocortes/cortes-midia/midia-diaria/<caminho>`.
+Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mais de 3 dias.
 
 ## Estratégia (revisar semanalmente com as métricas)
 - **Ritmo:** 2 posts por dia em cada canal. Base 12h e 19h (Brasília). Um dos dois horários é "de teste" e varia
