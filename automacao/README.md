@@ -51,7 +51,7 @@ Candidatos levantados em 01/12/2026 (código · preço no site · nº de fotos):
 Imóveis com essa logo (ex.: 49323, 174569, 177730, 52586) ficam de fora até ter fotos originais sem logo.
 Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 foto 03, 175730 foto 01 — não usar).
 
-## Fatos confirmados pelo Cristiano
-- **175730 (casa nova Cotia R$ 369.000) foi VENDIDA (01/12/2026)** — não postar, mesmo que ainda apareça no site. (valem mais que o site)
+## Fatos confirmados pelo Cristiano (valem mais que o site)
+- **175730 (casa nova Cotia R$ 369.000) foi VENDIDA (01/12/2026)** — não postar, mesmo que ainda apareça no site.
 - Barreira (174998): o rio fica **nos fundos** do terreno (não "dentro"/"cortando").
 - Casa Bananal (169955): R$ 849.000, aberto a propostas, documentação OK.
