@@ -1,11 +1,110 @@
 {
  "posts": [
-  {"codigo":"178863","imovel":"Sítio Limoeiro","ultimo_post":"2026-12-01","observacao":"muito repetido na semana de 30/11; segurar até 08/12 (quanto custa 03/12 e imagina 06/12 ainda agendados)"},
-  {"codigo":"169955","imovel":"Casa alto padrão Bananal","ultimo_post":"2026-12-01"},
-  {"codigo":"178503","imovel":"Casa nova Cotia","ultimo_post":"2026-12-04","observacao":"POV 01/12, quanto custa 02/12, cinematográfico 04/12"},
-  {"codigo":"174998","imovel":"Propriedade Barreira (rio nos fundos)","ultimo_post":"2026-12-03","observacao":"IG carrossel + TT vídeo 03/12 12h"}
+  {
+   "codigo": "178863",
+   "imovel": "Sítio Limoeiro",
+   "ultimo_post": "2026-12-01",
+   "observacao": "muito repetido na semana de 30/11; segurar até 08/12 (quanto custa 03/12 e imagina 06/12 ainda agendados)"
+  },
+  {
+   "codigo": "169955",
+   "imovel": "Casa alto padrão Bananal",
+   "ultimo_post": "2026-12-01"
+  },
+  {
+   "codigo": "178503",
+   "imovel": "Casa nova Cotia",
+   "ultimo_post": "2026-12-04",
+   "observacao": "POV 01/12, quanto custa 02/12, cinematográfico 04/12"
+  },
+  {
+   "codigo": "174998",
+   "imovel": "Propriedade Barreira (rio nos fundos)",
+   "ultimo_post": "2026-12-03",
+   "observacao": "IG carrossel + TT vídeo 03/12 12h"
+  }
  ],
- "testes_horario": [],
+ "testes_horario": [
+  {
+   "data": "2026-12-01",
+   "fonte": "checklist da noite 19h40; métricas Buffer atualizadas ~12h19 (IG) / 10h19 (TT) — números parciais, rever amanhã",
+   "media_7d_ig": {
+    "posts": 5,
+    "alcance_por_post": 224,
+    "curtidas_por_post": 4.2,
+    "comentarios": 7,
+    "salvamentos": 1,
+    "compartilhamentos": 2,
+    "retencao_media_s": 9.5
+   },
+   "resultados": [
+    {
+     "hora": "07:30",
+     "canal": "IG",
+     "formato": "carrossel",
+     "imovel": "Sítio Limoeiro",
+     "alcance": 30,
+     "curtidas": 1,
+     "comentarios": 0,
+     "salvamentos": 0,
+     "compart": 0
+    },
+    {
+     "hora": "07:30",
+     "canal": "TT",
+     "formato": "carrossel",
+     "imovel": "Sítio Limoeiro",
+     "views": 24,
+     "curtidas": 0,
+     "retencao_s": 10.3
+    },
+    {
+     "hora": "09:30",
+     "canal": "IG",
+     "formato": "reel",
+     "gancho": "E se essa fosse a vista da sua casa?",
+     "imovel": "Bananal",
+     "alcance": 24,
+     "curtidas": 1,
+     "compart": 2,
+     "retencao_s": 16.3,
+     "obs": "melhor retenção da semana, alcance baixo"
+    },
+    {
+     "hora": "12:30",
+     "canal": "IG+TT",
+     "formato": "reel/vídeo",
+     "gancho": "POV estacionando",
+     "imovel": "Cotia",
+     "alcance": "sem métrica ainda"
+    },
+    {
+     "hora": "18:00",
+     "canal": "FB",
+     "formato": "vídeo",
+     "imovel": "Sítio Limoeiro",
+     "alcance": 0,
+     "obs": "1º post da página no Buffer"
+    },
+    {
+     "hora": "19:00",
+     "canal": "TT",
+     "formato": "vídeo",
+     "gancho": "E se essa fosse a vista",
+     "imovel": "Bananal",
+     "views": "sem métrica ainda"
+    },
+    {
+     "hora": "20:00",
+     "canal": "IG+TT",
+     "formato": "reel/vídeo",
+     "imovel": "Sítio Limoeiro",
+     "alcance": "agendado, sai após o checklist"
+    }
+   ],
+   "conclusao_parcial": "Horários da manhã (07:30 e 09:30) ficaram bem abaixo da média de 7 dias (~224 de alcance/post no IG, puxada pelo Reel de 29/11 12h11 com 872). 09:30 segurou atenção (16 s) mas teve pouco alcance. Manter base 12h/19h e conferir 12:30/19:00/20:00 amanhã."
+  }
+ ],
  "aprendizados": [
   "Semana até 30/11: Reel descritivo 'Refúgio/casa de campo 906 m²' às 12h11 = 829 de alcance (melhor). Gancho 'Quanto você acha que custa?' às 11h30 = 87 de alcance e 3,8 s de retenção (pior). TikTok ainda sem tração."
  ]
