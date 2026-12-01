@@ -47,6 +47,10 @@ Candidatos levantados em 01/12/2026 (código · preço no site · nº de fotos):
 - ~400–500 mil: 49323 Jd. Guapimirim R$ 450.000 (30, não aceita financiamento) · 49325 casa moderna Cotia R$ 459.000 (25) ·
   116563 Santo Aleixo/Magé R$ 399.000 (36) · 151311 Magé 4 suítes R$ 400.000 (28) · 179222 Búzios condomínio R$ 449.000
 
+**Logo nova (ícone de prédios + texto "Imobiliária Côrtes")**: `remover_logo.py` NÃO limpa (deixa manchas), nem com `--auto`.
+Imóveis com essa logo (ex.: 49323, 174569, 177730, 52586) ficam de fora até ter fotos originais sem logo.
+Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 foto 03, 175730 foto 01 — não usar).
+
 ## Fatos confirmados pelo Cristiano (valem mais que o site)
 - Barreira (174998): o rio fica **nos fundos** do terreno (não "dentro"/"cortando").
 - Casa Bananal (169955): R$ 849.000, aberto a propostas, documentação OK.
