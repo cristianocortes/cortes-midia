@@ -133,7 +133,8 @@
   "Semana até 30/11: Reel descritivo 'Refúgio/casa de campo 906 m²' às 12h11 = 829 de alcance (melhor). Gancho 'Quanto você acha que custa?' às 11h30 = 87 de alcance e 3,8 s de retenção (pior). TikTok ainda sem tração.",
   "01/12: logo do SKILL (base64) está corrompida; logo boa recortada do card final aprovado (casa-cotia-178503 V1) -> automacao/logo_cortes.png (PNG transparente); montagem de 3 versões com takes reais: automacao/montar_takes.py. Vídeos enviados por WhatsApp chegam 576x1024 e já estabilizados pelo celular: entregar 1080x1920 e pedir originais para 4K.",
   "02/12: logo nova (prédios) também em 116563, 151311, 159731, 49479, 131304, 49230, 113292, 105466, 88451, 54963 (remover_logo não limpa). 49325 ficou com manchas e tem reflexo do fotógrafo na foto 08. 171047 só tem fotos 1400 px. 180765 e 179222 sumiram do site (0 fotos). Sem logo e boas: 176046, 175672, 178503, 154218. Site mostra 178503 a R$ 448.000 (stories falam 449.000).",
-  "02/12: logo nova (predios) NAO sai com inpainting (borra); solucao adotada: video_cheio.py com recorte lateral 9:16 (zoom>=1.15 cobre <=36,7% da largura; a marca comeca em 38,6%), lado escolhido foto a foto olhando os recortes. Com isso voltam ao rodizio os imoveis com logo nova. imoveis.py corrigido: fotos .webp com hash maiusculo (imoveis novos 178xxx-180xxx) e preco_meta. Fotos descartadas por pessoa: 111342 foto 01, 63087 fotos 05 e 15; geladeira com marca de cerveja: 180138 foto 23; piscina verde: 180356 foto 16, 102362 foto 13."
+  "02/12: logo nova (predios) NAO sai com inpainting (borra); solucao adotada: video_cheio.py com recorte lateral 9:16 (zoom>=1.15 cobre <=36,7% da largura; a marca comeca em 38,6%), lado escolhido foto a foto olhando os recortes. Com isso voltam ao rodizio os imoveis com logo nova. imoveis.py corrigido: fotos .webp com hash maiusculo (imoveis novos 178xxx-180xxx) e preco_meta. Fotos descartadas por pessoa: 111342 foto 01, 63087 fotos 05 e 15; geladeira com marca de cerveja: 180138 foto 23; piscina verde: 180356 foto 16, 102362 foto 13.",
+  "02/12: Cristiano apagou 57039, 113115, 111342, 81836, 63087, 133838 (horríveis). Aprovou o estilo do vídeo 49230. Carrossel: só fotos mais atraentes, sem logo. Removido slide do banheiro do carrossel 169476."
  ],
  "vendidos": [
   {
@@ -170,7 +171,8 @@
    "ultimo": {
     "FB": "2026-12-03"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "post apagado pelo Cristiano em 02/12 (ruim); só voltar com fotos muito boas"
   },
   "113041": {
    "ultimo": {
@@ -182,13 +184,15 @@
    "ultimo": {
     "FB": "2026-12-03"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "post apagado pelo Cristiano em 02/12 (ruim); só voltar com fotos muito boas"
   },
   "133838": {
    "ultimo": {
     "TT": "2026-12-03"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "post apagado pelo Cristiano em 02/12 (ruim); só voltar com fotos muito boas"
   },
   "154218": {
    "ultimo": {
@@ -362,19 +366,22 @@
    "ultimo": {
     "FB": "2026-12-03"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "post apagado pelo Cristiano em 02/12 (ruim); só voltar com fotos muito boas"
   },
   "63087": {
    "ultimo": {
     "FB": "2026-12-04"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "post apagado pelo Cristiano em 02/12 (ruim); só voltar com fotos muito boas"
   },
   "81836": {
    "ultimo": {
     "FB": "2026-12-04"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "post apagado pelo Cristiano em 02/12 (ruim); só voltar com fotos muito boas"
   },
   "85595": {
    "ultimo": {
@@ -417,5 +424,72 @@
    "22": "2026-12-04 20:30 FB video 179964",
    "23": "2026-12-04 21:00 TT video 173761"
   }
+ },
+ "estilo_referencia": {
+  "codigo": "49230",
+  "arquivo": "midia/2026-12-02/49230/49230_video_v2.mp4",
+  "config": {
+   "fotos": [
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/02.jpg",
+     "lado": "esq"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/05.jpg",
+     "lado": "dir",
+     "texto": "Piscina"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/06.jpg",
+     "lado": "dir",
+     "texto": "6 lagos com peixes"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/16.jpg",
+     "lado": "dir",
+     "texto": "Espaço gourmet"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/22.jpg",
+     "lado": "esq",
+     "texto": "Casa sede de 220 m²"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/03.jpg",
+     "lado": "esq",
+     "texto": "Nascentes naturais"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/14.jpg",
+     "lado": "dir",
+     "texto": "Casa de caseiro"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/19.jpg",
+     "lado": "dir",
+     "texto": "Muito lazer"
+    },
+    {
+     "arquivo": "/tmp/claude-0/-home-claude-cortes-midia/d3dfb978-a80e-50c3-bd22-49364f78199a/scratchpad/w/49230/orig/27.jpg",
+     "lado": "esq",
+     "texto": "Mata nativa em volta"
+    }
+   ],
+   "gancho": "6 lagos, piscina\ne nascentes",
+   "gancho_sub": "Sítio perto do centro de Guapimirim",
+   "final": {
+    "titulo": "Sítio · 272.000 m²",
+    "local": "Centro · Guapimirim-RJ",
+    "preco": "R$ 2.290.000",
+    "extra": "Documentação OK"
+   },
+   "estilo": "cinematic",
+   "seed": 61,
+   "seg_por_foto": 2.6,
+   "preset": "veryfast",
+   "crf": 19,
+   "saida": "49230_video_v2.mp4"
+  },
+  "obs": "Cristiano: \"ficou muito bom, quero sempre nesses estilos\""
  }
 }

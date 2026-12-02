@@ -17,6 +17,17 @@ Hospedagem da mídia para o Buffer: commitar na branch `midia-diaria` deste repo
 `midia/AAAA-MM-DD/<codigo>/`, e usar `https://raw.githubusercontent.com/cristianocortes/cortes-midia/midia-diaria/<caminho>`.
 Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mais de 3 dias.
 
+## ESTILO APROVADO PELO CRISTIANO (02/12/2026) — seguir SEMPRE
+- Modelo de referência: vídeo do Sítio 6 lagos (cód. 49230, midia/2026-12-02/49230/49230_video_v2.mp4, config em
+  historico.json → "estilo_referencia"). Vídeo 9:16 tela cheia, com música (video_cheio.py), gancho curto na 1ª cena,
+  1 legenda curta por cena e TELA FINAL com preço, extra (ex.: Documentação OK), WhatsApp e CRECI.
+- Prefira VÍDEO. Se for post de fotos (carrossel "passar pro lado"): sem logo da imobiliária sobre as fotos e SÓ as fotos
+  mais bonitas/atraentes (fachada, piscina, lagos, vista, área gourmet, jardim, varanda, sala bonita). NUNCA banheiro,
+  área de serviço, corredor, cômodo vazio sem graça, quarto bagunçado, foto escura/sem atrativo. Na dúvida, menos fotos (6-8).
+- Nenhuma logomarca sobre as fotos (nem a do site no meio, nem a nossa no canto). Logo só na tela final.
+- Cristiano apagou em 02/12 os posts de 57039, 113115, 111342, 81836, 63087, 133838 ("ficaram horríveis"): fotos internas
+  fracas, casas simples. Escolher imóveis e cenas com apelo visual forte.
+
 ## Ritmo diário (pedido do Cristiano em 02/12/2026 — prioridade sobre as regras antigas abaixo)
 15 posts de imóveis por dia, 15 IMÓVEIS DIFERENTES:
 - **Instagram:** 5 imóveis/dia misturando formatos (máx. 1-2 Stories): padrão 1 Story + 3 Reels + 1 carrossel 4:5.
