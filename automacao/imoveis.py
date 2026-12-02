@@ -29,17 +29,24 @@ def baixar(alvo,pasta):
     t=get(alvo)
     if '?compra' not in alvo: raise SystemExit('So imoveis A VENDA (?compra)')
     fotos=[]; 
-    for p in re.findall(r'(picture/image/\d+/[a-f0-9]+\.(?:jpg|jpeg|png|webp))',t):
+    for p in re.findall(r'(picture/image/\d+/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp))',t):
         if p not in fotos: fotos.append(p)
     for i,p in enumerate(fotos):
         dst=f'{pasta}/orig/{i+1:02d}.jpg'
-        if not os.path.exists(dst): subprocess.run(['curl','-sL','--max-time','120','-o',dst,'https://cdn.vivalisto.com.br/uploads/'+p])
+        if not os.path.exists(dst):
+            subprocess.run(['curl','-sL','--max-time','120','-o',dst,'https://cdn.vivalisto.com.br/uploads/'+p])
+            if not p.endswith(('.jpg','.jpeg')):  # webp/png -> jpg de verdade
+                try:
+                    from PIL import Image
+                    Image.open(dst).convert('RGB').save(dst,quality=95)
+                except Exception as e: print('falha convertendo',dst,e)
     tx=texto(t)
     preco=re.findall(r'R\$ ?[\d\.]+(?:,\d{2})?',tx)
     i=tx.find('Código do Imóvel'); j=tx.find('Anterior\nPróximo\nAnterior\nPróximo')
     desc=tx[j:i+40] if j>=0 and i>j else tx[max(0,i-4000):i+40]
     cod=re.search(r'/(\d+)\?compra',alvo).group(1)
-    info={'codigo':cod,'url':alvo,'precos_encontrados':list(dict.fromkeys(preco)),'descricao':desc,'n_fotos':len(fotos)}
+    mp=re.search(r'itemprop="price" content="(\d+)"',t)
+    info={'codigo':cod,'url':alvo,'preco_meta':int(mp.group(1)) if mp else None,'precos_encontrados':list(dict.fromkeys(preco)),'descricao':desc,'n_fotos':len(fotos)}
     json.dump(info,open(pasta+'/info.json','w'),ensure_ascii=False,indent=1)
     print(json.dumps({k:v for k,v in info.items() if k!='descricao'},ensure_ascii=False))
 if __name__=='__main__':

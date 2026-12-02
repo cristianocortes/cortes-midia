@@ -132,7 +132,8 @@
  "aprendizados": [
   "Semana até 30/11: Reel descritivo 'Refúgio/casa de campo 906 m²' às 12h11 = 829 de alcance (melhor). Gancho 'Quanto você acha que custa?' às 11h30 = 87 de alcance e 3,8 s de retenção (pior). TikTok ainda sem tração.",
   "01/12: logo do SKILL (base64) está corrompida; logo boa recortada do card final aprovado (casa-cotia-178503 V1) -> automacao/logo_cortes.png (PNG transparente); montagem de 3 versões com takes reais: automacao/montar_takes.py. Vídeos enviados por WhatsApp chegam 576x1024 e já estabilizados pelo celular: entregar 1080x1920 e pedir originais para 4K.",
-  "02/12: logo nova (prédios) também em 116563, 151311, 159731, 49479, 131304, 49230, 113292, 105466, 88451, 54963 (remover_logo não limpa). 49325 ficou com manchas e tem reflexo do fotógrafo na foto 08. 171047 só tem fotos 1400 px. 180765 e 179222 sumiram do site (0 fotos). Sem logo e boas: 176046, 175672, 178503, 154218. Site mostra 178503 a R$ 448.000 (stories falam 449.000)."
+  "02/12: logo nova (prédios) também em 116563, 151311, 159731, 49479, 131304, 49230, 113292, 105466, 88451, 54963 (remover_logo não limpa). 49325 ficou com manchas e tem reflexo do fotógrafo na foto 08. 171047 só tem fotos 1400 px. 180765 e 179222 sumiram do site (0 fotos). Sem logo e boas: 176046, 175672, 178503, 154218. Site mostra 178503 a R$ 448.000 (stories falam 449.000).",
+  "02/12: logo nova (predios) NAO sai com inpainting (borra); solucao adotada: video_cheio.py com recorte lateral 9:16 (zoom>=1.15 cobre <=36,7% da largura; a marca comeca em 38,6%), lado escolhido foto a foto olhando os recortes. Com isso voltam ao rodizio os imoveis com logo nova. imoveis.py corrigido: fotos .webp com hash maiusculo (imoveis novos 178xxx-180xxx) e preco_meta. Fotos descartadas por pessoa: 111342 foto 01, 63087 fotos 05 e 15; geladeira com marca de cerveja: 180138 foto 23; piscina verde: 180356 foto 16, 102362 foto 13."
  ],
  "vendidos": [
   {
@@ -151,5 +152,270 @@
   "obs": "Cristiano mandou tirar o Limoeiro 'POV: a chave do sítio' de 02/12 (IG 07h e TT 20h): voltou para rascunho. Alguma outra rotina reagendou o de IG uma vez; não reagendar.",
   "03/12 (novos)": "IG Reel 176046 10h; FB vídeo 176046 18h; FB ofertas até 450 mil 20h30",
   "04/12 (novos)": "FB dica financiamento 08h30; FB carrossel 176046 15h"
+ },
+ "rodizio": {
+  "102362": {
+   "ultimo": {
+    "IG": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "109838": {
+   "ultimo": {
+    "TT": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "111342": {
+   "ultimo": {
+    "FB": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "113041": {
+   "ultimo": {
+    "IG": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "113115": {
+   "ultimo": {
+    "FB": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "133838": {
+   "ultimo": {
+    "TT": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "154218": {
+   "ultimo": {
+    "IG": "2026-12-16",
+    "TT": "2026-12-16",
+    "FB": "2026-12-16"
+   },
+   "desempenho": {}
+  },
+  "163648": {
+   "ultimo": {
+    "IG": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "168819": {
+   "ultimo": {
+    "TT": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "169476": {
+   "ultimo": {
+    "IG": "2026-12-04",
+    "TT": "2026-12-04",
+    "FB": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "169549": {
+   "ultimo": {
+    "IG": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "169955": {
+   "ultimo": {
+    "IG": "2026-12-04",
+    "TT": "2026-12-01",
+    "FB": "2026-12-01"
+   },
+   "desempenho": {
+    "IG_0112": {
+     "alcance": 48,
+     "compart": 4,
+     "ret_s": 14.35,
+     "eng": 10.42
+    },
+    "TT_0112": {
+     "views": 113,
+     "eng": 7.96
+    }
+   }
+  },
+  "171052": {
+   "ultimo": {
+    "TT": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "173761": {
+   "ultimo": {
+    "TT": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "174998": {
+   "ultimo": {
+    "IG": "2026-12-02",
+    "TT": "2026-12-03",
+    "FB": "2026-12-02"
+   },
+   "desempenho": {}
+  },
+  "175672": {
+   "ultimo": {
+    "IG": "2026-12-05",
+    "TT": "2026-12-05",
+    "FB": "2026-12-05"
+   },
+   "desempenho": {}
+  },
+  "175730": {
+   "obs": "VENDIDO 01/12: fora do rodizio"
+  },
+  "176046": {
+   "ultimo": {
+    "IG": "2026-12-03",
+    "FB": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "178503": {
+   "ultimo": {
+    "IG": "2026-12-04",
+    "TT": "2026-12-04",
+    "FB": "2026-12-07"
+   },
+   "desempenho": {
+    "IG_0112": {
+     "alcance": 128,
+     "compart": 2,
+     "salv": 1,
+     "eng": 4.69
+    },
+    "TT_0112": {
+     "views": 178,
+     "eng": 3.37
+    }
+   }
+  },
+  "178683": {
+   "ultimo": {
+    "TT": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "178863": {
+   "ultimo": {
+    "IG": "2026-12-02",
+    "TT": "2026-12-01",
+    "FB": "2026-12-01"
+   },
+   "desempenho": {},
+   "obs": "RETIRADO pelo Cristiano em 02/12: nao postar"
+  },
+  "179346": {
+   "ultimo": {
+    "IG": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "179903": {
+   "ultimo": {
+    "IG": "2026-11-29",
+    "FB": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "179905": {
+   "ultimo": {
+    "IG": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "179964": {
+   "ultimo": {
+    "FB": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "180138": {
+   "ultimo": {
+    "FB": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "180356": {
+   "ultimo": {
+    "FB": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "49230": {
+   "ultimo": {
+    "FB": "2026-12-05"
+   },
+   "desempenho": {}
+  },
+  "57039": {
+   "ultimo": {
+    "FB": "2026-12-03"
+   },
+   "desempenho": {}
+  },
+  "63087": {
+   "ultimo": {
+    "FB": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "81836": {
+   "ultimo": {
+    "FB": "2026-12-04"
+   },
+   "desempenho": {}
+  },
+  "85595": {
+   "ultimo": {
+    "TT": "2026-12-03"
+   },
+   "desempenho": {}
+  }
+ },
+ "campeoes": {
+  "atualizado": "2026-12-02",
+  "codigos": [
+   "169955",
+   "178503"
+  ],
+  "regra": "max 1x/semana por rede, intervalo >=3 dias, video e gancho novos"
+ },
+ "planos": {
+  "2026-12-03/04": {
+   "1": "2026-12-03 07:30 TT video 168819",
+   "2": "2026-12-03 08:00 IG story 179346",
+   "3": "2026-12-03 09:00 FB video 57039",
+   "4": "2026-12-03 12:00 FB video 113115",
+   "5": "2026-12-03 12:30 IG reel 102362",
+   "6": "2026-12-03 14:00 TT video 133838",
+   "7": "2026-12-03 15:00 IG carrossel 169549",
+   "8": "2026-12-03 15:30 FB carrossel 180138",
+   "9": "2026-12-03 18:30 TT video 171052",
+   "10": "2026-12-03 19:00 IG reel 163648",
+   "11": "2026-12-03 21:00 FB video 111342",
+   "12": "2026-12-03 21:00 TT video 85595",
+   "13": "2026-12-04 07:30 TT video 109838",
+   "14": "2026-12-04 08:00 IG story 179905",
+   "15": "2026-12-04 09:00 FB video 179903",
+   "16": "2026-12-04 10:00 IG reel 169955",
+   "17": "2026-12-04 12:00 FB video 81836",
+   "18": "2026-12-04 14:00 TT video 178683",
+   "19": "2026-12-04 15:00 FB carrossel 180356",
+   "20": "2026-12-04 18:00 FB video 63087",
+   "21": "2026-12-04 19:00 IG reel 113041",
+   "22": "2026-12-04 20:30 FB video 179964",
+   "23": "2026-12-04 21:00 TT video 173761"
+  }
  }
 }

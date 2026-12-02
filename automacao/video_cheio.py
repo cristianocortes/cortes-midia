@@ -1,0 +1,142 @@
+"""Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
+Uso: python3 video_cheio.py config.json
+Cada foto: {"arquivo":..., "lado": "esq"|"dir"|"centro"|"pan"|"x0.25", "texto":..., "sub":...}
+ - esq/dir: recorte vertical na lateral da foto (fica FORA da logo do meio), com push-in lento
+ - pan: percorre a foto inteira (so para foto SEM logo)
+ - xF: recorte centrado em F (0..1) da largura
+Fotos verticais preenchem a largura e sobem devagar.
+"""
+import json, sys, subprocess, os, numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from musica import gerar, salvar, SR
+FB='/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
+FR='/usr/share/fonts/opentype/inter/Inter-Medium.otf'
+FI='/usr/share/fonts/opentype/inter/Inter-MediumItalic.otf'
+for f in (FR,FI):
+    if not os.path.exists(f):
+        import glob; FR=FI=sorted(glob.glob('/usr/share/fonts/opentype/inter/Inter-*.otf'))[0]
+cfg=json.load(open(sys.argv[1]))
+W,H=cfg.get('resolucao',[1080,1920]); FPS=cfg.get('fps',30)
+SEG=cfg.get('seg_por_foto',2.6); XF=0.35; FINAL=3.6
+S=W/1080
+def grade(img):
+    img=cv2.convertScaleAbs(img,alpha=1.05,beta=6)
+    hsv=cv2.cvtColor(img,cv2.COLOR_BGR2HSV).astype(np.float32); hsv[...,1]*=1.12; hsv[...,1]=np.clip(hsv[...,1],0,255)
+    img=cv2.cvtColor(hsv.astype(np.uint8),cv2.COLOR_HSV2BGR)
+    bl=cv2.GaussianBlur(img,(0,0),1.2); return cv2.addWeighted(img,1.35,bl,-0.35,0)
+def text_layer(lines, y, sizes, colors=None, shadow=True, bold=None):
+    im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)
+    for i,(t,sz) in enumerate(zip(lines,sizes)):
+        f=ImageFont.truetype(FB if (bold is None or bold[i]) else FR,int(sz*S))
+        w=d.textlength(t,font=f); x=(W-w)/2
+        c=(colors[i] if colors else (255,255,255))
+        if shadow:
+            for o in (4,3): d.text((x+o*S,y+o*S),t,font=f,fill=(0,0,0,140))
+        d.text((x,y),t,font=f,fill=c+(255,)); y+=int(sz*S*1.18)
+    a=np.asarray(im).astype(np.float32)/255
+    al=a[...,3]
+    halo=cv2.GaussianBlur(cv2.dilate(al,np.ones((int(25*S),int(25*S)),np.uint8)),(0,0),22*S)
+    halo=np.clip(halo*1.4,0,1)*0.5
+    rgb=a[...,:3][...,::-1]*255
+    # combine: darken halo then text on top -> encode as premultiplied layer
+    A=np.clip(al+halo*(1-al),0,1)
+    C=np.where(A[...,None]>0, (rgb*al[...,None])/np.maximum(A[...,None],1e-4), 0)
+    return C, A[...,None]
+def prep(sc):
+    img=cv2.imread(sc['arquivo']); img=grade(img); h,w=img.shape[:2]
+    lado=sc.get('lado','pan')
+    if h>=w*0.9:   # foto vertical/quadrada: preenche a largura
+        s=max(W/w,H/h)*1.04; big=cv2.resize(img,(int(w*s),int(h*s)),interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_CUBIC)
+        return ('vert',big)
+    s=H/h*1.02; big=cv2.resize(img,(int(w*s),int(h*s)),interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_CUBIC)
+    return (lado,big)
+def ease(t): return t*t*(3-2*t)
+def frame_of(p,t,rev):
+    kind,big=p; bh,bw=big.shape[:2]
+    if kind=='vert':
+        z=1+0.05*t; cw=int(W/z*bw/W) if False else int(min(bw,W)/z); ch=int(cw*H/W)
+        ch=min(ch,bh); cw=int(ch*W/H)
+        x=(bw-cw)//2; maxy=bh-ch; y=int((1-ease(t))*maxy*0.5+maxy*0.25)
+        return cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
+    if kind=='pan':
+        z=1+0.04*t; cw=int(W/z); ch=int(H/z)
+        maxx=bw-cw; x=int((1-ease(t) if rev else ease(t))*maxx); y=(bh-ch)//2
+        return cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
+    # recorte lateral (fora da logo do meio): zoom 1.15 -> 1.22 ancorado na borda externa.
+    # Com zoom >= 1.15 a janela 9:16 cobre no maximo 36,7% da largura de uma foto 4:3; a logo comeca em 38,6%.
+    z0=bh/H  # big foi escalada para altura H*1.02
+    z=1.15+0.07*ease(t); cw=int(W/z*z0); ch=int(H/z*z0); y=(bh-ch)//2
+    if kind=='esq': x=0
+    elif kind=='dir': x=bw-cw
+    else:
+        f=0.5 if kind=='centro' else float(kind[1:]); x=int(min(max(0,f*bw-cw/2),bw-cw))
+    return cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
+cenas=cfg['fotos']; prepped=[prep(c) for c in cenas]
+layers=[]
+for i,c in enumerate(cenas):
+    if i==0:
+        ls=cfg['gancho'].split('\n'); sizes=[86]*len(ls)
+        lines=ls+([cfg['gancho_sub']] if cfg.get('gancho_sub') else [])
+        sizes=sizes+([40] if cfg.get('gancho_sub') else [])
+        cols=[(255,255,255)]*len(ls)+[(190,235,255)]
+        bold=[True]*len(ls)+[False]
+        layers.append(text_layer(lines,int(300*S),sizes,cols,bold=bold))
+    elif c.get('texto'):
+        lines=[c['texto']]+([c['sub']] if c.get('sub') else []); sizes=[64]+([38] if c.get('sub') else [])
+        layers.append(text_layer(lines,int(1180*S),sizes,[(255,255,255),(215,235,255)],bold=[True,False]))
+    else: layers.append(None)
+# final card
+fc=cfg['final']
+fin=Image.new('RGB',(W,H),(14,20,40)); d=ImageDraw.Draw(fin)
+def ct(y,t,f,fill):
+    w=d.textlength(t,font=f); d.text(((W-w)/2,y),t,font=f,fill=fill)
+y=int(560*S)
+ct(y,'Imobiliária Côrtes',ImageFont.truetype(FB,int(92*S)),(255,255,255)); y+=int(130*S)
+d.line([(W/2-220*S,y),(W/2+220*S,y)],fill=(0,215,255),width=int(5*S)); y+=int(45*S)
+ct(y,'Realizando o seu sonho',ImageFont.truetype(FI,int(48*S)),(200,230,255)); y+=int(140*S)
+ct(y,fc['titulo'],ImageFont.truetype(FB,int(60*S)),(255,255,255)); y+=int(85*S)
+ct(y,fc['local'],ImageFont.truetype(FR,int(44*S)),(210,220,235)); y+=int(120*S)
+if fc.get('preco'): ct(y,fc['preco'],ImageFont.truetype(FB,int(84*S)),(0,220,255)); y+=int(115*S)
+if fc.get('extra'): ct(y,fc['extra'],ImageFont.truetype(FR,int(42*S)),(255,255,255)); y+=int(110*S)
+ct(y,'WhatsApp (21) 97662-0027',ImageFont.truetype(FB,int(56*S)),(255,255,255)); y+=int(80*S)
+ct(y,'Cristiano Côrtes · CRECI 78491',ImageFont.truetype(FR,int(40*S)),(210,220,235))
+fin=cv2.cvtColor(np.asarray(fin),cv2.COLOR_RGB2BGR)
+n=len(cenas); total=n*SEG+FINAL
+seg_f=int(SEG*FPS); xf_f=int(XF*FPS); fin_f=int(FINAL*FPS)
+musica=cfg.get('musica_wav') or sys.argv[1]+'.wav'
+salvar(musica,gerar(total,cfg.get('estilo','tropical'),cfg.get('seed',1)))
+out=cfg['saida']
+cmd=['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',musica,
+     '-c:v','libx264','-preset',cfg.get('preset','medium'),'-crf',str(cfg.get('crf',18)),'-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out]
+pr=subprocess.Popen(cmd,stdin=subprocess.PIPE)
+_lg=cv2.imread(os.path.join(os.path.dirname(os.path.abspath(__file__)),'logo_cortes.png'),cv2.IMREAD_UNCHANGED)
+_lw=int(170*S); _lg=cv2.resize(_lg,(_lw,int(_lg.shape[0]*_lw/_lg.shape[1])),interpolation=cv2.INTER_AREA)
+_la=(_lg[...,3:4].astype(np.float32)/255)*0.6; _lc=_lg[...,:3].astype(np.float32)
+_lx=W-_lw-int(40*S); _ly=int(150*S)
+def marca(fr):
+    r=fr[_ly:_ly+_lc.shape[0],_lx:_lx+_lw]; fr[_ly:_ly+_lc.shape[0],_lx:_lx+_lw]=r*(1-_la)+_lc*_la; return fr
+def scene_frame(i,k):
+    t=k/(seg_f+xf_f); fr=frame_of(prepped[i],min(t,1),i%2==1).astype(np.float32)
+    L=layers[i]
+    if L is not None:
+        rgb,a=L
+        if i==0: op=min(1,k/(0.25*FPS)) * (1 if k<2.6*FPS else max(0,1-(k-2.6*FPS)/(0.3*FPS)))
+        else: op=min(1,max(0,(k-0.25*FPS)/(0.3*FPS)))
+        if op>0:
+            # dark gradient behind text for legibility
+            fr=fr*(1-a*op)+rgb*(a*op)
+    return marca(fr)
+total_frames=0
+for i in range(n):
+    for k in range(seg_f):
+        fr=scene_frame(i,k)
+        if i>0 and k<xf_f:
+            prev=scene_frame(i-1,seg_f+k); al=k/xf_f; fr=prev*(1-al)+fr*al
+        pr.stdin.write(np.clip(fr,0,255).astype(np.uint8).tobytes()); total_frames+=1
+for k in range(fin_f):
+    if k<xf_f:
+        prev=scene_frame(n-1,seg_f+k); al=k/xf_f; fr=prev*(1-al)+fin*al
+    else: fr=fin
+    pr.stdin.write(np.clip(fr,0,255).astype(np.uint8).tobytes()); total_frames+=1
+pr.stdin.close(); pr.wait()
+print('ok',out,total_frames/FPS,'s', os.path.getsize(out)//1024//1024,'MB')

@@ -17,6 +17,31 @@ Hospedagem da mídia para o Buffer: commitar na branch `midia-diaria` deste repo
 `midia/AAAA-MM-DD/<codigo>/`, e usar `https://raw.githubusercontent.com/cristianocortes/cortes-midia/midia-diaria/<caminho>`.
 Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mais de 3 dias.
 
+## Ritmo diário (pedido do Cristiano em 02/12/2026 — prioridade sobre as regras antigas abaixo)
+15 posts de imóveis por dia, 15 IMÓVEIS DIFERENTES:
+- **Instagram:** 5 imóveis/dia misturando formatos (máx. 1-2 Stories): padrão 1 Story + 3 Reels + 1 carrossel 4:5.
+  Horários: 08h Story, 10h Reel, 12h30 Reel, 15h carrossel, 19h Reel (dia de 2 Stories: 2º Story 21h e um Reel a menos).
+- **Facebook:** OUTROS 5 imóveis = 4 vídeos + 1 carrossel. Horários 08h30, 12h, 15h (carrossel), 18h, 20h30.
+- **TikTok:** OUTROS 5 imóveis = 5 vídeos (ou 4 + 1 carrossel). Horários 07h30, 11h, 14h, 18h30, 21h.
+- Horário ocupado → próximo livre. Dicas/institucional são extras e não ocupam o lugar dos 5 imóveis.
+- Tudo como RASCUNHO com tag "aguardando aprovação"; enviar cada criativo ao Cristiano.
+
+## Estratégia de variedade
+- Cada post = um imóvel diferente; no mesmo dia os 15 das 3 redes são todos diferentes. Na mesma rede, nunca repetir em 7 dias.
+- Faltou imóvel: reaproveitar em OUTRA rede um que saiu há 3+ dias (legenda e vídeo próprios) e avisar quantos faltaram.
+- Rodízio por `historico.json` → `rodizio` (última data por rede + desempenho). Prioridade: nunca postados, depois os mais antigos.
+  Vendido/fora do site sai. Só À VENDA. RETIRADO: 178863 (Sítio do Limoeiro).
+- Campeões (169955 e 178503 em 02/12): voltam no máx. 1x/semana por rede, intervalo ≥ 3 dias, sempre com vídeo e gancho novos.
+  Ranking toda segunda (14 dias). Abaixo da média não repete no mês.
+- Equilibrar faixas que vendem (260/360/450/500 mil) com alto padrão/natureza; "Acabou de chegar" para recém-cadastrados;
+  variar ganchos e registrar o que rende; domingo o carrossel IG pode ser "Top 3 da semana".
+
+## Tela cheia sem logo (02/12/2026)
+- `video_cheio.py config.json`: igual ao video.py, mas SEM faixa desfocada. Cada foto: `"lado": "esq"|"dir"` (recorte 9:16 na lateral,
+  fora da marca d'água do meio, zoom 1,15→1,22) ou `"pan"` (só foto sem logo). Fotos verticais preenchem a tela.
+- `carrossel_cheio.py config.json`: carrossel 4:5 em tela cheia (`"x"` = centro do recorte; com logo use x ≤ 0,21 ou ≥ 0,79).
+- A marca nova (prédios) NÃO sai com inpainting (testado 02/12: borra). Escolher o lado olhando os recortes de cada foto.
+
 ## Estratégia (revisar semanalmente com as métricas)
 - **Ritmo:** 2 posts por dia em cada canal. Base 12h e 19h (Brasília). Um dos dois horários é "de teste" e varia
   (09h, 12h30, 18h, 20h30) para descobrir o melhor; registrar em `historico.json`.
