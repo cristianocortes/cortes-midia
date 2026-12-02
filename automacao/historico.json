@@ -40,6 +40,12 @@
    "imovel": "Casa Cotia já alugada R$ 325.000",
    "ultimo_post": "2026-12-05",
    "observacao": "VÍDEO IG 19h + TT 20h30 em 05/12 (trocado de carrossel para vídeo após 175730 ser vendido; aguardando OK)"
+  },
+  {
+   "codigo": "176046",
+   "imovel": "Refúgio no Espinhaço R$ 950.000 (riacho + piscina)",
+   "ultimo_post": "2026-12-04",
+   "observacao": "Reel IG 03/12 10h, vídeo FB 03/12 18h, carrossel FB 04/12 15h (rascunhos aguardando aprovação). Fotos originais sem logo."
   }
  ],
  "testes_horario": [
@@ -125,7 +131,8 @@
  ],
  "aprendizados": [
   "Semana até 30/11: Reel descritivo 'Refúgio/casa de campo 906 m²' às 12h11 = 829 de alcance (melhor). Gancho 'Quanto você acha que custa?' às 11h30 = 87 de alcance e 3,8 s de retenção (pior). TikTok ainda sem tração.",
-  "01/12: logo do SKILL (base64) está corrompida; logo boa recortada do card final aprovado (casa-cotia-178503 V1) -> automacao/logo_cortes.png (PNG transparente); montagem de 3 versões com takes reais: automacao/montar_takes.py. Vídeos enviados por WhatsApp chegam 576x1024 e já estabilizados pelo celular: entregar 1080x1920 e pedir originais para 4K."
+  "01/12: logo do SKILL (base64) está corrompida; logo boa recortada do card final aprovado (casa-cotia-178503 V1) -> automacao/logo_cortes.png (PNG transparente); montagem de 3 versões com takes reais: automacao/montar_takes.py. Vídeos enviados por WhatsApp chegam 576x1024 e já estabilizados pelo celular: entregar 1080x1920 e pedir originais para 4K.",
+  "02/12: logo nova (prédios) também em 116563, 151311, 159731, 49479, 131304, 49230, 113292, 105466, 88451, 54963 (remover_logo não limpa). 49325 ficou com manchas e tem reflexo do fotógrafo na foto 08. 171047 só tem fotos 1400 px. 180765 e 179222 sumiram do site (0 fotos). Sem logo e boas: 176046, 175672, 178503, 154218. Site mostra 178503 a R$ 448.000 (stories falam 449.000)."
  ],
  "vendidos": [
   {
@@ -141,6 +148,8 @@
   "07/12": "FB 12h: vídeo POV 178503 (rascunho aprovado)",
   "09/12": "154218 V2: IG 19h, FB 19h30, TT 20h30 (rascunhos aprovados)",
   "16/12": "154218 V3: IG/TT 12h, FB 12h30 (rascunhos aprovados)",
-  "obs": "Cristiano mandou tirar o Limoeiro 'POV: a chave do sítio' de 02/12 (IG 07h e TT 20h): voltou para rascunho. Alguma outra rotina reagendou o de IG uma vez; não reagendar."
+  "obs": "Cristiano mandou tirar o Limoeiro 'POV: a chave do sítio' de 02/12 (IG 07h e TT 20h): voltou para rascunho. Alguma outra rotina reagendou o de IG uma vez; não reagendar.",
+  "03/12 (novos)": "IG Reel 176046 10h; FB vídeo 176046 18h; FB ofertas até 450 mil 20h30",
+  "04/12 (novos)": "FB dica financiamento 08h30; FB carrossel 176046 15h"
  }
 }
