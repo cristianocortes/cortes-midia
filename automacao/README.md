@@ -40,6 +40,7 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 - `video_cheio.py config.json`: igual ao video.py, mas SEM faixa desfocada. Cada foto: `"lado": "esq"|"dir"` (recorte 9:16 na lateral,
   fora da marca d'água do meio, zoom 1,15→1,22) ou `"pan"` (só foto sem logo). Fotos verticais preenchem a tela.
 - `carrossel_cheio.py config.json`: carrossel 4:5 em tela cheia (`"x"` = centro do recorte; com logo use x ≤ 0,21 ou ≥ 0,79).
+- SEM logomarca sobre as fotos (Cristiano 02/12): video_cheio.py não põe mais a logo no canto (só na tela final). Use "marca": true no config só se ele pedir.
 - A marca nova (prédios) NÃO sai com inpainting (testado 02/12: borra). Escolher o lado olhando os recortes de cada foto.
 
 ## Estratégia (revisar semanalmente com as métricas)

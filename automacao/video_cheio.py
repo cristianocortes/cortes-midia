@@ -114,6 +114,7 @@ _lw=int(170*S); _lg=cv2.resize(_lg,(_lw,int(_lg.shape[0]*_lw/_lg.shape[1])),inte
 _la=(_lg[...,3:4].astype(np.float32)/255)*0.6; _lc=_lg[...,:3].astype(np.float32)
 _lx=W-_lw-int(40*S); _ly=int(150*S)
 def marca(fr):
+    if not cfg.get('marca',False): return fr  # Cristiano 02/12: sem logomarca sobre as fotos
     r=fr[_ly:_ly+_lc.shape[0],_lx:_lx+_lw]; fr[_ly:_ly+_lc.shape[0],_lx:_lx+_lw]=r*(1-_la)+_lc*_la; return fr
 def scene_frame(i,k):
     t=k/(seg_f+xf_f); fr=frame_of(prepped[i],min(t,1),i%2==1).astype(np.float32)
