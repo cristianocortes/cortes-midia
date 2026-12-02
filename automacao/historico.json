@@ -26,8 +26,8 @@
   {
    "codigo": "154218",
    "imovel": "Casa em condomínio Cotia R$ 348.000",
-   "ultimo_post": "2026-12-04",
-   "observacao": "vídeo IG 19h + TT 20h30 (prévia enviada, aguardando OK)"
+   "ultimo_post": "2026-12-02",
+   "observacao": "VÍDEOS REAIS do Cristiano (V1 cinematográfico IG 21h, V2 viral TT 18h, V3 POV reserva) em 02/12, rascunhos aguardando aprovação; vídeo de fotos de 04/12 cancelado"
   },
   {
    "codigo": "169476",
@@ -124,7 +124,8 @@
   }
  ],
  "aprendizados": [
-  "Semana até 30/11: Reel descritivo 'Refúgio/casa de campo 906 m²' às 12h11 = 829 de alcance (melhor). Gancho 'Quanto você acha que custa?' às 11h30 = 87 de alcance e 3,8 s de retenção (pior). TikTok ainda sem tração."
+  "Semana até 30/11: Reel descritivo 'Refúgio/casa de campo 906 m²' às 12h11 = 829 de alcance (melhor). Gancho 'Quanto você acha que custa?' às 11h30 = 87 de alcance e 3,8 s de retenção (pior). TikTok ainda sem tração.",
+  "01/12: logo do SKILL (base64) está corrompida; logo boa recortada do card final aprovado (casa-cotia-178503 V1) -> automacao/logo_cortes.png (PNG transparente); montagem de 3 versões com takes reais: automacao/montar_takes.py. Vídeos enviados por WhatsApp chegam 576x1024 e já estabilizados pelo celular: entregar 1080x1920 e pedir originais para 4K."
  ],
  "vendidos": [
   {
