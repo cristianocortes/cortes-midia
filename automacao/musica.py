@@ -7,7 +7,7 @@ SR=44100
 def note(n): return 440*2**((n-69)/12)
 def env(n,a=0.005,d=0.1,s=0.6,r=0.1,length=None):
     L=length or n; e=np.ones(L)*s
-    ai=int(a*SR); di=int(d*SR); ri=int(r*SR)
+    ai=min(int(a*SR),L); di=int(d*SR); ri=min(int(r*SR),L)
     e[:ai]=np.linspace(0,1,ai) if ai else 1
     e[ai:ai+di]=np.linspace(1,s,len(e[ai:ai+di]))
     if ri: e[-ri:]*=np.linspace(1,0,ri)
