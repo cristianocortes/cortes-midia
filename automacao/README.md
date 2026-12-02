@@ -52,12 +52,12 @@ Imóveis com essa logo (ex.: 49323, 174569, 177730, 52586) ficam de fora até te
 Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 foto 03, 175730 foto 01 — não usar).
 
 ## Facebook (dicas do Painel de negócios, pedido do Cristiano em 01/12/2026)
-- Legenda CURTA: menos de 400 caracteres (gancho + linha 🔎 curta + WhatsApp escrito + CRECI + slogan + 3 hashtags).
-- SEM LINKS na legenda (nem wa.me, nem site): só o número "(21) 97662-0027" escrito.
+- Legenda CURTA: ~400-500 caracteres (gancho + linha 🔎 curta + link do site + link do WhatsApp + CRECI + slogan + 3 hashtags).
+- SEMPRE manter o link do WhatsApp (wa.me) e o link do site (https://www.imobiliariacortes.com.br/imovel/CODIGO?compra). Ordem do Cristiano: NÃO tirar os links, mesmo com a dica do Facebook.
 - Pedir para COMPARTILHAR/MARCAR e para SEGUIR a página (ex.: "Marca quem está procurando casa 👇 e segue a página...").
 - Pouca letra maiúscula. Vídeo sempre 9:16 tela cheia.
 - Legendas ocultas (CC) e playlist: o Buffer não envia; avisar o Cristiano para ativar no app quando o reel sair.
-- Instagram/TikTok continuam com a legenda longa da skill (o limite de 400 vale só para o Facebook).
+- Instagram/TikTok continuam com a legenda longa da skill (legenda curta só no Facebook). Pedir para compartilhar/seguir, 9:16 e legendas automáticas valem para as 3 redes.
 
 ## Fatos confirmados pelo Cristiano (valem mais que o site)
 - **175730 (casa nova Cotia R$ 369.000) foi VENDIDA (01/12/2026)** — não postar, mesmo que ainda apareça no site.
