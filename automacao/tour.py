@@ -17,7 +17,8 @@ def grade(img,warm=0.0):
     if warm: img[...,2]*=1+warm; img[...,0]*=1-warm
     return np.clip(img,0,255)
 def up(img):
-    big=cv2.resize(img,(W,H),interpolation=cv2.INTER_CUBIC)
+    big=img if img.shape[1]==W and img.shape[0]==H else cv2.resize(img,(W,H),interpolation=cv2.INTER_CUBIC)
+    if img.shape[1]>=W: bl=cv2.GaussianBlur(big,(0,0),1.2); return cv2.addWeighted(big,1.2,bl,-0.2,0)
     bl=cv2.GaussianBlur(big,(0,0),1.6); return cv2.addWeighted(big,1.45,bl,-0.45,0)
 def text_layer(lines, y, sizes, colors=None, bold=None):
     im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)
@@ -35,8 +36,11 @@ cache={}
 def src(c,i):
     k=(c,i)
     if k not in cache:
-        if len(cache)>400: cache.clear()
-        cache[k]=cv2.imread(f"{base}/c{c}/{i:04d}.png")
+        if len(cache)>60: cache.clear()
+        j=i; im=None
+        while im is None and j>0:
+            im=cv2.imread(cfg.get("fmt","{base}/c{c}/{i:04d}.png").format(base=base,c=c,i=j)); j-=1
+        cache[k]=im
     return cache[k]
 # constroi lista de frames de cada segmento (indices fracionarios -> nearest)
 segs=cfg['segs']
@@ -69,9 +73,10 @@ ct(y,fc['preco'],ImageFont.truetype(FB,90),(0,220,255)); y+=120
 if fc.get('extra'): ct(y,fc['extra'],ImageFont.truetype(FR,42),(255,255,255)); y+=100
 ct(y,'WhatsApp (21) 97662-0027',ImageFont.truetype(FB,56),(255,255,255)); y+=80
 ct(y,'Cristiano Côrtes · CRECI 78491',ImageFont.truetype(FR,40),(210,220,235)); y+=60
-ct(y,'cód. '+fc['codigo'],ImageFont.truetype(FR,36),(170,190,215))
+if fc.get('codigo'): ct(y,'cód. '+fc['codigo'],ImageFont.truetype(FR,36),(170,190,215))
 fin=cv2.cvtColor(np.asarray(fin),cv2.COLOR_RGB2BGR).astype(np.float32)
 warm=cfg.get('warm',0.0)
+yy,xx=np.mgrid[0:H,0:W]; VIN=(1-0.35*(((xx-W/2)/(W/2))**2+((yy-H/2)/(H/2))**2)/2).astype(np.float32)[...,None]; del yy,xx
 def render(i,k):
     s=segs[i]; fr_idx=plan[i][min(k,len(plan[i])-1)]
     img=grade(src(s['c'],fr_idx),warm)
@@ -79,8 +84,7 @@ def render(i,k):
     if z!=1.0:
         h,w=img.shape[:2]; cw,ch=int(w/z),int(h/z); x=(w-cw)//2; y=(h-ch)//2; img=cv2.resize(img[y:y+ch,x:x+cw],(w,h))
     fr=up(img)
-    if cfg.get('vinheta'):
-        yy,xx=np.mgrid[0:H,0:W]; v=1-0.35*(((xx-W/2)/(W/2))**2+((yy-H/2)/(H/2))**2)/2; fr=fr*v[...,None]
+    if cfg.get('vinheta'): fr=fr*VIN
     L=layers[i]
     if L is not None:
         rgb,a=L; n=len(plan[i])
@@ -107,6 +111,21 @@ def trans(kind,a,b,al):
         z=1+0.5*al if al<0.5 else 1+0.5*(1-al); base=a if al<0.5 else b
         cw,ch=int(W/z),int(H/z); x=(W-cw)//2; y=(H-ch)//2
         r=cv2.resize(base[y:y+ch,x:x+cw],(W,H)); return cv2.GaussianBlur(r,(0,0),1+4*np.sin(np.pi*al))
+    if kind=='spin':
+        ang=(al*2-1)*25*(1-abs(al*2-1)) ; base=a if al<0.5 else b; z=1+0.35*np.sin(np.pi*al)
+        M=cv2.getRotationMatrix2D((W/2,H/2),ang,z); r=cv2.warpAffine(base,M,(W,H),borderMode=cv2.BORDER_REFLECT)
+        return cv2.GaussianBlur(r,(0,0),0.5+5*np.sin(np.pi*al))
+    if kind=='glitch':
+        base=a if al<0.5 else b; o=int(28*np.sin(np.pi*al)); r=base.copy()
+        r[...,2]=np.roll(base[...,2],o,1); r[...,0]=np.roll(base[...,0],-o,1)
+        for _ in range(4):
+            y=np.random.randint(0,H-80); hh=np.random.randint(20,80); r[y:y+hh]=np.roll(r[y:y+hh],np.random.randint(-60,60),1)
+        return r
+    if kind=='leak':
+        m=a*(1-al)+b*al; wv=np.sin(np.pi*al)
+        yy,xx=np.mgrid[0:H:8,0:W:8]; g=np.exp(-(((xx-W*(0.2+0.6*al))/(W*0.45))**2+((yy-H*0.3)/(H*0.5))**2))
+        g=cv2.resize(g.astype(np.float32),(W,H))[...,None]; leak=np.array([90,170,255],np.float32)
+        return np.clip(m+g*leak*wv*0.9,0,255)
     if kind=='slide':
         sh=int((1-(1-al)**2)*H); return np.concatenate([a[sh:],b[:sh]],0) if sh>0 else a
     return b

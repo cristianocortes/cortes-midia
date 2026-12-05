@@ -41,6 +41,8 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 ## Ritmo atual (pedido do Cristiano em 05/12/2026 — vale mais que as regras de ritmo acima)
 - **3 imóveis por dia**, e cada um sai nas **3 redes** (Instagram, Facebook e TikTok), cada rede em **ordem diferente** e horários espaçados (o mesmo imóvel nunca no mesmo horário em duas redes). Vídeo, gancho e legenda próprios por rede.
 - Quando o Cristiano manda vídeos brutos: 3 versões (V1 cinematográfico, V2 viral, V3 POV) com `tour.py`; terra na frente → grama com `grama.py` se ele pedir.
+- Vídeo de FOTOS (Cristiano 05/12): nunca cortar a foto; usar `"lado": "pan"` (panorâmica percorrendo a foto inteira na vertical) com zoom suave. Foto com logo no meio: tirar a logo antes (remover_logo.py) ou não usar a foto.
+- Vídeo de TAKES (Cristiano 05/12): mostrar cada ambiente inteiro, ritmo de tour (velocidade 1,0-2,0x), com transições em alta (whip, spin, glitch, flash, leak) do `tour.py`.
 - Música: continua a trilha gerada por `musica.py` (Cristiano 05/12: "deixa do jeito que tá"). Música famosa (Alok, O Rappa etc.) NÃO vai no arquivo: só escolhida no app.
 
 ## Estratégia de variedade
