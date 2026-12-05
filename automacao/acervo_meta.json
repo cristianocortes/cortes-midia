@@ -1,0 +1,614 @@
+{
+ "7_Belo_Instrumental": {
+  "dur": 122.8,
+  "bpm": 136,
+  "energia": 0.17,
+  "brilho": 1328,
+  "drop_s": 28.5,
+  "arquivo": "meta/7_Belo_Instrumental.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Beautiful": {
+  "dur": 152.1,
+  "bpm": 117,
+  "energia": 0.143,
+  "brilho": 1002,
+  "drop_s": 74.1,
+  "arquivo": "meta/Beautiful.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Better": {
+  "dur": 129.5,
+  "bpm": 123,
+  "energia": 0.152,
+  "brilho": 1794,
+  "drop_s": 24.2,
+  "arquivo": "meta/Better.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Break_It": {
+  "dur": 179.1,
+  "bpm": 123,
+  "energia": 0.19,
+  "brilho": 1963,
+  "drop_s": 9.6,
+  "arquivo": "meta/Break_It.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": [
+   "2026-12-06 IG parada_modelo V2"
+  ]
+ },
+ "Dust": {
+  "dur": 201.9,
+  "bpm": 112,
+  "energia": 0.167,
+  "brilho": 1190,
+  "drop_s": 171.4,
+  "arquivo": "meta/Dust.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Flex": {
+  "dur": 100.0,
+  "bpm": 83,
+  "energia": 0.15,
+  "brilho": 1783,
+  "drop_s": 46.9,
+  "arquivo": "meta/Flex.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Golden_Baile": {
+  "dur": 62.8,
+  "bpm": 129,
+  "energia": 0.158,
+  "brilho": 1017,
+  "drop_s": 14.9,
+  "arquivo": "meta/Golden_Baile.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": [
+   "2026-12-06 IG 177032 V3"
+  ]
+ },
+ "I_Live_For_That_feat._Wardel": {
+  "dur": 198.9,
+  "bpm": 117,
+  "energia": 0.141,
+  "brilho": 2469,
+  "drop_s": 151.8,
+  "arquivo": "meta/I_Live_For_That_feat._Wardel.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "My_World_feat._Autumn_Paige": {
+  "dur": 173.0,
+  "bpm": 103,
+  "energia": 0.14,
+  "brilho": 2344,
+  "drop_s": 56.5,
+  "arquivo": "meta/My_World_feat._Autumn_Paige.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Photocopy_feat._My_City_Glory": {
+  "dur": 167.6,
+  "bpm": 117,
+  "energia": 0.181,
+  "brilho": 1479,
+  "drop_s": 112.1,
+  "arquivo": "meta/Photocopy_feat._My_City_Glory.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Quantum_Heartbeat": {
+  "dur": 159.3,
+  "bpm": 129,
+  "energia": 0.168,
+  "brilho": 1884,
+  "drop_s": 116.3,
+  "arquivo": "meta/Quantum_Heartbeat.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Rise": {
+  "dur": 160.1,
+  "bpm": 117,
+  "energia": 0.163,
+  "brilho": 1705,
+  "drop_s": 16.1,
+  "arquivo": "meta/Rise.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": [
+   "2026-12-06 IG 174569 V1"
+  ]
+ },
+ "Rise_Up": {
+  "dur": 51.9,
+  "bpm": 129,
+  "energia": 0.137,
+  "brilho": 2351,
+  "drop_s": 11.6,
+  "arquivo": "meta/Rise_Up.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Sale_Or_Sale_Reels_Sound_-_Listicle": {
+  "dur": 22.6,
+  "bpm": 112,
+  "energia": 0.118,
+  "brilho": 2684,
+  "drop_s": 17.4,
+  "arquivo": "meta/Sale_Or_Sale_Reels_Sound_-_Listicle.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Sim_I_Say_Yes_feat._Estherina_Instrumental": {
+  "dur": 197.4,
+  "bpm": 89,
+  "energia": 0.15,
+  "brilho": 1619,
+  "drop_s": 7.7,
+  "arquivo": "meta/Sim_I_Say_Yes_feat._Estherina_Instrumental.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Steady_feat._Carmen_Jane": {
+  "dur": 187.3,
+  "bpm": 161,
+  "energia": 0.107,
+  "brilho": 1532,
+  "drop_s": 110.5,
+  "arquivo": "meta/Steady_feat._Carmen_Jane.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "To_The_Top_feat._Nikal_Fieldz": {
+  "dur": 123.4,
+  "bpm": 144,
+  "energia": 0.157,
+  "brilho": 2173,
+  "drop_s": 13.1,
+  "arquivo": "meta/To_The_Top_feat._Nikal_Fieldz.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Uncanny_feat._My_City_Glory": {
+  "dur": 164.4,
+  "bpm": 161,
+  "energia": 0.2,
+  "brilho": 1097,
+  "drop_s": 86.3,
+  "arquivo": "meta/Uncanny_feat._My_City_Glory.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Mama_feat._Diana_Purim__Jasyflor": {
+  "dur": 228.1,
+  "bpm": 112,
+  "energia": 0.163,
+  "brilho": 1878,
+  "drop_s": 191.0,
+  "arquivo": "meta/_Mama_feat._Diana_Purim__Jasyflor.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Noite_Your_Voice_feat._dontkillrose": {
+  "dur": 152.5,
+  "bpm": 89,
+  "energia": 0.172,
+  "brilho": 2050,
+  "drop_s": 42.5,
+  "arquivo": "meta/_Noite_Your_Voice_feat._dontkillrose.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": [
+   "2026-12-06 FB 174569 V3"
+  ]
+ },
+ "Better_With_You": {
+  "dur": 203.8,
+  "bpm": 108,
+  "energia": 0.162,
+  "brilho": 2624,
+  "drop_s": 188.0,
+  "arquivo": "meta/Better_With_You.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Birth_Of_An_Era": {
+  "dur": 142.5,
+  "bpm": 144,
+  "energia": 0.161,
+  "brilho": 2208,
+  "drop_s": 44.5,
+  "arquivo": "meta/Birth_Of_An_Era.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": [
+   "2026-12-06 FB parada_modelo V1"
+  ]
+ },
+ "Bloom": {
+  "dur": 172.2,
+  "bpm": 129,
+  "energia": 0.099,
+  "brilho": 1503,
+  "drop_s": 120.1,
+  "arquivo": "meta/Bloom.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Close_Enough_To_Stay": {
+  "dur": 198.3,
+  "bpm": 92,
+  "energia": 0.164,
+  "brilho": 2216,
+  "drop_s": 60.1,
+  "arquivo": "meta/Close_Enough_To_Stay.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Cotton_Sky": {
+  "dur": 174.3,
+  "bpm": 99,
+  "energia": 0.159,
+  "brilho": 1132,
+  "drop_s": 19.5,
+  "arquivo": "meta/Cotton_Sky.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Driftwood_Hymn": {
+  "dur": 161.6,
+  "bpm": 108,
+  "energia": 0.183,
+  "brilho": 1222,
+  "drop_s": 30.9,
+  "arquivo": "meta/Driftwood_Hymn.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "El_mismo_ritmo": {
+  "dur": 145.3,
+  "bpm": 123,
+  "energia": 0.197,
+  "brilho": 1812,
+  "drop_s": 17.5,
+  "arquivo": "meta/El_mismo_ritmo.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": [
+   "2026-12-06 FB 177032 V2"
+  ]
+ },
+ "Encendio_feat._Vito_Vasquez": {
+  "dur": 158.6,
+  "bpm": 152,
+  "energia": 0.176,
+  "brilho": 2535,
+  "drop_s": 38.5,
+  "arquivo": "meta/Encendio_feat._Vito_Vasquez.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Gentle_The_Road": {
+  "dur": 148.4,
+  "bpm": 108,
+  "energia": 0.113,
+  "brilho": 2082,
+  "drop_s": 37.5,
+  "arquivo": "meta/Gentle_The_Road.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Love_Me_Like_That": {
+  "dur": 195.8,
+  "bpm": 96,
+  "energia": 0.153,
+  "brilho": 2366,
+  "drop_s": 140.6,
+  "arquivo": "meta/Love_Me_Like_That.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "New_Year": {
+  "dur": 204.1,
+  "bpm": 144,
+  "energia": 0.132,
+  "brilho": 1036,
+  "drop_s": 82.6,
+  "arquivo": "meta/New_Year.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Right_Where_I_Belong": {
+  "dur": 187.9,
+  "bpm": 136,
+  "energia": 0.165,
+  "brilho": 2183,
+  "drop_s": 166.1,
+  "arquivo": "meta/Right_Where_I_Belong.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Ritmo": {
+  "dur": 158.7,
+  "bpm": 129,
+  "energia": 0.185,
+  "brilho": 2050,
+  "drop_s": 99.3,
+  "arquivo": "meta/Ritmo.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Skyline": {
+  "dur": 154.4,
+  "bpm": 129,
+  "energia": 0.083,
+  "brilho": 1779,
+  "drop_s": 116.3,
+  "arquivo": "meta/Skyline.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Slow_Burn": {
+  "dur": 189.9,
+  "bpm": 99,
+  "energia": 0.166,
+  "brilho": 2116,
+  "drop_s": 130.6,
+  "arquivo": "meta/Slow_Burn.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Slow_Burn_Instrumental": {
+  "dur": 189.9,
+  "bpm": 99,
+  "energia": 0.138,
+  "brilho": 1762,
+  "drop_s": 130.6,
+  "arquivo": "meta/Slow_Burn_Instrumental.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Stay": {
+  "dur": 120.1,
+  "bpm": 96,
+  "energia": 0.154,
+  "brilho": 2113,
+  "drop_s": 107.6,
+  "arquivo": "meta/Stay.m4a",
+  "clima": "suave",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "What_If_I_Dont": {
+  "dur": 197.9,
+  "bpm": 144,
+  "energia": 0.147,
+  "brilho": 2224,
+  "drop_s": 105.1,
+  "arquivo": "meta/What_If_I_Dont.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "Where_I_Wanna_Be": {
+  "dur": 211.4,
+  "bpm": 123,
+  "energia": 0.162,
+  "brilho": 2276,
+  "drop_s": 184.5,
+  "arquivo": "meta/Where_I_Wanna_Be.m4a",
+  "clima": "inspiradora",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ },
+ "You_For_The_Summer": {
+  "dur": 209.9,
+  "bpm": 129,
+  "energia": 0.168,
+  "brilho": 2099,
+  "drop_s": 173.3,
+  "arquivo": "meta/You_For_The_Summer.m4a",
+  "clima": "animada",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "fonte": "Meta Sound Collection",
+  "usos": []
+ }
+}
