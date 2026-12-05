@@ -136,7 +136,8 @@
   "02/12: logo nova (predios) NAO sai com inpainting (borra); solucao adotada: video_cheio.py com recorte lateral 9:16 (zoom>=1.15 cobre <=36,7% da largura; a marca comeca em 38,6%), lado escolhido foto a foto olhando os recortes. Com isso voltam ao rodizio os imoveis com logo nova. imoveis.py corrigido: fotos .webp com hash maiusculo (imoveis novos 178xxx-180xxx) e preco_meta. Fotos descartadas por pessoa: 111342 foto 01, 63087 fotos 05 e 15; geladeira com marca de cerveja: 180138 foto 23; piscina verde: 180356 foto 16, 102362 foto 13.",
   "02/12: Cristiano apagou 57039, 113115, 111342, 81836, 63087, 133838 (horríveis). Aprovou o estilo do vídeo 49230. Carrossel: só fotos mais atraentes, sem logo. Removido slide do banheiro do carrossel 169476.",
   "04/12 (grade 05/12): 3 imoveis NOVOS em video (176491 IG 10h, 153857 FB 12h30, 49323 TT 19h30) + ja agendados 169955 IG 18h e 154218 FB 20h30. Descartados: 179961 (so renders 3D, imovel em obras), 52586 (fotos fracas), 179222 (fotos vazias), 49529 (piscina verde). 49525 e de Araruama (fora da regiao): nao usar.",
-  "04/12 Cristiano: os 3 imoveis do dia nas 3 redes, cada rede em ORDEM DIFERENTE e horarios espacados (mesmo imovel nunca no mesmo horario). 05/12: IG 176491 10h/49323 13h/153857 16h30; FB 49323 8h30/153857 12h30/176491 17h30; TT 153857 7h30/176491 14h/49323 19h30. Video e gancho proprios por rede."
+  "04/12 Cristiano: os 3 imoveis do dia nas 3 redes, cada rede em ORDEM DIFERENTE e horarios espacados (mesmo imovel nunca no mesmo horario). 05/12: IG 176491 10h/49323 13h/153857 16h30; FB 49323 8h30/153857 12h30/176491 17h30; TT 153857 7h30/176491 14h/49323 19h30. Video e gancho proprios por rede.",
+  "05/12 Cristiano: 3 imoveis/dia, cada um nas 3 redes (V1/V2/V3 em redes diferentes, ordens diferentes). Videos de takes: mostrar o ambiente inteiro (tour). Video de fotos: pan da foto inteira, nunca cortar. Musica gerada mantida. 06/12: 174569 (IG10 V1, TT14 V2, FB20h30 V3), Parada Modelo (FB9 V1, IG13 V2, TT20 V3), 177032 loja (TT8 V1, FB12 V2, IG17 V3). Loja 177032: foto 02 tem reflexo de pessoas na janela interna e 09 tem pedestre: nao usar."
  ],
  "vendidos": [
   {
@@ -414,6 +415,31 @@
     "FB": "2026-12-05"
    },
    "desempenho": {}
+  },
+  "174569": {
+   "ultimo": {
+    "IG": "2026-12-06",
+    "FB": "2026-12-06",
+    "TT": "2026-12-06"
+   },
+   "desempenho": {}
+  },
+  "177032": {
+   "ultimo": {
+    "IG": "2026-12-06",
+    "FB": "2026-12-06",
+    "TT": "2026-12-06"
+   },
+   "desempenho": {}
+  },
+  "parada_modelo_sem_codigo": {
+   "ultimo": {
+    "IG": "2026-12-06",
+    "FB": "2026-12-06",
+    "TT": "2026-12-06"
+   },
+   "desempenho": {},
+   "obs": "Casa nova Parada Modelo R$ 390.000 (videos do Cristiano 05/12); ainda sem codigo no site"
   }
  },
  "campeoes": {
