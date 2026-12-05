@@ -43,7 +43,8 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 - Quando o Cristiano manda vídeos brutos: 3 versões (V1 cinematográfico, V2 viral, V3 POV) com `tour.py`; terra na frente → grama com `grama.py` se ele pedir.
 - Vídeo de FOTOS (Cristiano 05/12): nunca cortar a foto; usar `"lado": "pan"` (panorâmica percorrendo a foto inteira na vertical) com zoom suave. Foto com logo no meio: tirar a logo antes (remover_logo.py) ou não usar a foto.
 - Vídeo de TAKES (Cristiano 05/12): mostrar cada ambiente inteiro, ritmo de tour (velocidade 1,0-2,0x), com transições em alta (whip, spin, glitch, flash, leak) do `tour.py`.
-- Música: continua a trilha gerada por `musica.py` (Cristiano 05/12: "deixa do jeito que tá"). Música famosa (Alok, O Rappa etc.) NÃO vai no arquivo: só escolhida no app.
+- Música (Cristiano 05/12): CADA vídeo com trilha diferente, ritmo viral e suspense no início com drop no gancho: `musica2.py` (phonk, funk_br, trap_suspense, afrohouse, reggaeton, drill, epic, future_bass, tech_house); usar `"estilo"` desses no config e nunca repetir estilo+seed no mesmo dia.
+- Textos na tela: curtos e sem obviedade (ex.: "Varanda gourmet", "Churrasqueira"; nunca "Varanda coberta" ou "Churrasqueira e entrada"). Música famosa (Alok, O Rappa etc.) NÃO vai no arquivo: só escolhida no app.
 
 ## Estratégia de variedade
 - Cada post = um imóvel diferente; no mesmo dia os 15 das 3 redes são todos diferentes. Na mesma rede, nunca repetir em 7 dias.
