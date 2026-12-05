@@ -1,0 +1,248 @@
+{
+ "Black_Fang": {
+  "dur": 199.8,
+  "bpm": 152,
+  "energia": 0.181,
+  "drop_s": 105.0,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Canyons": {
+  "dur": 69.2,
+  "bpm": 117,
+  "energia": 0.155,
+  "drop_s": 15.7,
+  "clima": "inspiradora",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Cold_Vein_Push": {
+  "dur": 133.1,
+  "bpm": 129,
+  "energia": 0.19,
+  "drop_s": 125.8,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Countless": {
+  "dur": 75.0,
+  "bpm": 161,
+  "energia": 0.207,
+  "drop_s": 17.2,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Driftline_Bloom": {
+  "dur": 142.7,
+  "bpm": 172,
+  "energia": 0.13,
+  "drop_s": 114.0,
+  "clima": "inspiradora",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Echo_Vector": {
+  "dur": 41.3,
+  "bpm": 103,
+  "energia": 0.167,
+  "drop_s": 32.3,
+  "clima": "inspiradora",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Give_it_to_me_like": {
+  "dur": 42.0,
+  "bpm": 99,
+  "energia": 0.303,
+  "drop_s": 20.5,
+  "clima": "suave",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Ill_Never_Let_You_Go": {
+  "dur": 62.5,
+  "bpm": 96,
+  "energia": 0.226,
+  "drop_s": 11.0,
+  "clima": "suave",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Late_Spring": {
+  "dur": 64.0,
+  "bpm": 89,
+  "energia": 0.144,
+  "drop_s": 9.8,
+  "clima": "suave",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Mere_Wax": {
+  "dur": 90.1,
+  "bpm": 123,
+  "energia": 0.14,
+  "drop_s": 7.9,
+  "clima": "inspiradora",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": [
+   "2026-12-06 TT casa_parada_modelo_V3_pov_tt.mp4"
+  ]
+ },
+ "Natural_Emotions": {
+  "dur": 97.0,
+  "bpm": 89,
+  "energia": 0.104,
+  "drop_s": 10.7,
+  "clima": "suave",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Quiet_Morning_Air": {
+  "dur": 67.2,
+  "bpm": 129,
+  "energia": 0.155,
+  "drop_s": 52.1,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Static_Eclipse": {
+  "dur": 60.0,
+  "bpm": 129,
+  "energia": 0.215,
+  "drop_s": 32.3,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": [
+   "2026-12-06 TT 174569_V2_viral_tt.mp4"
+  ]
+ },
+ "Storms_Crest": {
+  "dur": 42.7,
+  "bpm": 136,
+  "energia": 0.151,
+  "drop_s": 39.2,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Sunrise": {
+  "dur": 31.2,
+  "bpm": 136,
+  "energia": 0.198,
+  "drop_s": 9.7,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Suns": {
+  "dur": 63.5,
+  "bpm": 108,
+  "energia": 0.314,
+  "drop_s": 18.3,
+  "clima": "inspiradora",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Tailgate_Riff": {
+  "dur": 44.6,
+  "bpm": 108,
+  "energia": 0.137,
+  "drop_s": 29.2,
+  "clima": "inspiradora",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Thunderfront": {
+  "dur": 50.9,
+  "bpm": 117,
+  "energia": 0.207,
+  "drop_s": 10.5,
+  "clima": "inspiradora",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": [
+   "2026-12-06 TT loja_177032_V1_cinematografico_tt.mp4"
+  ]
+ },
+ "Unglitched_Now": {
+  "dur": 60.0,
+  "bpm": 136,
+  "energia": 0.102,
+  "drop_s": 21.0,
+  "clima": "suave",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ },
+ "Volcanic_Thrust": {
+  "dur": 57.2,
+  "bpm": 152,
+  "energia": 0.173,
+  "drop_s": 23.8,
+  "clima": "animada",
+  "redes": [
+   "tiktok"
+  ],
+  "fonte": "TikTok (Cristiano 05/12)",
+  "usos": []
+ }
+}
