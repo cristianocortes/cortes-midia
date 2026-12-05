@@ -8,7 +8,11 @@ Fotos verticais preenchem a largura e sobem devagar.
 """
 import json, sys, subprocess, os, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-from musica import gerar, salvar, SR
+from musica import gerar as _gerar1, salvar
+import musica2
+def gerar(d,e='tropical',seed=1):
+    return musica2.gerar(d,e,seed) if e in musica2.STYLES else _gerar1(d,e,seed)
+from musica import SR
 FB='/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
 FR='/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 FI='/usr/share/fonts/opentype/inter/Inter-MediumItalic.otf'

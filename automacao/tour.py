@@ -4,7 +4,10 @@ uso: python3 tour.py config.json
 import json, sys, os, subprocess, numpy as np, cv2
 sys.path.insert(0, '/home/claude/cortes-midia/automacao')
 from PIL import Image, ImageDraw, ImageFont
-from musica import gerar, salvar
+from musica import gerar as _gerar1, salvar
+import musica2
+def gerar(d,e='tropical',seed=1):
+    return musica2.gerar(d,e,seed) if e in musica2.STYLES else _gerar1(d,e,seed)
 FB='/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
 FR='/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 FI='/usr/share/fonts/opentype/inter/Inter-MediumItalic.otf'
