@@ -37,6 +37,12 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 - Horário ocupado → próximo livre. Dicas/institucional são extras e não ocupam o lugar dos 5 imóveis.
 - Tudo como RASCUNHO com tag "aguardando aprovação"; enviar cada criativo ao Cristiano.
 
+
+## Ritmo atual (pedido do Cristiano em 05/12/2026 — vale mais que as regras de ritmo acima)
+- **3 imóveis por dia**, e cada um sai nas **3 redes** (Instagram, Facebook e TikTok), cada rede em **ordem diferente** e horários espaçados (o mesmo imóvel nunca no mesmo horário em duas redes). Vídeo, gancho e legenda próprios por rede.
+- Quando o Cristiano manda vídeos brutos: 3 versões (V1 cinematográfico, V2 viral, V3 POV) com `tour.py`; terra na frente → grama com `grama.py` se ele pedir.
+- Música: continua a trilha gerada por `musica.py` (Cristiano 05/12: "deixa do jeito que tá"). Música famosa (Alok, O Rappa etc.) NÃO vai no arquivo: só escolhida no app.
+
 ## Estratégia de variedade
 - Cada post = um imóvel diferente; no mesmo dia os 15 das 3 redes são todos diferentes. Na mesma rede, nunca repetir em 7 dias.
 - Faltou imóvel: reaproveitar em OUTRA rede um que saiu há 3+ dias (legenda e vídeo próprios) e avisar quantos faltaram.
