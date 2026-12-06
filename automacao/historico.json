@@ -252,9 +252,12 @@
   },
   "171052": {
    "ultimo": {
-    "TT": "2026-12-03"
+    "TT": "2026-12-07",
+    "IG": "2026-12-07",
+    "FB": "2026-12-07"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "Casa condominio Iconha R$ 600.000; fotos com logo nova removida (mascara multi-foto)"
   },
   "173761": {
    "ultimo": {
@@ -440,6 +443,15 @@
    },
    "desempenho": {},
    "obs": "Casa nova Parada Modelo R$ 390.000 (videos do Cristiano 05/12); ainda sem codigo no site"
+  },
+  "168257": {
+   "ultimo": {
+    "IG": "2026-12-07",
+    "FB": "2026-12-07",
+    "TT": "2026-12-07"
+   },
+   "desempenho": {},
+   "obs": "Terrenos Limoeiro, a partir de R$ 150 mil (site meta 175000: confirmar)"
   }
  },
  "campeoes": {
