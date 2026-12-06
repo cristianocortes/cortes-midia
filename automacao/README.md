@@ -41,9 +41,9 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 ## Ritmo atual (pedido do Cristiano em 05/12/2026 — vale mais que as regras de ritmo acima)
 - **3 imóveis por dia**, e cada um sai nas **3 redes** (Instagram, Facebook e TikTok), cada rede em **ordem diferente** e horários espaçados (o mesmo imóvel nunca no mesmo horário em duas redes). Vídeo, gancho e legenda próprios por rede.
 - Quando o Cristiano manda vídeos brutos: 3 versões (V1 cinematográfico, V2 viral, V3 POV) com `tour.py`; terra na frente → grama com `grama.py` se ele pedir.
-- Vídeo de FOTOS (Cristiano 05/12): nunca cortar a foto; usar `"lado": "pan"` (panorâmica percorrendo a foto inteira na vertical) com zoom suave. Foto com logo no meio: tirar a logo antes (remover_logo.py) ou não usar a foto.
+- **FOTOS — COMANDO FINAL DO CRISTIANO (06/12/2026):** todo vídeo de fotos mostra o imóvel TODO: cada foto inteira, de ponta a ponta (`"lado": "pan"`), NUNCA recorte lateral (`esq`/`dir`/`centro`) nem foto cortada. Logo antiga: `remover_logo.py`; LOGO NOVA (prédios): `remover_logo_nova.py pasta` (sem cortar; revisar `limpa/_revisao.jpg`). Use `video_efeitos.py` (por foto: `seg`, `zoom`, `rev`, `trans` fade/flash/punch e `"efeito": "bumerangue"` = pan/zoom vai e volta). De vez em quando soltar efeitos diferenciados (bumerangue, zoom vai e volta, punch, flash), variando entre vídeos, sem perder o foco na casa toda.
 - Vídeo de TAKES (Cristiano 05/12): mostrar cada ambiente inteiro, ritmo de tour (velocidade 1,0-2,0x), com transições em alta (whip, spin, glitch, flash, leak) do `tour.py`.
-- Música (Cristiano 05/12): CADA vídeo com trilha diferente, ritmo viral e suspense no início com drop no gancho: `musica2.py` (phonk, funk_br, trap_suspense, afrohouse, reggaeton, drill, epic, future_bass, tech_house); usar `"estilo"` desses no config e nunca repetir estilo+seed no mesmo dia.
+- **MÚSICA — COMANDO FINAL DO CRISTIANO (06/12/2026), vale sobre tudo:** SÓ músicas do acervo que ele salvou (repo privado `cortes-acervo-musicas`): `meta/` no Instagram e no Facebook, `tiktok/` no TikTok. NUNCA música gerada (`musica.py`/`musica2.py` não vão mais para vídeo publicado). Cada imóvel tem uma versão Meta e uma versão TikTok. Troca do áudio: `mix_acervo.sh video.mp4 acervo/meta/X.m4a drop_s saida.mp4`. Se o acervo não estiver acessível, NÃO postar com outra música: avisar o Cristiano.
 - Textos na tela: curtos e sem obviedade (ex.: "Varanda gourmet", "Churrasqueira"; nunca "Varanda coberta" ou "Churrasqueira e entrada"). Música famosa (Alok, O Rappa etc.) NÃO vai no arquivo: só escolhida no app.
 
 ## Estratégia de variedade
@@ -57,7 +57,7 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
   variar ganchos e registrar o que rende; domingo o carrossel IG pode ser "Top 3 da semana".
 
 ## Tela cheia sem logo (02/12/2026)
-- `video_cheio.py config.json`: igual ao video.py, mas SEM faixa desfocada. Cada foto: `"lado": "esq"|"dir"` (recorte 9:16 na lateral,
+- (ANTIGO, NÃO USAR recorte lateral — Cristiano 06/12 quer foto inteira) `video_cheio.py config.json`: igual ao video.py, mas SEM faixa desfocada. Cada foto: `"lado": "esq"|"dir"` (recorte 9:16 na lateral,
   fora da marca d'água do meio, zoom 1,15→1,22) ou `"pan"` (só foto sem logo). Fotos verticais preenchem a tela.
 - `carrossel_cheio.py config.json`: carrossel 4:5 em tela cheia (`"x"` = centro do recorte; com logo use x ≤ 0,21 ou ≥ 0,79).
 - SEM logomarca sobre as fotos (Cristiano 02/12): video_cheio.py não põe mais a logo no canto (só na tela final). Use "marca": true no config só se ele pedir.
@@ -93,8 +93,7 @@ Candidatos levantados em 01/12/2026 (código · preço no site · nº de fotos):
 - ~400–500 mil: 49323 Jd. Guapimirim R$ 450.000 (30, não aceita financiamento) · 49325 casa moderna Cotia R$ 459.000 (25) ·
   116563 Santo Aleixo/Magé R$ 399.000 (36) · 151311 Magé 4 suítes R$ 400.000 (28) · 179222 Búzios condomínio R$ 449.000
 
-**Logo nova (ícone de prédios + texto "Imobiliária Côrtes")**: `remover_logo.py` NÃO limpa (deixa manchas), nem com `--auto`.
-Imóveis com essa logo (ex.: 49323, 174569, 177730, 52586) ficam de fora até ter fotos originais sem logo.
+**Logo nova (ícone de prédios + texto "Imobiliária Côrtes")**: `remover_logo.py` NÃO limpa; usar `remover_logo_nova.py` (06/12/2026, testado no 171052: tira sem cortar, só pode sobrar mancha leve em textura forte).
 Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 foto 03, 175730 foto 01 — não usar).
 
 ## Facebook (dicas do Painel de negócios, pedido do Cristiano em 01/12/2026)
