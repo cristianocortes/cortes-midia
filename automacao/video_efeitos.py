@@ -109,7 +109,13 @@ if fc.get('extra'): ct(y,fc['extra'],ImageFont.truetype(FR,int(42*S)),(255,255,2
 ct(y,'WhatsApp (21) 97662-0027',ImageFont.truetype(FB,int(56*S)),(255,255,255)); y+=int(80*S)
 ct(y,'Cristiano Côrtes · CRECI 78491',ImageFont.truetype(FR,int(40*S)),(210,220,235))
 fin=cv2.cvtColor(np.asarray(fin),cv2.COLOR_RGB2BGR)
-n=len(cenas); SEGS=[c.get('seg',SEG) for c in cenas]; total=sum(SEGS)+FINAL
+n=len(cenas); SEGS=[c.get('seg',SEG) for c in cenas]
+# SINCRONIA COM A MUSICA: com "bpm" no config, cada cena dura um numero par de batidas (cortes caem na batida).
+# Use o BPM do acervo_*.json e rode mix_acervo.sh com o 5o argumento = duracao da 1a cena (drop cai no 1o corte).
+if cfg.get('bpm'):
+    bt=60.0/cfg['bpm']; SEGS=[max(2,round(s/(2*bt)))*2*bt for s in SEGS]
+    print('cenas sincronizadas (s):',[round(s,2) for s in SEGS],'| 1o corte em',round(SEGS[0],2),'s')
+total=sum(SEGS)+FINAL
 seg_f=int(SEG*FPS); xf_f=int(XF*FPS); fin_f=int(FINAL*FPS)
 musica=cfg.get('musica_wav') or sys.argv[1]+'.wav'
 salvar(musica,gerar(total,cfg.get('estilo','tropical'),cfg.get('seed',1)))
