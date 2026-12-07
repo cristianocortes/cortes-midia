@@ -1,5 +1,5 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
-"trans": fade|flash|punch|whip (chicote com desfoque), "selo": "Bairro • Cidade-RJ" (fixo),
+"video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque), "selo": "Bairro • Cidade-RJ" (fixo),
 "contagem": true (3-2-1 no fim), final.pergunta/final.segue, "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
@@ -52,6 +52,16 @@ def text_layer(lines, y, sizes, colors=None, shadow=True, bold=None):
     C=np.where(A[...,None]>0, (rgb*al[...,None])/np.maximum(A[...,None],1e-4), 0)
     return C, A[...,None]
 def prep(sc):
+    if sc.get('video'):   # TRECHO DE VIDEO REAL (Cristiano): {"video": arq, "ss": inicio, "seg": dur, "vel": 1.0}
+        cap=cv2.VideoCapture(sc['video']); fps=cap.get(cv2.CAP_PROP_FPS) or 30
+        cap.set(cv2.CAP_PROP_POS_MSEC,sc.get('ss',0)*1000); n=int((sc.get('seg',SEG)+XF)*sc.get('vel',1.0)*fps)+1; fr=[]
+        for _ in range(n):
+            ok,im=cap.read()
+            if not ok: break
+            h,w=im.shape[:2]; s_=max(W/w,H/h); im=cv2.resize(im,(int(w*s_+.5),int(h*s_+.5)),interpolation=cv2.INTER_CUBIC)
+            y=(im.shape[0]-H)//2; x=(im.shape[1]-W)//2; im=im[y:y+H,x:x+W]
+            bl=cv2.GaussianBlur(im,(0,0),1.6); im=cv2.addWeighted(im,1.4,bl,-0.4,0); fr.append(grade(im))
+        return ('vid',fr)
     img=cv2.imread(sc['arquivo']); img=grade(img); h,w=img.shape[:2]
     lado=sc.get('lado','pan')
     if h>=w*0.9:   # foto vertical/quadrada: preenche a largura
@@ -61,7 +71,9 @@ def prep(sc):
     return (lado,big)
 def ease(t): return t*t*(3-2*t)
 def frame_of(p,t,rev,zz=None):
-    kind,big=p; bh,bw=big.shape[:2]
+    kind,big=p
+    if kind=='vid': return big[min(len(big)-1,int(t*(len(big)-1)))]
+    bh,bw=big.shape[:2]
     if kind=='vert':
         z=1+(zz if zz is not None else 0.05)*ease(t); cw=int(W/z*bw/W) if False else int(min(bw,W)/z); ch=int(cw*H/W)
         ch=min(ch,bh); cw=int(ch*W/H)

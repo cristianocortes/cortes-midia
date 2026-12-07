@@ -52,6 +52,8 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 - `"selo": "Bairro • Cidade-RJ"`: selo de localização FIXO do 1º frame até o fim (não sofre transição).
 - `"trans": "whip"`: chicote com desfoque horizontal (0,3 s). Use em 2-4 trocas por vídeo.
 - `"contagem": true`: 3-2-1 no fim da última cena, antes da tela do preço.
+- `{"video": arq, "ss": s, "seg": s, "vel": 1.4}`: trecho de VIDEO real do Cristiano no meio das fotos (mesmos textos, selo e transições).
+- `mix_acervo.sh` agora tem trava: se a música acabar antes do vídeo, começa mais cedo (08/12: o Reel do 169467 ficou sem som no fim porque a música tinha 22 s).
 - `final.pergunta` e `final.segue`: pergunta de interação e pedido para seguir na tela final (use "Segue @imobiliariacortes" / "Segue @cristianocortes.imoveis", frase curta).
 - LOGO NOVA EM POSIÇÕES DIFERENTES (ex.: 49230, fotos 1600x1200): `remover_logo_nova.py` não limpa e as tentativas de 07/12 borraram. Nesse caso, pedir ao Cristiano as fotos originais sem logo.
 
