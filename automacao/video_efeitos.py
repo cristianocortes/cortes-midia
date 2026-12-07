@@ -1,5 +1,6 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
-"trans": fade|flash|punch, "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
+"trans": fade|flash|punch|whip (chicote com desfoque), "selo": "Bairro • Cidade-RJ" (fixo),
+"contagem": true (3-2-1 no fim), final.pergunta/final.segue, "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
 Uso: python3 video_cheio.py config.json
@@ -88,17 +89,33 @@ for i,c in enumerate(cenas):
         sizes=sizes+([40] if cfg.get('gancho_sub') else [])
         cols=[(255,255,255)]*len(ls)+[(190,235,255)]
         bold=[True]*len(ls)+[False]
-        layers.append(text_layer(lines,int(300*S),sizes,cols,bold=bold))
+        layers.append(text_layer(lines,int((420 if cfg.get('selo') else 300)*S),sizes,cols,bold=bold))
     elif c.get('texto'):
         lines=[c['texto']]+([c['sub']] if c.get('sub') else []); sizes=[64]+([38] if c.get('sub') else [])
         layers.append(text_layer(lines,int(1180*S),sizes,[(255,255,255),(215,235,255)],bold=[True,False]))
     else: layers.append(None)
+# SELO DE LOCALIZACAO FIXO (Cristiano 05/12): do 1o frame ao fim, parado por cima de tudo (nao sofre o chicote)
+SELO=None
+if cfg.get('selo'):
+    _im=Image.new('RGBA',(W,H),(0,0,0,0)); _d=ImageDraw.Draw(_im); _f=ImageFont.truetype(FB,int(40*S))
+    _t=cfg['selo']; _w=_d.textlength(_t,font=_f); _pw=int(30*S); _x=(W-_w-_pw-12*S)/2; _y=int(300*S)
+    _d.rounded_rectangle([_x-26*S,_y-14*S,_x+_pw+12*S+_w+26*S,_y+62*S],radius=int(32*S),fill=(0,0,0,120))
+    _cx=_x+_pw/2; _d.ellipse([_cx-13*S,_y+2*S,_cx+13*S,_y+28*S],fill=(255,80,80,255))
+    _d.polygon([(_cx-11*S,_y+20*S),(_cx+11*S,_y+20*S),(_cx,_y+44*S)],fill=(255,80,80,255))
+    _d.ellipse([_cx-5*S,_y+10*S,_cx+5*S,_y+20*S],fill=(255,255,255,255))
+    _d.text((_x+_pw+12*S,_y),_t,font=_f,fill=(255,255,255,255))
+    _a=np.asarray(_im).astype(np.float32)/255; SELO=(_a[...,:3][...,::-1]*255,_a[...,3:4])
+def selo(fr):
+    if SELO is None: return fr
+    return fr*(1-SELO[1])+SELO[0]*SELO[1]
+# CONTAGEM REGRESSIVA 3-2-1 no fim da ultima cena ("contagem": true)
+CONT={n_:text_layer([str(n_)],int(760*S),[240]) for n_ in (1,2,3)} if cfg.get('contagem') else {}
 # final card
 fc=cfg['final']
 fin=Image.new('RGB',(W,H),(14,20,40)); d=ImageDraw.Draw(fin)
 def ct(y,t,f,fill):
     w=d.textlength(t,font=f); d.text(((W-w)/2,y),t,font=f,fill=fill)
-y=int(560*S)
+y=int((400 if fc.get('pergunta') else 560)*S)
 ct(y,'Imobiliária Côrtes',ImageFont.truetype(FB,int(92*S)),(255,255,255)); y+=int(130*S)
 d.line([(W/2-220*S,y),(W/2+220*S,y)],fill=(0,215,255),width=int(5*S)); y+=int(45*S)
 ct(y,'Realizando o seu sonho',ImageFont.truetype(FI,int(48*S)),(200,230,255)); y+=int(140*S)
@@ -107,7 +124,9 @@ ct(y,fc['local'],ImageFont.truetype(FR,int(44*S)),(210,220,235)); y+=int(120*S)
 if fc.get('preco'): ct(y,fc['preco'],ImageFont.truetype(FB,int(84*S)),(0,220,255)); y+=int(115*S)
 if fc.get('extra'): ct(y,fc['extra'],ImageFont.truetype(FR,int(42*S)),(255,255,255)); y+=int(110*S)
 ct(y,'WhatsApp (21) 97662-0027',ImageFont.truetype(FB,int(56*S)),(255,255,255)); y+=int(80*S)
-ct(y,'Cristiano Côrtes · CRECI 78491',ImageFont.truetype(FR,int(40*S)),(210,220,235))
+ct(y,'Cristiano Côrtes · CRECI 78491',ImageFont.truetype(FR,int(40*S)),(210,220,235)); y+=int(85*S)
+if fc.get('pergunta'): ct(y,fc['pergunta'],ImageFont.truetype(FB,int(50*S)),(255,214,90)); y+=int(72*S)
+if fc.get('segue'): ct(y,fc['segue'],ImageFont.truetype(FR,int(34*S)),(200,230,255))
 fin=cv2.cvtColor(np.asarray(fin),cv2.COLOR_RGB2BGR)
 n=len(cenas); SEGS=[c.get('seg',SEG) for c in cenas]
 # SINCRONIA COM A MUSICA: com "bpm" no config, cada cena dura um numero par de batidas (cortes caem na batida).
@@ -151,16 +170,24 @@ for i in range(n):
         tr=cenas[i].get('trans','fade')
         if i>0 and tr=='fade' and k<xf_f:
             prev=scene_frame(i-1,int(SEGS[i-1]*FPS)+k); al=k/xf_f; fr=prev*(1-al)+fr*al
+        if i>0 and tr=='whip' and k<9:   # CHICOTE COM DESFOQUE (0,3 s): passagem lateral com borrao horizontal
+            prev=scene_frame(i-1,int(SEGS[i-1]*FPS)+k); al=ease(k/9); off=int(al*W)
+            comp=np.empty_like(fr); comp[:,:W-off]=prev[:,off:]; comp[:,W-off:]=fr[:,:off]
+            kx=int(1+110*S*np.sin(np.pi*(k+0.5)/9)); fr=cv2.blur(comp,(kx,1))
+        if i==n-1 and CONT:
+            rem=sf-k
+            if rem<=int(1.5*FPS):
+                dg=min(3,max(1,int(np.ceil(rem/(0.5*FPS))))); rgb_,a_=CONT[dg]; fr=fr*(1-a_)+rgb_*a_
         if i>0 and tr=='flash' and k<6:
             fr=fr*(k/6)+255*(1-k/6)
         if i>0 and tr=='punch' and k<8:
             z=1.12-0.12*(k/8); hh,ww=fr.shape[:2]; cw,ch=int(ww/z),int(hh/z); x0,y0=(ww-cw)//2,(hh-ch)//2
             fr=cv2.resize(fr[y0:y0+ch,x0:x0+cw],(ww,hh)); fr=cv2.GaussianBlur(fr,(0,0),max(0.1,3*(1-k/8)))
-        pr.stdin.write(np.clip(fr,0,255).astype(np.uint8).tobytes()); total_frames+=1
+        pr.stdin.write(np.clip(selo(fr),0,255).astype(np.uint8).tobytes()); total_frames+=1
 for k in range(fin_f):
     if k<xf_f:
         prev=scene_frame(n-1,int(SEGS[-1]*FPS)+k); al=k/xf_f; fr=prev*(1-al)+fin*al
     else: fr=fin
-    pr.stdin.write(np.clip(fr,0,255).astype(np.uint8).tobytes()); total_frames+=1
+    pr.stdin.write(np.clip(selo(fr),0,255).astype(np.uint8).tobytes()); total_frames+=1
 pr.stdin.close(); pr.wait()
 print('ok',out,total_frames/FPS,'s', os.path.getsize(out)//1024//1024,'MB')

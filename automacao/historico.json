@@ -276,10 +276,11 @@
   "175672": {
    "ultimo": {
     "IG": "2026-12-05",
-    "TT": "2026-12-05",
-    "FB": "2026-12-05"
+    "TT": "2026-12-08",
+    "FB": "2026-12-08"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "TT 08/12: video de 05/12 encurtado (18 s, sem banheiro) + selo + musica do acervo; FB 08/12 rascunho aprovado de 02/12"
   },
   "175730": {
    "obs": "VENDIDO 01/12: fora do rodizio"
@@ -452,6 +453,20 @@
    },
    "desempenho": {},
    "obs": "Terrenos Limoeiro, a partir de R$ 150 mil (site meta 175000: confirmar)"
+  },
+  "169467": {
+   "ultimo": {
+    "IG": "2026-12-08",
+    "TT": "2026-12-08",
+    "FB": "2026-12-08"
+   },
+   "desempenho": {},
+   "obs": "LOCACAO R$ 2.000/mes: excecao unica do Cristiano (07/12, imovel de amigo). Proxima vez que ele mandar locacao, PERGUNTAR de novo.",
+   "formatos": {
+    "IG": "reel; abertura garagem coberta + promessa; pergunta SIM/NAO",
+    "FB": "reel; abertura chute do aluguel; contagem",
+    "TT": "video 15s; abertura preco na tela; pergunta SIM/NAO"
+   }
   }
  },
  "campeoes": {

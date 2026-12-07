@@ -48,6 +48,13 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 - **TRANSIÇÕES E ESTRATÉGIAS — REGRA DO CRISTIANO (06/12/2026):** usar as transições em alta quando forem relevantes para o imóvel (chicote com desfoque, zoom punch, flash, bumerangue/vai e volta, atravessar a porta, speed ramp) e, sempre que possível, com os cortes NO RITMO DA MÚSICA: em `video_efeitos.py` coloque `"bpm"` (do acervo_*.json) para cada cena durar um número par de batidas, e rode `mix_acervo.sh ... <segundo_do_1o_corte>` para o drop cair no fim do gancho. Todas as estratégias e prompts que o Cristiano já enviou (skill anuncio-imovel-cortes, bloco CRESCIMENTO E ENGAJAMENTO do prompt da tarefa, este README) continuam sendo regra.
 - Textos na tela: curtos e sem obviedade (ex.: "Varanda gourmet", "Churrasqueira"; nunca "Varanda coberta" ou "Churrasqueira e entrada"). Música famosa (Alok, O Rappa etc.) NÃO vai no arquivo: só escolhida no app.
 
+## video_efeitos.py — novidades (07/12/2026)
+- `"selo": "Bairro • Cidade-RJ"`: selo de localização FIXO do 1º frame até o fim (não sofre transição).
+- `"trans": "whip"`: chicote com desfoque horizontal (0,3 s). Use em 2-4 trocas por vídeo.
+- `"contagem": true`: 3-2-1 no fim da última cena, antes da tela do preço.
+- `final.pergunta` e `final.segue`: pergunta de interação e pedido para seguir na tela final (use "Segue @imobiliariacortes" / "Segue @cristianocortes.imoveis", frase curta).
+- LOGO NOVA EM POSIÇÕES DIFERENTES (ex.: 49230, fotos 1600x1200): `remover_logo_nova.py` não limpa e as tentativas de 07/12 borraram. Nesse caso, pedir ao Cristiano as fotos originais sem logo.
+
 ## CAPA DOS VÍDEOS (Cristiano, 07/12/2026) — seguir SEMPRE
 - Todo Reel do Instagram e todo vídeo do TikTok sai com a capa na MELHOR CENA do imóvel (piscina, vista, área de lazer, riacho), não no 1º frame.
   No `create_post`, defina `assets[].video.metadata.thumbnailOffset` (em ms) no frame dessa cena. Extraia o frame (`ffmpeg -ss`) e confira antes:
