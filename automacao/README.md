@@ -57,6 +57,12 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 - `final.pergunta` e `final.segue`: pergunta de interação e pedido para seguir na tela final (use "Segue @imobiliariacortes" / "Segue @cristianocortes.imoveis", frase curta).
 - LOGO NOVA EM POSIÇÕES DIFERENTES (ex.: 49230, fotos 1600x1200): `remover_logo_nova.py` não limpa e as tentativas de 07/12 borraram. Nesse caso, pedir ao Cristiano as fotos originais sem logo.
 
+## IMÓVEL PARA LOCAÇÃO (só quando o Cristiano pedir; cada vez perguntar de novo)
+- Hashtags e SEO DE LOCAÇÃO em todas as redes (Cristiano 07/12): linha 🔎 com "Casa para alugar em CIDADE RJ | locação no BAIRRO, aluguel ...";
+  IG: #aluguel<cidade> #casaparaalugar #imovelparalocacao #<cidade> #imobiliariacortes; FB: #aluguel<cidade> #casaparaalugar #imovelparalocacao;
+  TT: #aluguel<cidade> #casaparaalugar #locacao #imovelparalocacao #aluguel #alugarcasa #casaparalocacao #imovelparaalugar #aluguelrj #<cidade> ... ; título do TikTok com "para alugar" e "Locação".
+- Capa com o texto grande "Alugando imóvel no Centro de <cidade>" (`gancho_tam` 112 + `capa_no_gancho`).
+
 ## CAPA DOS VÍDEOS (Cristiano, 07/12/2026) — seguir SEMPRE
 - Todo Reel do Instagram e todo vídeo do TikTok sai com a capa na MELHOR CENA do imóvel (piscina, vista, área de lazer, riacho), não no 1º frame.
   No `create_post`, defina `assets[].video.metadata.thumbnailOffset` (em ms) no frame dessa cena. Extraia o frame (`ffmpeg -ss`) e confira antes:
