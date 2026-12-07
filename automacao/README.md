@@ -48,6 +48,15 @@ Cada arquivo < 95 MB. Só apagar (git rm) pastas cujos posts já saíram há mai
 - **TRANSIÇÕES E ESTRATÉGIAS — REGRA DO CRISTIANO (06/12/2026):** usar as transições em alta quando forem relevantes para o imóvel (chicote com desfoque, zoom punch, flash, bumerangue/vai e volta, atravessar a porta, speed ramp) e, sempre que possível, com os cortes NO RITMO DA MÚSICA: em `video_efeitos.py` coloque `"bpm"` (do acervo_*.json) para cada cena durar um número par de batidas, e rode `mix_acervo.sh ... <segundo_do_1o_corte>` para o drop cair no fim do gancho. Todas as estratégias e prompts que o Cristiano já enviou (skill anuncio-imovel-cortes, bloco CRESCIMENTO E ENGAJAMENTO do prompt da tarefa, este README) continuam sendo regra.
 - Textos na tela: curtos e sem obviedade (ex.: "Varanda gourmet", "Churrasqueira"; nunca "Varanda coberta" ou "Churrasqueira e entrada"). Música famosa (Alok, O Rappa etc.) NÃO vai no arquivo: só escolhida no app.
 
+## CAPA DOS VÍDEOS (Cristiano, 07/12/2026) — seguir SEMPRE
+- Todo Reel do Instagram e todo vídeo do TikTok sai com a capa na MELHOR CENA do imóvel (piscina, vista, área de lazer, riacho), não no 1º frame.
+  No `create_post`, defina `assets[].video.metadata.thumbnailOffset` (em ms) no frame dessa cena. Extraia o frame (`ffmpeg -ss`) e confira antes:
+  imagem nítida, sem transição/borrão, texto legível. Se o frame do gancho já mostra a melhor cena com a pergunta, pode usar o gancho.
+- Se a área de lazer for DO CONDOMÍNIO (não da casa), a capa tem que mostrar o rótulo "do condomínio" na tela (nunca dar a entender que é da casa).
+  Nesses casos, gere também uma capa dupla (frente da casa em cima + lazer embaixo, 1080x1920) e envie ao Cristiano para ele trocar no app, se quiser.
+- Facebook: o Buffer não aceita escolher capa de vídeo (fica automática); não precisa avisar todo dia.
+- Na legenda do SendUserFile de cada criativo, diga em poucas palavras qual cena é a capa.
+
 ## Estratégia de variedade
 - Cada post = um imóvel diferente; no mesmo dia os 15 das 3 redes são todos diferentes. Na mesma rede, nunca repetir em 7 dias.
 - Faltou imóvel: reaproveitar em OUTRA rede um que saiu há 3+ dias (legenda e vídeo próprios) e avisar quantos faltaram.
