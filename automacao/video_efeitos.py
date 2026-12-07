@@ -1,6 +1,6 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
 "video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque), "selo": "Bairro • Cidade-RJ" (fixo),
-"contagem": true (3-2-1 no fim), final.pergunta/final.segue, "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
+"contagem": true (3-2-1 no fim), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
 Uso: python3 video_cheio.py config.json
@@ -96,7 +96,7 @@ cenas=cfg['fotos']; prepped=[prep(c) for c in cenas]
 layers=[]
 for i,c in enumerate(cenas):
     if i==0:
-        ls=cfg['gancho'].split('\n'); sizes=[86]*len(ls)
+        ls=cfg['gancho'].split('\n'); sizes=[cfg.get('gancho_tam',86)]*len(ls)
         lines=ls+([cfg['gancho_sub']] if cfg.get('gancho_sub') else [])
         sizes=sizes+([40] if cfg.get('gancho_sub') else [])
         cols=[(255,255,255)]*len(ls)+[(190,235,255)]
@@ -168,7 +168,7 @@ def scene_frame(i,k):
     L=layers[i]
     if L is not None:
         rgb,a=L
-        if i==0: op=min(1,k/(0.25*FPS)) * (1 if k<2.6*FPS else max(0,1-(k-2.6*FPS)/(0.3*FPS)))
+        if i==0: op=(1 if cfg.get('capa_no_gancho') else min(1,k/(0.25*FPS))) * (1 if k<2.6*FPS else max(0,1-(k-2.6*FPS)/(0.3*FPS)))
         else: op=min(1,max(0,(k-0.25*FPS)/(0.3*FPS)))
         if op>0:
             # dark gradient behind text for legibility
