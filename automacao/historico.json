@@ -335,9 +335,19 @@
   "179903": {
    "ultimo": {
     "IG": "2026-11-29",
-    "FB": "2026-12-04"
+    "FB": "2026-12-04",
+    "TT": "2026-12-02"
    },
-   "desempenho": {}
+   "desempenho": {
+    "TT_0212": {
+     "views": 21111,
+     "coment": 54,
+     "compart": 112,
+     "curtidas": 412,
+     "tempo_medio_s": 11.83
+    }
+   },
+   "obs": "CAMPEAO absoluto (TT 02/12 14h: 21.111 views; IG 29/11: melhor Reel do mes). Volta 1x/semana em TT e IG com video novo."
   },
   "179905": {
    "ultimo": {
@@ -478,7 +488,8 @@
    "169955",
    "178503"
   ],
-  "regra": "max 1x/semana por rede, intervalo >=3 dias, video e gancho novos"
+  "regra": "max 1x/semana por rede, intervalo >=3 dias, video e gancho novos",
+  "179903": "Casa com piscina R$ 260 mil Parada Ideal (Refugio Encantador): TT 02/12 21.111 views, 54 coment."
  },
  "planos": {
   "2026-12-03/04": {

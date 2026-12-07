@@ -1,3 +1,23 @@
+# ⚠️ ESTRATÉGIA DO TIKTOK — APROVADA PELO CRISTIANO EM 07/12/2026 (substitui a parte do TikTok da regra 1 do bloco CRESCIMENTO no prompt da tarefa)
+Base: relatório do TikTok Studio de 28 dias (34.398 views, +82 seguidores, curtidas 1,88%, comentários 0,23%, compart. 0,39%;
+seguidores ativos das 11h às 20h) + Buffer por vídeo: 61% das views vieram de UM vídeo (02/12 14h, cód. 179903,
+"Casa com piscina por R$ 260 mil? Sim. 😳": 21.111 views, 54 comentários, 112 compart.); mediana dos outros ≈ 320 views.
+Vídeos às 7h-8h foram os piores; tours de 68 s foram mal.
+1. TODO DIA tem TikTok (nunca pular dia), de 2 a 3 por dia, nunca mais de 3:
+   - QUARTA e QUINTA (dias mais fortes): 3 vídeos — 12h, 14h e 19h.
+   - SEG, TER, SEX, SÁB e DOM: 2 vídeos — 14h e 19h.
+   - Nunca antes das 11h nem depois das 20h. 14h é o horário nobre do TikTok (o vídeo que viralizou saiu às 14h de uma quarta).
+2. FÓRMULA QUE VIRALIZOU (usar no vídeo das 14h sempre que possível): preço surpreendente na 1ª frase e na tela
+   ("Casa com piscina por R$ 260 mil? Sim. 😳", "4 suítes por R$ 400 mil") sobre a melhor cena, 12-20 s, pergunta fácil no fim
+   (chute do preço / SIM ou NÃO / 1 ou 2). Faixa R$ 250-450 mil primeiro.
+3. CAMPEÃO 179903 (casa com piscina R$ 260 mil, Parada Ideal) volta no TikTok e no Instagram 1x por semana com vídeo e gancho NOVOS
+   (mín. 3 dias de intervalo). Próxima: quarta 09/12 — TikTok 14h + Instagram 19h30.
+4. 1 VÍDEO POR SEMANA QUE NÃO É ANÚNCIO (dica/curiosidade local), ocupando uma das vagas do dia: ex. "Quanto custa morar em Guapimirim?",
+   "3 bairros de Guapimirim para morar perto da natureza", "Como comprar sua casa com financiamento". Só com dados do site ou do Cristiano,
+   nunca inventar números; vai para aprovação como qualquer post. Sugestão: domingo 14h.
+5. Responder comentários na 1ª hora e fixar a resposta pronta (os 54 comentários foram o que fez o vídeo explodir).
+6. Na segunda-feira, comparar as views da semana com a mediana de ≈ 320 (meta: subir a mediana, não só ter 1 viral).
+
 # Automação de posts — Imobiliária Côrtes
 
 Ferramentas e estratégia usadas pela tarefa agendada diária ("Posts diários Imobiliária Côrtes").
