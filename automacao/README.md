@@ -154,3 +154,8 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - **175730 (casa nova Cotia R$ 369.000) foi VENDIDA (01/12/2026)** — não postar, mesmo que ainda apareça no site.
 - Barreira (174998): o rio fica **nos fundos** do terreno (não "dentro"/"cortando").
 - Casa Bananal (169955): R$ 849.000, aberto a propostas, documentação OK.
+
+## 08/12/2026 — notas
+- Buffer: `upload_asset` pede reconexão do conector; `create_post` aceita `assets: [{"video": {"url": RAW_URL, "metadata": {"thumbnailOffset": ms}}}]` direto (funcionou 08/12).
+- Logo nova do 179903 (1440x1080): `remover_logo_nova.py` e `remover_logo_regressao.py` (teste 08/12) deixam mancha azul visível. Não usar; pedir ao Cristiano as fotos sem logo.
+- Marca d'água de terceiros pequena (ex.: "FERNANDO SOUZA IMÓVEIS" no 171047): inpaint só dos pixels do texto (faixa de ~13 px) resolve.

@@ -220,10 +220,11 @@
   "169476": {
    "ultimo": {
     "IG": "2026-12-04",
-    "TT": "2026-12-04",
-    "FB": "2026-12-03"
+    "TT": "2026-12-09",
+    "FB": "2026-12-09"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs_0912": "Material do Cristiano 08/12. TT 12h gancho preco ('por menos de R$ 250 mil') + SIM/NAO; FB 14h30 abertura sacada + chute do preco"
   },
   "169549": {
    "ultimo": {
@@ -480,6 +481,15 @@
     "FB": "reel; abertura chute do aluguel; contagem",
     "TT": "video 15s; abertura preco na tela; pergunta SIM/NAO"
    }
+  },
+  "171047": {
+   "ultimo": {
+    "IG": "2026-12-09",
+    "FB": "2026-12-09",
+    "TT": "2026-12-10"
+   },
+   "desempenho": {},
+   "obs": "Material do Cristiano 08/12. Fotos pequenas (1400x787; piscina 645x484); marca d'agua de terceiro 'FERNANDO SOUZA IMOVEIS' nas fotos da piscina (07, 22) removida com inpaint. Site: 4.000 m2 no campo x 23.000 m2 na descricao (nao usar area). IG 13h piscina + escolha 1 ou 2; FB 18h30 piscina + SIM/NAO; TT 10/12 12h piscina + chute"
   }
  },
  "campeoes": {
