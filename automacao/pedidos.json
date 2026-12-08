@@ -27,7 +27,12 @@
   "pendente": "IG 49230 19h30 saiu com a versao 1 (fotos); versao 2 (video panoramico) hospedada em midia/2026-12-08/49230/sitio_6lagos_49230_IG_v2_video.mp4 caso ele prefira"
  },
  "2026-12-09": {
-  "status": "PLANO APROVADO (nao e material do Cristiano): montar a grade normal (Plano B/site) INCLUINDO o campeao 179903",
-  "obrigatorio": "179903 casa com piscina R$ 260 mil (Parada Ideal): TikTok 14h + Instagram 19h30, video e gancho NOVOS na formula 'preco surpreendente' (o TT de 02/12 14h teve 21 mil views). Quarta = 3 TikToks (12h, 14h, 19h)."
+  "status": "MATERIAL DO CRISTIANO recebido em 08/12 ~19h (2 links do site). Montar grade de 09/12 com eles + campeao 179903 (TT 14h + IG 19h30). NAO montar Plano B.",
+  "imoveis": [
+   "169476 casa duplex Bananal",
+   "171047 sitio Cadetes Fabres",
+   "179903 campeao (plano aprovado)"
+  ],
+  "obs": "TT 19h de 09/12 ja ocupado pelo 49230 (remarcado no Buffer)."
  }
 }
