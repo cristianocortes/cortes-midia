@@ -159,3 +159,6 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - Buffer: `upload_asset` pede reconexão do conector; `create_post` aceita `assets: [{"video": {"url": RAW_URL, "metadata": {"thumbnailOffset": ms}}}]` direto (funcionou 08/12).
 - Logo nova do 179903 (1440x1080): `remover_logo_nova.py` e `remover_logo_regressao.py` (teste 08/12) deixam mancha azul visível. Não usar; pedir ao Cristiano as fotos sem logo.
 - Marca d'água de terceiros pequena (ex.: "FERNANDO SOUZA IMÓVEIS" no 171047): inpaint só dos pixels do texto (faixa de ~13 px) resolve.
+
+- 08/12 20h: 49325 (casa nova Cotia, fotos 4032x3024 com logo nova) tambem nao limpou: remover_logo_nova.py deixa fantasma ciano e texto borrado; teste de 'desfazer a mistura' por variancia entre 25 fotos ficou pior (descartado). A logo nova esta em quase todo o catalogo: pedir fotos sem logo ao Cristiano.
+- 49325: site diz 2 dormitorios no cabecalho e 3 na descricao; preco 'sem piscina a partir de R$ 459.000' (com piscina sob consulta). Confirmar com o Cristiano antes de postar.
