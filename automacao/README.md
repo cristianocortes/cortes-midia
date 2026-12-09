@@ -1,3 +1,5 @@
+# ⚠️ TIKTOK — ATUALIZAÇÃO DO CRISTIANO EM 08/12/2026 (vale sobre o item 1 abaixo): 2 VÍDEOS POR DIA, todos os dias (inclusive quarta e quinta). Horário nobre = 14h (melhor vídeo do dia, fórmula do preço surpreendente) + 19h. Não criar 3º vídeo sem ele pedir. Grade de 09/12 ficou 12h + 19h (já agendados). Rever na segunda 14/12.
+
 # ⚠️ ESTRATÉGIA DO TIKTOK — APROVADA PELO CRISTIANO EM 07/12/2026 (substitui a parte do TikTok da regra 1 do bloco CRESCIMENTO no prompt da tarefa)
 Base: relatório do TikTok Studio de 28 dias (34.398 views, +82 seguidores, curtidas 1,88%, comentários 0,23%, compart. 0,39%;
 seguidores ativos das 11h às 20h) + Buffer por vídeo: 61% das views vieram de UM vídeo (02/12 14h, cód. 179903,
