@@ -288,10 +288,13 @@
   },
   "176046": {
    "ultimo": {
-    "IG": "2026-12-03",
+    "IG": "2026-12-09",
     "FB": "2026-12-04"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "formatos_0912": {
+    "IG": "reel 19 s; abertura riacho + 'Tem um riacho dentro deste terreno'; pergunta chute do preco; musica To_The_Top (meta)"
+   }
   },
   "178503": {
    "ultimo": {
