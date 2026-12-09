@@ -174,6 +174,7 @@ def scene_frame(i,k):
             # dark gradient behind text for legibility
             fr=fr*(1-a*op)+rgb*(a*op)
     return marca(fr)
+ZF,ZA,ZB=(12,0.6,0.10) if cfg.get('zoom_forte') else (20,0.3,0.05)
 def zoomblur(img,z,amt):
     # amplia o quadro (z) e soma copias em escalas crescentes = desfoque radial de zoom (amt = intensidade)
     hh,ww=img.shape[:2]; acc=np.zeros_like(img); m=5
@@ -202,10 +203,12 @@ for i in range(n):
         if i>0 and tr=='punch' and k<8:
             z=1.12-0.12*(k/8); hh,ww=fr.shape[:2]; cw,ch=int(ww/z),int(hh/z); x0,y0=(ww-cw)//2,(hh-ch)//2
             fr=cv2.resize(fr[y0:y0+ch,x0:x0+cw],(ww,hh)); fr=cv2.GaussianBlur(fr,(0,0),max(0.1,3*(1-k/8)))
-        if i>0 and tr=='zoom' and k<12:   # ZOOM THROUGH (em alta, Cristiano 08/12): mergulha na cena anterior com desfoque radial e sai na nova
-            if k<6: src=scene_frame(i-1,int(SEGS[i-1]*FPS)+k); z=1+0.6*ease(k/6)
-            else: src=fr; z=1.6-0.6*ease((k-6)/6)
-            fr=zoomblur(src,z,0.10*(1-abs(k-5.5)/6.5))
+        if i>0 and tr=='zoom' and k<ZF:   # ZOOM THROUGH (Cristiano 08/12): mergulha na cena anterior com desfoque radial e sai na nova
+            # suave por padrao (Cristiano: 'giro muito rapido'): 0,7 s e zoom ate 1,3x; "zoom_forte": true no config = 0,4 s e 1,6x
+            h_=ZF//2
+            if k<h_: src=scene_frame(i-1,int(SEGS[i-1]*FPS)+k); z=1+ZA*ease(k/h_)
+            else: src=fr; z=1+ZA-ZA*ease((k-h_)/h_)
+            fr=zoomblur(src,z,ZB*(1-abs(k-h_+0.5)/(h_+0.5)))
         pr.stdin.write(np.clip(selo(fr),0,255).astype(np.uint8).tobytes()); total_frames+=1
 for k in range(fin_f):
     if k<xf_f:
