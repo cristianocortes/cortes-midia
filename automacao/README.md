@@ -1,4 +1,10 @@
-# ⚠️ TIKTOK — ATUALIZAÇÃO DO CRISTIANO EM 08/12/2026 (vale sobre o item 1 abaixo): 2 VÍDEOS POR DIA, todos os dias (inclusive quarta e quinta). Horário nobre = 14h (melhor vídeo do dia, fórmula do preço surpreendente) + 19h. Não criar 3º vídeo sem ele pedir. Grade de 09/12 ficou 12h + 19h (já agendados). Rever na segunda 14/12.
+# ⚠️ HORÁRIOS — DECISÃO DO ESTRATEGISTA (08/12/2026, Cristiano delegou: 'analisa você, você é o estrategista')
+Base: Buffer TikTok, 51 vídeos (jul-dez/2026), views por faixa: 07-09h mediana 193 (pior) | 10-12h mediana 392 | 13-15h os 2 virais (17/10 13h55: 17.187; 02/12 14h03: 22.236) e, sem eles, média ≈ 660 (melhor) | 16-18h ≈ 445 | 19-21h mediana 418 (estável).
+- TIKTOK: 2 por dia, todos os dias: 14h (vídeo mais forte, fórmula do preço surpreendente) + 19h. Sem 12h, sem manhã. 3º vídeo só se o Cristiano pedir.
+- INSTAGRAM: 13h + 19h30 (Insights: mais ativos 18h-21h, depois 12h-15h; quarta/quinta para o imóvel mais forte).
+- FACEBOOK: 14h30 + 18h30 (mesmas janelas; sem dado próprio ainda).
+- Na segunda 14/12: refazer esta conta com a semana nova e ajustar. 09/12: TT 169476 passou de 12h para 14h; 10/12: TT 171047 de 12h para 14h.
+- ATENÇÃO rodízio: 169476 já saiu no TikTok em 05/12 17h55 (264 views) com o mesmo gancho; o historico.json não registrava. Sempre conferir no Buffer (sent) antes de repetir.
 
 # ⚠️ ESTRATÉGIA DO TIKTOK — APROVADA PELO CRISTIANO EM 07/12/2026 (substitui a parte do TikTok da regra 1 do bloco CRESCIMENTO no prompt da tarefa)
 Base: relatório do TikTok Studio de 28 dias (34.398 views, +82 seguidores, curtidas 1,88%, comentários 0,23%, compart. 0,39%;
