@@ -159,6 +159,7 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - Instagram/TikTok continuam com a legenda longa da skill (legenda curta só no Facebook). Pedir para compartilhar/seguir, 9:16 e legendas automáticas valem para as 3 redes.
 
 ## Fatos confirmados pelo Cristiano (valem mais que o site)
+- **177083 (área 32.000 m² Cotia, R$ 5,5 mi): tem PROJETO PRÉ-APROVADO para condomínio/loteamento (Cristiano 09/12/2026).** Público: investidores que querem comprar a área toda para condomínio de alto padrão ou loteamento.
 - **175730 (casa nova Cotia R$ 369.000) foi VENDIDA (01/12/2026)** — não postar, mesmo que ainda apareça no site.
 - Barreira (174998): o rio fica **nos fundos** do terreno (não "dentro"/"cortando").
 - Casa Bananal (169955): R$ 849.000, aberto a propostas, documentação OK.
