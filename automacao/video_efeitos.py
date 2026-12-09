@@ -1,5 +1,5 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
-"video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque), "selo": "Bairro • Cidade-RJ" (fixo),
+"video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque)|zoom (zoom through com desfoque radial), "selo": "Bairro • Cidade-RJ" (fixo),
 "contagem": true (3-2-1 no fim), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
@@ -174,6 +174,13 @@ def scene_frame(i,k):
             # dark gradient behind text for legibility
             fr=fr*(1-a*op)+rgb*(a*op)
     return marca(fr)
+def zoomblur(img,z,amt):
+    # amplia o quadro (z) e soma copias em escalas crescentes = desfoque radial de zoom (amt = intensidade)
+    hh,ww=img.shape[:2]; acc=np.zeros_like(img); m=5
+    for j in range(m):
+        zz=z*(1+amt*j/(m-1)); cw,ch=int(ww/zz),int(hh/zz); x0,y0=(ww-cw)//2,(hh-ch)//2
+        acc+=cv2.resize(img[y0:y0+ch,x0:x0+cw],(ww,hh),interpolation=cv2.INTER_LINEAR)
+    return acc/m
 total_frames=0
 for i in range(n):
     sf=int(SEGS[i]*FPS)
@@ -195,6 +202,10 @@ for i in range(n):
         if i>0 and tr=='punch' and k<8:
             z=1.12-0.12*(k/8); hh,ww=fr.shape[:2]; cw,ch=int(ww/z),int(hh/z); x0,y0=(ww-cw)//2,(hh-ch)//2
             fr=cv2.resize(fr[y0:y0+ch,x0:x0+cw],(ww,hh)); fr=cv2.GaussianBlur(fr,(0,0),max(0.1,3*(1-k/8)))
+        if i>0 and tr=='zoom' and k<12:   # ZOOM THROUGH (em alta, Cristiano 08/12): mergulha na cena anterior com desfoque radial e sai na nova
+            if k<6: src=scene_frame(i-1,int(SEGS[i-1]*FPS)+k); z=1+0.6*ease(k/6)
+            else: src=fr; z=1.6-0.6*ease((k-6)/6)
+            fr=zoomblur(src,z,0.10*(1-abs(k-5.5)/6.5))
         pr.stdin.write(np.clip(selo(fr),0,255).astype(np.uint8).tobytes()); total_frames+=1
 for k in range(fin_f):
     if k<xf_f:

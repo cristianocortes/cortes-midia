@@ -162,3 +162,4 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 
 - 08/12 20h: 49325 (casa nova Cotia, fotos 4032x3024 com logo nova) tambem nao limpou: remover_logo_nova.py deixa fantasma ciano e texto borrado; teste de 'desfazer a mistura' por variancia entre 25 fotos ficou pior (descartado). A logo nova esta em quase todo o catalogo: pedir fotos sem logo ao Cristiano.
 - 49325: site diz 2 dormitorios no cabecalho e 3 na descricao; preco 'sem piscina a partir de R$ 459.000' (com piscina sob consulta). Confirmar com o Cristiano antes de postar.
+- 08/12: `video_efeitos.py` ganhou `"trans": "zoom"` (zoom through com desfoque radial, 0,4 s). Cristiano pediu (176046): musica eletronica/de suspense, mais fotos e efeito de zoom; pode passar um pouco de 25 s.
