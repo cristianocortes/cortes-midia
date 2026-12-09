@@ -235,9 +235,9 @@
   },
   "169955": {
    "ultimo": {
-    "IG": "2026-12-04",
+    "IG": "2026-12-10",
     "TT": "2026-12-01",
-    "FB": "2026-12-01"
+    "FB": "2026-12-10"
    },
    "desempenho": {
     "IG_0112": {
@@ -250,6 +250,11 @@
      "views": 113,
      "eng": 7.96
     }
+   },
+   "formatos_1012": {
+    "IG": "reel 27 s 19h30; abertura terraco c/ vista + chute do preco; Right_Where_I_Belong",
+    "FB": "reel 20 s 14h30; abertura cozinha 'Olha o acabamento'; 1 ou 2; Ritmo",
+    "obs": "logo nova removida (remover_logo_nova + limpeza dos pontos ciano); fotos usadas: 01 02 04 05 06 10 11 12 15 16 17 20"
    }
   },
   "171052": {
@@ -494,6 +499,20 @@
    },
    "desempenho": {},
    "obs": "Material do Cristiano 08/12. Fotos pequenas (1400x787; piscina 645x484); marca d'agua de terceiro 'FERNANDO SOUZA IMOVEIS' nas fotos da piscina (07, 22) removida com inpaint. Site: 4.000 m2 no campo x 23.000 m2 na descricao (nao usar area). IG 13h piscina + escolha 1 ou 2; FB 18h30 piscina + SIM/NAO; TT 10/12 12h piscina + chute"
+  },
+  "177083": {
+   "ultimo": {
+    "IG": "2026-12-10",
+    "FB": "2026-12-10",
+    "TT": "2026-12-10"
+   },
+   "desempenho": {},
+   "obs": "Area 32.000 m2 Cotia R$ 5.500.000, cachoeira margeando, casa centenaria; fotos sem logo; foto 41 tem pessoa (nao usar); 01/03 sao mapas",
+   "formatos_1012": {
+    "IG": "reel 28,5 s 13h; cachoeira + 'Uma cachoeira margeia este terreno'; 1 ou 2; Quantum_Heartbeat",
+    "FB": "reel 24 s 18h; palmeiras + '32 mil m2 com cachoeira'; SIM/NAO; New_Year",
+    "TT": "18 s 19h; cachoeira; 1 ou 2; Volcanic_Thrust"
+   }
   }
  },
  "campeoes": {
