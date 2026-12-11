@@ -63,11 +63,13 @@
   "carrossel": "Cristiano 10/12 ~21h: carrossel de captacao (8 laminas 4:5, deslizar) SUBSTITUIU a arte P2 'sozinho' no IG 12h30 (type post) e FB 14h30 (type post), mesmos horarios, tag aprovado, legenda dele. Ele quer o CARROSSEL DE VERDADE (pessoa desliza), nao video. Musica em carrossel de imagens so pelo app (Buffer/API nao adiciona): ele coloca na hora. TT 14h tambem virou o carrossel de 8 laminas (photo mode), legenda TikTok propria (Cristiano 10/12 ~21h). Videos V1 das 19h/19h30/20h30 mantidos. Comentario fixado automatico exige plano pago no Buffer: fixar o link wa.me manualmente no IG. Video do carrossel (midia/2026-12-11/captacao/captacao_carrossel_meta.mp4) ficou guardado, sem uso."
  },
  "2026-12-12": {
-  "status": "MATERIAL DO CRISTIANO recebido em 11/12 ~18h (1o material; ele disse que vai enviar outro). Grade de 12/12 comeca com ele. NAO duplicar; completar as vagas restantes com o proximo material dele (ou Plano B se nao vier).",
+  "status": "MATERIAL DO CRISTIANO recebido em 11/12 ~18h (2 imoveis). Grade de 12/12 COMPLETA com eles (IG 2, FB 2, TT 2). NAO montar Plano B nem duplicar; so a 3a vaga do TikTok (19h-21h) fica livre.",
   "imoveis": [
-   "630391187-14 casa alto padrao Marina, Armacao dos Buzios R$ 3.290.000 (fora do site; ID do portal)"
+   "630391187-14 casa alto padrao Marina, Armacao dos Buzios R$ 3.290.000 (fora do site; ID do portal)",
+   "Casa independente Jose Goncalves, Armacao dos Buzios R$ 195.000 (Cristiano 11/12), 1 quarto, 55 m2, reformada; fora do site"
   ],
-  "posts": "Rascunhos 11/12 (aguardando aprovacao): TT 12h30, FB 14h30, IG 19h30. Vagas livres: IG 12h30-13h30, FB 18h-21h, TT 17h-18h e 19h-21h.",
-  "obs": "Foto do quarto infantil + banheiro tem reflexo de pessoa no vidro do box: NAO usar. Metragem conflitante (descricao: terreno 890 m2 e ~450 m2 construidos; ficha: 894 m2 total e 500 m2 uteis): metragem fora da tela ate o Cristiano confirmar."
+  "posts": "Rascunhos 11/12 (aguardando aprovacao): IG 12h30 Jose Goncalves, TT 12h30 Marina, FB 14h30 Marina, TT 17h30 Jose Goncalves, FB 19h Jose Goncalves, IG 19h30 Marina. Livre: 3o TikTok 19h-21h.",
+  "obs": "Foto do quarto infantil + banheiro tem reflexo de pessoa no vidro do box: NAO usar. Metragem conflitante (descricao: terreno 890 m2 e ~450 m2 construidos; ficha: 894 m2 total e 500 m2 uteis): metragem fora da tela ate o Cristiano confirmar.",
+  "obs_jg": "Jose Goncalves: 2 fotos de quarto sao o mesmo comodo (usar 1 por video). Fotos aereas mostram a regiao, nao a casa: rotular 'Vista aerea da regiao', nunca abrir com elas."
  }
 }
