@@ -1,3 +1,9 @@
+# ⚠️ LOGO OFICIAL NOVA (Cristiano, 12/12/2026) — usar em TODOS os próximos trabalhos
+- Arquivo: `automacao/logo_cortes_dourada.png` (PNG transparente, 2648x1477: ícone de prédios azul + "IMOBILIÁRIA CÔRTES" em letra DOURADA). Original com fundo preto: `logo_cortes_dourada_original_fundo_preto.png`.
+- Substitui a `logo_cortes.png` (texto azul) e o ícone + "Imobiliária Côrtes" escrito à mão nas peças.
+- Onde usar (onde combinar melhor): TELA FINAL dos vídeos (grande, sobre o azul-escuro/preto), última lâmina do carrossel, capa do carrossel de captação, tela de contato. Nunca nos 3 primeiros segundos como abertura, nunca por cima das fotos do imóvel (regra de 02/12 continua).
+- Fica bem sobre fundo escuro (azul-marinho ou preto); em fundo claro o dourado some.
+
 # ⚠️ HORÁRIOS — DECISÃO DO ESTRATEGISTA (08/12/2026, Cristiano delegou: 'analisa você, você é o estrategista')
 Base: Buffer TikTok, 51 vídeos (jul-dez/2026), views por faixa: 07-09h mediana 193 (pior) | 10-12h mediana 392 | 13-15h os 2 virais (17/10 13h55: 17.187; 02/12 14h03: 22.236) e, sem eles, média ≈ 660 (melhor) | 16-18h ≈ 445 | 19-21h mediana 418 (estável).
 - TIKTOK: 2 por dia, todos os dias: 14h (vídeo mais forte, fórmula do preço surpreendente) + 19h. Sem 12h, sem manhã. 3º vídeo só se o Cristiano pedir.
