@@ -22,7 +22,7 @@ NOTA = '*Conforme a apólice e a aprovação do cadastro do inquilino pela segur
 
 # cena: (bg, batidas, transicao de entrada, html). Elementos com class "a" entram em sequencia.
 CENAS = [
- ('for-sale', 10, 'corte', "<h1 class='a' style='font-size:150px'>Seu imóvel está <em>parado?</em></h1><div class='sub a'>Venda ou aluguel <b>sem dor de cabeça</b></div>{ILL}"),
+ ('for-sale', 10, 'corte', "<h1 class='a' style='font-size:172px'>Seu imóvel está <em>parado?</em></h1><div class='sub a'>Venda ou aluguel <b>sem dor de cabeça</b></div>{ILL}"),
  ('flying-drone', 16, 'whip', "{ILL}<div class='k a'>Para vender</div><h1 class='a'>Quanto o seu imóvel <em>realmente vale?</em></h1><div class='it a'>{CK}<span>Avaliação profissional do imóvel</span></div><div class='it a'>{CK}<span>Fotos, vídeos e drone</span></div><div class='it a'>{CK}<span>Portais e anúncios patrocinados</span></div>"),
  ('apartment-rent', 14, 'punch', "{ILL}<div class='k a'>Para alugar</div><h1 class='a'>Aluguel <em>garantido por seguradora</em></h1><div class='it a'>{CK}<span>Especialistas em locação</span></div><div class='it a'>{CK}<span>Administração do contrato e do aluguel</span></div>"),
  ('digital-signature', 16, 'whip', "{ILL}<div class='k a'>Sempre atualizados</div><h1 class='a'>Tudo <em>digital</em>, sem sair de casa</h1><div class='it a'>{CK}<span>Assinatura digital com validade jurídica</span></div><div class='it a'>{CK}<span>Reconhecimento de firma on-line</span></div><div class='it a'>{CK}<span>Atendimento presencial ou on-line</span></div>"),
@@ -36,6 +36,7 @@ CARROSSEL_CAPA = ('for-sale', "{ILL}<div class='brand'><img src='{ICON}'><span>I
 import glob as _g
 _IDIR = _g.glob(str(D / 'node_modules/undraw-svg/**/svgs'), recursive=True)[0]
 def ill(n):
+    return ''
     sv = open(f'{_IDIR}/{n}.svg').read().replace('<svg', '<svg preserveAspectRatio="xMidYMid meet"', 1)
     return f"<div class='ill a'><div class='illc'>{sv}</div></div>"
 
@@ -57,8 +58,8 @@ h1 em{font-style:normal;color:#f0c977}
 .chips{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
 .chips span{background:rgba(8,22,60,.75);border:2px solid #e5be6e;border-radius:60px;padding:CHPpx 30px;font-size:CHpx;font-weight:700}
 .big{font-family:PF;font-weight:900;font-size:BIGpx;line-height:1;color:#f0c977;text-align:center;text-shadow:0 8px 40px rgba(0,0,0,.6)}
-.brand{display:flex;align-items:center;gap:18px;justify-content:center}.brand img{height:96px}.brand span{font-weight:700;font-size:42px}
-.btnw{text-align:center}.btn{display:inline-flex;gap:20px;align-items:center;background:linear-gradient(90deg,#f2d38c,#c9993f);color:#0b1d4d;font-weight:800;border-radius:90px;padding:34px 58px;font-size:BTNpx;box-shadow:0 16px 50px rgba(201,153,63,.5)}
+.brand{display:flex;align-items:center;gap:18px;justify-content:center}.brand img{height:120px}.brand span{font-weight:700;font-size:52px}
+.btnw{text-align:center}.btn{display:inline-flex;gap:20px;align-items:center;background:linear-gradient(90deg,#f2d38c,#c9993f);color:#0b1d4d;font-weight:800;border-radius:90px;padding:38px 62px;font-size:BTNpx;box-shadow:0 16px 50px rgba(201,153,63,.5)}
 .wa{display:flex;font-size:1.3em}
 .slog{font-family:PF;font-style:italic;font-weight:700;font-size:SLOGpx;text-align:center}
 .pills{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}.pills span{border:2px solid #e5be6e;color:#f0c977;border-radius:60px;padding:14px 28px;font-weight:800;font-size:27px;letter-spacing:2px;background:rgba(8,22,60,.7)}
@@ -83,8 +84,8 @@ h1 em{font-style:normal;color:#f0c977}
 .num{position:absolute;right:60px;top:56px;font-size:24px;color:#d4dcf2;letter-spacing:2px;z-index:5}.num b{color:#fff}
 .arr{position:absolute;left:0;right:0;bottom:96px;text-align:center;color:#f0c977;font-weight:800;letter-spacing:4px;font-size:23px;z-index:5}
 """
-V = dict(VH=1920, TOP=350, BOT=490, GAP=18, KS=32, H1=108, SUB=44, ITP=22, IT=44, NOTA=25, CHP=16, CH=35, BIG=250, ILLW=600, ILLH=235, BTN=48, SLOG=42, SELO=300, SELOF=27, FOOT=445)
-C = dict(VH=1350, TOP=105, BOT=135, GAP=18, KS=26, H1=84, SUB=36, ITP=16, IT=34, NOTA=20, CHP=13, CH=30, BIG=190, ILLW=560, ILLH=250, BTN=40, SLOG=36, SELO=60, SELOF=21, FOOT=46)
+V = dict(VH=1920, TOP=382, BOT=485, GAP=30, KS=36, H1=120, SUB=50, ITP=26, IT=50, NOTA=25, CHP=16, CH=40, BIG=320, ILLW=600, ILLH=235, BTN=58, SLOG=50, SELO=300, SELOF=27, FOOT=445)
+C = dict(VH=1350, TOP=105, BOT=135, GAP=30, KS=32, H1=110, SUB=46, ITP=26, IT=44, NOTA=20, CHP=18, CH=40, BIG=300, ILLW=560, ILLH=250, BTN=46, SLOG=40, SELO=60, SELOF=21, FOOT=46)
 
 def css(p):
     s = CSS
