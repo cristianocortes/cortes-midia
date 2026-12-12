@@ -81,5 +81,13 @@
   "v4": "12/12 Cristiano: 7 ANOS de experiencia (nao 6); SEM asterisco/nota da seguradora; mais LENTO (pode aumentar o tempo); LETRAS MAIORES; imagens que dao vida (pessoas negociando, felizes, contrato, drone): ilustracoes unDraw (npm undraw-svg, licenca MIT) em cartao branco. Bancos de foto (Unsplash/Pexels) bloqueados na rede. v4: META 69 s, TT 62 s, carrossel 9. Aguardando aprovacao.",
   "v5": "12/12 Cristiano: figuras/ilustracoes NAO ficaram boas: tirar (captacao SEM figuras, so azul escuro + texto). Letras maiores aprovadas como 'razoaveis' e aumentadas mais um pouco. v5: META 69 s, TT 62 s, carrossel 9. Aguardando aprovacao.",
   "status": "12/12 Cristiano: campanha de captacao (v5) e para TRAFEGO PAGO; ele so vai BAIXAR os arquivos. NAO entra na grade do Buffer, NAO criar rascunhos nem agendar. Pediu para nao editar mais por enquanto (versao final = v5 em midia/2026-12-12/captacao_venda_locacao/v5)."
+ },
+ "2026-12-13": {
+  "status": "MATERIAL DO CRISTIANO recebido em 12/12: 102362 (casa com piscina Jardim Guapimirim, nao aceita financiamento) + ainda falta 1 imovel que ele vai mandar. NAO montar Plano B por cima.",
+  "imoveis": [
+   "102362 casa com piscina Jardim Guapimirim (link do site)",
+   "(pendente: 2o imovel do Cristiano)"
+  ],
+  "obs": "Cristiano 12/12: retirar a CADEIRA AZUL e a TELHA que estao na frente da casa (foto pid=18 do site)."
  }
 }
