@@ -61,6 +61,14 @@ h1 em{font-style:normal;color:#f0c977}
 .selo div{display:flex;gap:12px;align-items:center;background:rgba(6,16,46,.62);border:1px solid rgba(229,190,110,.5);border-radius:40px;padding:12px 26px;font-size:SELOFpx;font-weight:700;letter-spacing:.5px}
 .foot{position:absolute;left:0;right:0;bottom:FOOTpx;text-align:center;font-size:22px;color:#d4dcf2;z-index:5;text-shadow:0 1px 6px #000}
 .foot i{color:#e5be6e;font-style:normal;margin:0 10px}
+.azul{position:absolute;inset:-6%;width:112%;height:112%;background:radial-gradient(120% 70% at 50% 0%,#1f4498 0%,#0f2560 45%,#071331 100%)}
+.azul .grid{position:absolute;inset:0;opacity:.07;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:54px 54px}
+.azul .glow{position:absolute;border-radius:50%}
+.azul .g1{width:1100px;height:1100px;right:-480px;bottom:-420px;background:radial-gradient(circle,rgba(229,190,110,.26),transparent 65%)}
+.azul .g2{width:900px;height:900px;left:-450px;top:8%;background:radial-gradient(circle,rgba(90,160,255,.18),transparent 65%)}
+.scene::before,.scene::after{content:'';position:absolute;width:46px;height:46px;border-color:#d9b46a;z-index:4}
+.scene::before{left:28px;top:28px;border-left:3px solid;border-top:3px solid}.scene::after{right:28px;bottom:28px;border-right:3px solid;border-bottom:3px solid}
+.it{background:rgba(255,255,255,.07)!important}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:9;pointer-events:none}
 .num{position:absolute;right:60px;top:56px;font-size:24px;color:#d4dcf2;letter-spacing:2px;z-index:5}.num b{color:#fff}
 .arr{position:absolute;left:0;right:0;bottom:96px;text-align:center;color:#f0c977;font-weight:800;letter-spacing:4px;font-size:23px;z-index:5}
@@ -80,7 +88,7 @@ def html(cenas, p, carrossel=False):
     for i, (bg, _, _, h) in enumerate(cenas):
         num = f"<div class='num'><b>{i+1:02d}</b> / {len(cenas):02d}</div>" if carrossel else ''
         arr = "<div class='arr'>ARRASTE PARA O LADO →</div>" if carrossel and i < len(cenas) - 1 else ''
-        sc.append(f"<div class='scene' id='s{i}'><img class='bg' src='{b64('bg/'+bg+'.jpg')}'><div class='ov'></div><div class='col'>{fill(h)}</div>{num}{arr}</div>")
+        sc.append(f"<div class='scene' id='s{i}'><div class='bg azul'><div class='grid'></div><div class='glow g1'></div><div class='glow g2'></div></div><div class='col'>{fill(h)}</div>{num}{arr}</div>")
     return f"""<html><head><meta charset='utf-8'><style>{FONTS}{css(p)}</style></head><body>{''.join(sc)}
 <div class='selo'><div>{PIN}<span>Guapimirim · Magé · Teresópolis · Região dos Lagos</span></div></div>
 <div class='foot'>Imobiliária Côrtes CRECI/RJ 9433-J<i>◆</i>Cristiano Côrtes CRECI 78491</div><div class='flash' id='fl'></div></body></html>"""
@@ -91,9 +99,8 @@ JS = """
  let t0=0; window.__cnt=[];
  cfg.forEach((c,i)=>{
   const s=scenes[i], dur=c.dur, st=t0, en=t0+dur; const img=s.querySelector('.bg');
-  const iw=img.naturalWidth*H/img.naturalHeight, rng=Math.max(0,iw-W);
-  const dir=i%2?1:-1; const x0=dir<0?0:-rng*0.55, x1=dir<0?-rng*0.55:0;
-  img.animate([{transform:`translateX(${x0}px) scale(1.04)`},{transform:`translateX(${x1}px) scale(1.12)`}],{delay:st*1000,duration:(dur+T)*1000,fill:'both',easing:'ease-in-out'});
+  const dir=i%2?1:-1;
+  img.animate([{transform:`translate(${-dir*20}px,0) scale(1)`},{transform:`translate(${dir*20}px,-30px) scale(1.06)`}],{delay:st*1000,duration:(dur+T)*1000,fill:'both',easing:'ease-in-out'});
   const tin = i==0?0:T;
   let kin;
   if(c.tr=='whip') kin=[{opacity:1,transform:'translateX(100%)',filter:'blur(18px)'},{opacity:1,transform:'translateX(0)',filter:'blur(0)'}];
@@ -146,7 +153,7 @@ async def carrossel(pasta):
         br = await p.chromium.launch(); pg = await br.new_page(viewport={'width': 1080, 'height': 1350})
         await pg.goto(f"file://{D/'anim_c.html'}"); await pg.wait_for_timeout(800)
         for i in range(len(cenas)):
-            await pg.evaluate("""(i)=>{document.querySelectorAll('.scene').forEach((s,j)=>{s.style.opacity=j==i?1:0;const im=s.querySelector('.bg');const W=1080,H=1350;const iw=im.naturalWidth*H/im.naturalHeight;im.style.transform=`translateX(${-(iw-W)/2}px) scale(1.04)`;});document.querySelectorAll('.cnt').forEach(e=>e.textContent='6')}""", i)
+            await pg.evaluate("""(i)=>{document.querySelectorAll('.scene').forEach((s,j)=>{s.style.opacity=j==i?1:0;});document.querySelectorAll('.cnt').forEach(e=>e.textContent='6')}""", i)
             await pg.screenshot(path=str(out / f'carrossel_{i+1:02d}.png'))
         await br.close()
     print('ok carrossel', len(cenas))
