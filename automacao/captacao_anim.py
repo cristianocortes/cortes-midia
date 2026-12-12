@@ -22,16 +22,22 @@ NOTA = '*Conforme a apólice e a aprovação do cadastro do inquilino pela segur
 
 # cena: (bg, batidas, transicao de entrada, html). Elementos com class "a" entram em sequencia.
 CENAS = [
- ('pool', 8, 'corte', "<h1 class='a' style='font-size:150px'>Seu imóvel está <em>parado?</em></h1><div class='sub a'>Venda ou aluguel <b>sem dor de cabeça</b></div>"),
- ('casa', 10, 'whip', "<div class='k a'>Para vender</div><h1 class='a'>Quanto o seu imóvel <em>realmente vale?</em></h1><div class='it a'>{CK}<span>Avaliação profissional com valor de mercado</span></div><div class='it a'>{CK}<span>Fotos, vídeos e drone</span></div><div class='it a'>{CK}<span>Portais, redes e anúncios patrocinados</span></div>"),
- ('varanda', 10, 'punch', "<div class='k a'>Para alugar</div><h1 class='a'>Aluguel <em>garantido por seguradora</em>*</h1><div class='it a'>{CK}<span>Especialistas em locação</span></div><div class='it a'>{CK}<span>Administração do contrato e do aluguel</span></div><div class='nota a'>{NOTA}</div>"),
- ('sala', 10, 'whip', "<div class='k a'>Sempre atualizados</div><h1 class='a'>Tudo <em>digital</em>, sem sair de casa</h1><div class='it a'>{CK}<span>Assinatura digital com validade jurídica</span></div><div class='it a'>{CK}<span>Reconhecimento de firma on-line</span></div><div class='it a'>{CK}<span>Atendimento presencial ou on-line</span></div>"),
- ('fachada', 10, 'flash', "<div class='k a'>Burocracia? Deixa com a gente</div><h1 class='a'>Do anúncio à <em>entrega das chaves</em></h1><div class='it a'>{CK}<span>Assessoria 100% profissional</span></div><div class='it a'>{CK}<span>Documentação e financiamento</span></div><div class='it a'>{CK}<span>Pós-venda: seguimos com você</span></div>"),
- ('jardim', 12, 'whip', "<div class='k a'>Assessoria em regularização</div><h1 class='a'>Imóvel com <em>pendência?</em> A gente cuida</h1><div class='chips'><span class='a'>Regularização de imóveis</span><span class='a'>Usucapião</span><span class='a'>Inventário judicial e extrajudicial</span><span class='a'>Adjudicação compulsória</span><span class='a'>Revisão contratual de locação</span></div>"),
- ('montanha', 8, 'punch', "<div class='big a'>+<span class='cnt'>6</span></div><h1 class='a' style='font-size:96px;margin-top:-20px'>anos de <em>experiência</em></h1><div class='sub a'>Guapimirim · Magé · Teresópolis<br>Região dos Lagos</div>"),
- ('vista', 12, 'flash', "<div class='brand a'><img src='{ICON}'><span>Imobiliária Côrtes</span></div><h1 class='a' style='font-size:96px'>Vender ou <em>alugar?</em></h1><div class='sub a'>Comenta <b class='g'>1</b> ou <b class='g'>2</b> 👇 ou chame agora</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='slog a'>Imobiliária Côrtes, realizando o seu sonho.</div>"),
+ ('for-sale', 10, 'corte', "<h1 class='a' style='font-size:150px'>Seu imóvel está <em>parado?</em></h1><div class='sub a'>Venda ou aluguel <b>sem dor de cabeça</b></div>{ILL}"),
+ ('flying-drone', 16, 'whip', "{ILL}<div class='k a'>Para vender</div><h1 class='a'>Quanto o seu imóvel <em>realmente vale?</em></h1><div class='it a'>{CK}<span>Avaliação profissional do imóvel</span></div><div class='it a'>{CK}<span>Fotos, vídeos e drone</span></div><div class='it a'>{CK}<span>Portais e anúncios patrocinados</span></div>"),
+ ('apartment-rent', 14, 'punch', "{ILL}<div class='k a'>Para alugar</div><h1 class='a'>Aluguel <em>garantido por seguradora</em></h1><div class='it a'>{CK}<span>Especialistas em locação</span></div><div class='it a'>{CK}<span>Administração do contrato e do aluguel</span></div>"),
+ ('digital-signature', 16, 'whip', "{ILL}<div class='k a'>Sempre atualizados</div><h1 class='a'>Tudo <em>digital</em>, sem sair de casa</h1><div class='it a'>{CK}<span>Assinatura digital com validade jurídica</span></div><div class='it a'>{CK}<span>Reconhecimento de firma on-line</span></div><div class='it a'>{CK}<span>Atendimento presencial ou on-line</span></div>"),
+ ('handshake-deal', 16, 'flash', "{ILL}<div class='k a'>Burocracia? Deixa com a gente</div><h1 class='a'>Do anúncio à <em>entrega das chaves</em></h1><div class='it a'>{CK}<span>Assessoria 100% profissional</span></div><div class='it a'>{CK}<span>Documentação e financiamento</span></div><div class='it a'>{CK}<span>Pós-venda: seguimos com você</span></div>"),
+ ('legal-counsel', 18, 'whip', "{ILL}<div class='k a'>Assessoria em regularização</div><h1 class='a'>Imóvel com <em>pendência?</em> A gente cuida</h1><div class='chips'><span class='a'>Regularização de imóveis</span><span class='a'>Usucapião</span><span class='a'>Inventário judicial e extrajudicial</span><span class='a'>Adjudicação compulsória</span><span class='a'>Revisão contratual de locação</span></div>"),
+ ('contract-signed', 16, 'punch', "{ILL}<div class='k a'>Como funciona</div><div class='it a'><b class='n'>1</b><span>Você chama no WhatsApp</span></div><div class='it a'><b class='n'>2</b><span>Avaliamos o seu imóvel</span></div><div class='it a'><b class='n'>3</b><span>Divulgamos, negociamos e fechamos</span></div>"),
+ ('business-deal', 12, 'whip', "{ILL}<div class='big a'>+<span class='cnt'>7</span></div><h1 class='a' style='margin-top:-10px'>anos de <em>experiência</em></h1><div class='sub a'>Guapimirim · Magé · Teresópolis<br>Região dos Lagos</div>"),
+ ('family', 16, 'flash', "{ILL}<div class='brand a'><img src='{ICON}'><span>Imobiliária Côrtes</span></div><h1 class='a'>Vender ou <em>alugar?</em></h1><div class='sub a'>Comenta <b class='g'>1</b> ou <b class='g'>2</b> 👇 ou chame agora</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='slog a'>Imobiliária Côrtes, realizando o seu sonho.</div>"),
 ]
-CARROSSEL_CAPA = ('pool', "<div class='brand'><img src='{ICON}'><span>Imobiliária Côrtes</span></div><div class='k'>Proprietário em Guapimirim e região</div><h1 style='font-size:112px'>Vender ou <em>alugar</em> seu imóvel?</h1><div class='sub'>Com quem tem <b>mais de 6 anos</b> de mercado</div><div class='pills'><span>VENDA</span><span class='f'>LOCAÇÃO COM SEGURADORA*</span></div>")
+CARROSSEL_CAPA = ('for-sale', "{ILL}<div class='brand'><img src='{ICON}'><span>Imobiliária Côrtes</span></div><h1 style='font-size:104px'>Vender ou <em>alugar</em> seu imóvel?</h1><div class='sub'>Com quem tem <b>mais de 7 anos</b> de mercado</div><div class='pills'><span>VENDA</span><span class='f'>LOCAÇÃO COM SEGURADORA</span></div>")
+import glob as _g
+_IDIR = _g.glob(str(D / 'node_modules/undraw-svg/**/svgs'), recursive=True)[0]
+def ill(n):
+    sv = open(f'{_IDIR}/{n}.svg').read().replace('<svg', '<svg preserveAspectRatio="xMidYMid meet"', 1)
+    return f"<div class='ill a'><div class='illc'>{sv}</div></div>"
 
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
@@ -41,7 +47,7 @@ html,body{width:1080px;height:VHpx;overflow:hidden;background:#081638;font-famil
 .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,46,.28) 0%,rgba(8,22,60,.52) 24%,rgba(8,22,60,.68) 55%,rgba(5,12,34,.9) 100%)}
 .col{position:absolute;left:72px;right:72px;top:TOPpx;bottom:BOTpx;display:flex;flex-direction:column;justify-content:center;gap:GAPpx}
 .k{color:#e5be6e;font-weight:800;letter-spacing:5px;font-size:KSpx;text-transform:uppercase;text-align:center;text-shadow:0 2px 10px rgba(0,0,0,.6)}
-h1{font-family:PF;font-weight:900;font-size:H1px;text-align:center;line-height:1.05;text-shadow:0 4px 24px rgba(0,0,0,.55)}
+h1{font-family:PF;font-weight:900;font-size:H1px;text-align:center;line-height:1.02;text-shadow:0 4px 24px rgba(0,0,0,.55)}
 h1 em{font-style:normal;color:#f0c977}
 .sub{text-align:center;font-size:SUBpx;line-height:1.35;font-weight:600;color:#e6ecfa;text-shadow:0 2px 12px rgba(0,0,0,.7)}
 .sub b{color:#fff}.g{color:#f0c977!important}
@@ -51,7 +57,7 @@ h1 em{font-style:normal;color:#f0c977}
 .chips{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
 .chips span{background:rgba(8,22,60,.75);border:2px solid #e5be6e;border-radius:60px;padding:CHPpx 30px;font-size:CHpx;font-weight:700}
 .big{font-family:PF;font-weight:900;font-size:BIGpx;line-height:1;color:#f0c977;text-align:center;text-shadow:0 8px 40px rgba(0,0,0,.6)}
-.brand{display:flex;align-items:center;gap:18px;justify-content:center}.brand img{height:110px}.brand span{font-weight:700;font-size:44px}
+.brand{display:flex;align-items:center;gap:18px;justify-content:center}.brand img{height:96px}.brand span{font-weight:700;font-size:42px}
 .btnw{text-align:center}.btn{display:inline-flex;gap:20px;align-items:center;background:linear-gradient(90deg,#f2d38c,#c9993f);color:#0b1d4d;font-weight:800;border-radius:90px;padding:34px 58px;font-size:BTNpx;box-shadow:0 16px 50px rgba(201,153,63,.5)}
 .wa{display:flex;font-size:1.3em}
 .slog{font-family:PF;font-style:italic;font-weight:700;font-size:SLOGpx;text-align:center}
@@ -69,12 +75,16 @@ h1 em{font-style:normal;color:#f0c977}
 .scene::before,.scene::after{content:'';position:absolute;width:46px;height:46px;border-color:#d9b46a;z-index:4}
 .scene::before{left:28px;top:28px;border-left:3px solid;border-top:3px solid}.scene::after{right:28px;bottom:28px;border-right:3px solid;border-bottom:3px solid}
 .it{background:rgba(255,255,255,.07)!important}
+.ill{display:flex;justify-content:center}
+.illc{width:ILLWpx;height:ILLHpx;background:linear-gradient(160deg,#ffffff,#eef2fb);border-radius:36px;padding:26px 34px;box-shadow:0 20px 60px rgba(0,0,0,.45),0 0 0 3px rgba(229,190,110,.7);color:#c9993f;display:flex;align-items:center;justify-content:center}
+.illc svg{width:100%;height:100%}
+.n{font-family:PF;color:#f0c977;font-size:1.5em;min-width:1.1em;text-align:center}
 .flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:9;pointer-events:none}
 .num{position:absolute;right:60px;top:56px;font-size:24px;color:#d4dcf2;letter-spacing:2px;z-index:5}.num b{color:#fff}
 .arr{position:absolute;left:0;right:0;bottom:96px;text-align:center;color:#f0c977;font-weight:800;letter-spacing:4px;font-size:23px;z-index:5}
 """
-V = dict(VH=1920, TOP=380, BOT=470, GAP=34, KS=30, H1=104, SUB=44, ITP=26, IT=40, NOTA=25, CHP=20, CH=36, BIG=360, BTN=48, SLOG=42, SELO=300, SELOF=27, FOOT=445)
-C = dict(VH=1350, TOP=150, BOT=150, GAP=28, KS=24, H1=86, SUB=36, ITP=20, IT=32, NOTA=20, CHP=16, CH=29, BIG=250, BTN=40, SLOG=36, SELO=60, SELOF=21, FOOT=46)
+V = dict(VH=1920, TOP=350, BOT=490, GAP=18, KS=32, H1=108, SUB=44, ITP=22, IT=44, NOTA=25, CHP=16, CH=35, BIG=250, ILLW=600, ILLH=235, BTN=48, SLOG=42, SELO=300, SELOF=27, FOOT=445)
+C = dict(VH=1350, TOP=105, BOT=135, GAP=18, KS=26, H1=84, SUB=36, ITP=16, IT=34, NOTA=20, CHP=13, CH=30, BIG=190, ILLW=560, ILLH=250, BTN=40, SLOG=36, SELO=60, SELOF=21, FOOT=46)
 
 def css(p):
     s = CSS
@@ -88,7 +98,7 @@ def html(cenas, p, carrossel=False):
     for i, (bg, _, _, h) in enumerate(cenas):
         num = f"<div class='num'><b>{i+1:02d}</b> / {len(cenas):02d}</div>" if carrossel else ''
         arr = "<div class='arr'>ARRASTE PARA O LADO →</div>" if carrossel and i < len(cenas) - 1 else ''
-        sc.append(f"<div class='scene' id='s{i}'><div class='bg azul'><div class='grid'></div><div class='glow g1'></div><div class='glow g2'></div></div><div class='col'>{fill(h)}</div>{num}{arr}</div>")
+        sc.append(f"<div class='scene' id='s{i}'><div class='bg azul'><div class='grid'></div><div class='glow g1'></div><div class='glow g2'></div></div><div class='col'>{fill(h).replace('{ILL}', ill(bg))}</div>{num}{arr}</div>")
     return f"""<html><head><meta charset='utf-8'><style>{FONTS}{css(p)}</style></head><body>{''.join(sc)}
 <div class='selo'><div>{PIN}<span>Guapimirim · Magé · Teresópolis · Região dos Lagos</span></div></div>
 <div class='foot'>Imobiliária Côrtes CRECI/RJ 9433-J<i>◆</i>Cristiano Côrtes CRECI 78491</div><div class='flash' id='fl'></div></body></html>"""
@@ -116,13 +126,13 @@ JS = """
    s.animate(kout,{delay:(en-T)*1000,duration:T*1000,fill:'forwards',composite:'replace'});
    if(nt=='flash') document.getElementById('fl').animate([{opacity:0},{opacity:.85},{opacity:0}],{delay:(en-T)*1000,duration:T*2*1000,fill:'none'});
   }
-  const els=[...s.querySelectorAll('.a')]; const gap=Math.min(0.55,(dur*0.55)/Math.max(1,els.length));
-  els.forEach((e,j)=>{ e.animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'translateY(0)'}],{delay:(st+0.15+j*gap)*1000,duration:450,fill:'both',easing:'cubic-bezier(.2,.8,.2,1)'}); });
+  const els=[...s.querySelectorAll('.a')]; const gap=Math.min(0.95,(dur*0.5)/Math.max(1,els.length));
+  els.forEach((e,j)=>{ e.animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'translateY(0)'}],{delay:(st+0.2+j*gap)*1000,duration:650,fill:'both',easing:'cubic-bezier(.2,.8,.2,1)'}); });
   const b=s.querySelector('.btn'); if(b) b.animate([{transform:'scale(1)'},{transform:'scale(1.07)'},{transform:'scale(1)'}],{delay:(st+1.5)*1000,duration:900,iterations:20,fill:'none'});
-  const cn=s.querySelector('.cnt'); if(cn) window.__cnt.push([cn,st+0.2,1.4]);
+  const cn=s.querySelector('.cnt'); if(cn) window.__cnt.push([cn,st+0.8,2.2]);
   t0=en;
  });
- window.seek=(t)=>{ document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000;}); window.__cnt.forEach(([e,s,d])=>{e.textContent=Math.max(1,Math.min(6,Math.ceil(6*(t-s)/d)));}); };
+ window.seek=(t)=>{ document.getAnimations().forEach(a=>{a.pause();a.currentTime=t*1000;}); window.__cnt.forEach(([e,s,d])=>{e.textContent=Math.max(1,Math.min(7,Math.ceil(7*(t-s)/d)));}); };
  return t0;
 }
 """
@@ -130,11 +140,11 @@ JS = """
 async def video(bpm, saida):
     bt = 60 / bpm
     cfg = [{'dur': b * bt, 'tr': tr} for (_, b, tr, _) in CENAS]
-    (D / 'anim_v.html').write_text(html(CENAS, V))
-    fr = D / 'frames'; shutil.rmtree(fr, ignore_errors=True); fr.mkdir()
+    (D / f'anim_v{int(bpm)}.html').write_text(html(CENAS, V))
+    fr = D / ('frames_'+str(int(bpm))); shutil.rmtree(fr, ignore_errors=True); fr.mkdir()
     async with async_playwright() as p:
         br = await p.chromium.launch(); pg = await br.new_page(viewport={'width': 1080, 'height': 1920})
-        await pg.goto(f"file://{D/'anim_v.html'}"); await pg.wait_for_timeout(800)
+        await pg.goto(f"file://{D/f'anim_v{int(bpm)}.html'}"); await pg.wait_for_timeout(800)
         total = await pg.evaluate(JS, cfg); n = int(total * 30)
         for k in range(n):
             await pg.evaluate(f'seek({k/30})')
@@ -153,7 +163,7 @@ async def carrossel(pasta):
         br = await p.chromium.launch(); pg = await br.new_page(viewport={'width': 1080, 'height': 1350})
         await pg.goto(f"file://{D/'anim_c.html'}"); await pg.wait_for_timeout(800)
         for i in range(len(cenas)):
-            await pg.evaluate("""(i)=>{document.querySelectorAll('.scene').forEach((s,j)=>{s.style.opacity=j==i?1:0;});document.querySelectorAll('.cnt').forEach(e=>e.textContent='6')}""", i)
+            await pg.evaluate("""(i)=>{document.querySelectorAll('.scene').forEach((s,j)=>{s.style.opacity=j==i?1:0;});document.querySelectorAll('.cnt').forEach(e=>e.textContent='7')}""", i)
             await pg.screenshot(path=str(out / f'carrossel_{i+1:02d}.png'))
         await br.close()
     print('ok carrossel', len(cenas))

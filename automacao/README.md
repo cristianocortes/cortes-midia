@@ -178,3 +178,4 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 ## captacao_anim.py (12/12/2026) — vídeo animado de captação
 - `python3 captacao_anim.py video BPM saida_mudo.mp4` / `python3 captacao_anim.py carrossel pasta`: cenas em HTML (fotos reais ao fundo com pan lento, textos entrando um a um, chicote/punch/flash, contador), renderizadas quadro a quadro com Playwright; cada cena dura N batidas da música. Precisa das fontes `@fontsource/playfair-display` e `@fontsource/montserrat` (npm) na pasta do script e de `bg/*.jpg` + `icon.png`.
 - Cristiano (12/12): textos precisam de TEMPO PARA LER — cada cena 4-6 s, itens entrando em sequência; nada de lâmina passando em 2 s.
+- 12/12 (Cristiano): captação = 7 anos de experiência; sem asterisco; cenas de 7-9 s (mais lento, pode passar de 60 s); letras grandes; ilustrações unDraw (`npm i undraw-svg@2.0.0`, MIT) de pessoas negociando, contrato, drone, família feliz, em cartão branco sobre o azul.
