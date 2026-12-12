@@ -174,3 +174,7 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - 08/12: `video_efeitos.py` ganhou `"trans": "zoom"` (zoom through com desfoque radial, 0,4 s). Cristiano pediu (176046): musica eletronica/de suspense, mais fotos e efeito de zoom; pode passar um pouco de 25 s.
 - PREFERENCIA DO CRISTIANO (08/12, Reel 176046): fotos DEVAGAR (~3 s cada, pode passar de 25 s), zoom suave (padrao novo do `trans: zoom`; `zoom_forte` so se ele pedir), MANTER o vai e volta (bumerangue), nao repetir a piscina (1x, no meio), riacho/destaque natural no fim.
 - 09/12: LOGO NOVA em 4032x3024 (169955): `remover_logo_nova.py` + limpeza dos pontinhos ciano que sobram (mascara B-R>45, G-R>35, G>0,8B na caixa central 38-62% x 36-66% y, dilata 9 px, inpaint TELEA) deixou as fotos limpas. Revisar lado a lado e descartar as que ficam com mancha.
+
+## captacao_anim.py (12/12/2026) — vídeo animado de captação
+- `python3 captacao_anim.py video BPM saida_mudo.mp4` / `python3 captacao_anim.py carrossel pasta`: cenas em HTML (fotos reais ao fundo com pan lento, textos entrando um a um, chicote/punch/flash, contador), renderizadas quadro a quadro com Playwright; cada cena dura N batidas da música. Precisa das fontes `@fontsource/playfair-display` e `@fontsource/montserrat` (npm) na pasta do script e de `bg/*.jpg` + `icon.png`.
+- Cristiano (12/12): textos precisam de TEMPO PARA LER — cada cena 4-6 s, itens entrando em sequência; nada de lâmina passando em 2 s.
