@@ -1,6 +1,6 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
 "video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque)|zoom (zoom through com desfoque radial), "selo": "Bairro • Cidade-RJ" (fixo),
-"contagem": true (3-2-1 no fim), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
+"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
 Uso: python3 video_cheio.py config.json
@@ -70,6 +70,7 @@ def prep(sc):
     s=H/h*1.02; big=cv2.resize(img,(int(w*s),int(h*s)),interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_CUBIC)
     return (lado,big)
 def ease(t): return t*t*(3-2*t)
+MOV=None
 def frame_of(p,t,rev,zz=None):
     kind,big=p
     if kind=='vid': return big[min(len(big)-1,int(t*(len(big)-1)))]
@@ -80,9 +81,22 @@ def frame_of(p,t,rev,zz=None):
         x=(bw-cw)//2; maxy=bh-ch; y=int((1-ease(t))*maxy*0.5+maxy*0.25)
         return cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
     if kind=='pan':
-        z=1+(zz if zz is not None else 0.04)*ease(t); cw=int(W/z); ch=int(H/z)
-        maxx=bw-cw; x=int((1-ease(t) if rev else ease(t))*maxx); y=(bh-ch)//2
-        return cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
+        # MOVIMENTOS (Cristiano 12/12: variar zoom/movimento, sempre com o ambiente inteiro):
+        # "mov": "pan" (padrao) | "rampa" (lento-rapido-lento, speed ramp) | "revela" (comeca perto 1,22x e abre ate a foto inteira enquanto percorre)
+        #        | "inclina" (leve giro de 2,5 graus que se endireita, estilo comercial) | "mergulho" (push-in forte ate 1,16x)
+        mov=MOV or 'pan'; e=ease(t)
+        if mov=='rampa': e=ease(ease(t))
+        if mov=='revela': z=1.22-0.22*ease(t)
+        elif mov=='mergulho': z=1+0.16*ease(t)
+        elif mov=='inclina': z=1.09
+        else: z=1+(zz if zz is not None else 0.04)*e
+        cw=int(W/z); ch=int(H/z); maxx=bw-cw; x=int((1-e if rev else e)*maxx); y=(bh-ch)//2
+        if mov=='revela': y=int((bh-ch)*(0.5+0.3*(1-ease(t))*(1 if rev else -1)))
+        out_=cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
+        if mov=='inclina':
+            ang=(2.5 if rev else -2.5)*(1-ease(t)); M=cv2.getRotationMatrix2D((W/2,H/2),ang,1.0)
+            out_=cv2.warpAffine(out_,M,(W,H),borderMode=cv2.BORDER_REFLECT)
+        return out_
     # recorte lateral (fora da logo do meio): zoom 1.15 -> 1.22 ancorado na borda externa.
     # Com zoom >= 1.15 a janela 9:16 cobre no maximo 36,7% da largura de uma foto 4:3; a logo comeca em 38,6%.
     z0=bh/H  # big foi escalada para altura H*1.02
@@ -131,9 +145,9 @@ y=int((400 if fc.get('pergunta') else 560)*S)
 _LD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'logo_cortes_dourada.png')
 if os.path.exists(_LD):   # LOGO OFICIAL NOVA (Cristiano 12/12/2026): icone azul + nome dourado na tela final
     fin=Image.new('RGB',(W,H),(6,10,24)); d=ImageDraw.Draw(fin)
-    _L=Image.open(_LD).convert('RGBA'); _lw=int(600*S); _L=_L.resize((_lw,int(_L.size[1]*_lw/_L.size[0])),Image.LANCZOS)
-    y=int((290 if fc.get('pergunta') else 400)*S); fin.paste(_L,(int((W-_lw)/2),y),_L); y+=_L.size[1]+int(30*S)
-    ct(y,'Realizando o seu sonho',ImageFont.truetype(FI,int(44*S)),(229,190,110)); y+=int(105*S)
+    _L=Image.open(_LD).convert('RGBA'); _lw=int(520*S); _L=_L.resize((_lw,int(_L.size[1]*_lw/_L.size[0])),Image.LANCZOS)
+    y=int((385 if fc.get('pergunta') else 430)*S); fin.paste(_L,(int((W-_lw)/2),y),_L); y+=_L.size[1]+int(30*S)
+    ct(y,'Realizando o seu sonho',ImageFont.truetype(FI,int(42*S)),(229,190,110)); y+=int(90*S)
 else:
     ct(y,'Imobiliária Côrtes',ImageFont.truetype(FB,int(92*S)),(255,255,255)); y+=int(130*S)
     d.line([(W/2-220*S,y),(W/2+220*S,y)],fill=(0,215,255),width=int(5*S)); y+=int(45*S)
@@ -171,6 +185,7 @@ def marca(fr):
 def scene_frame(i,k):
     sf=int(SEGS[i]*FPS); t=k/(sf+xf_f); c=cenas[i]
     if c.get('efeito')=='bumerangue': t=1-abs(2*min(t,1)-1)   # vai e volta (pan/zoom)
+    global MOV; MOV=c.get('mov')
     fr=frame_of(prepped[i],min(t,1),c.get('rev',i%2==1),c.get('zoom')).astype(np.float32)
     L=layers[i]
     if L is not None:
@@ -205,6 +220,10 @@ for i in range(n):
             rem=sf-k
             if rem<=int(1.5*FPS):
                 dg=min(3,max(1,int(np.ceil(rem/(0.5*FPS))))); rgb_,a_=CONT[dg]; fr=fr*(1-a_)+rgb_*a_
+        if i>0 and tr=='whip_v' and k<9:   # CHICOTE VERTICAL (12/12): a cena nova sobe por baixo com borrao vertical
+            prev=scene_frame(i-1,int(SEGS[i-1]*FPS)+k); al=ease(k/9); off=int(al*H)
+            comp=np.empty_like(fr); comp[:H-off]=prev[off:]; comp[H-off:]=fr[:off]
+            ky=int(1+150*S*np.sin(np.pi*(k+0.5)/9)); fr=cv2.blur(comp,(1,ky))
         if i>0 and tr=='flash' and k<6:
             fr=fr*(k/6)+255*(1-k/6)
         if i>0 and tr=='punch' and k<8:
