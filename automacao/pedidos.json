@@ -83,12 +83,13 @@
   "status": "12/12 Cristiano: campanha de captacao (v5) e para TRAFEGO PAGO; ele so vai BAIXAR os arquivos. NAO entra na grade do Buffer, NAO criar rascunhos nem agendar. Pediu para nao editar mais por enquanto (versao final = v5 em midia/2026-12-12/captacao_venda_locacao/v5)."
  },
  "2026-12-13": {
-  "status": "MATERIAL DO CRISTIANO recebido em 12/12: 102362 (casa com piscina Jardim Guapimirim, nao aceita financiamento) + ainda falta 1 imovel que ele vai mandar. NAO montar Plano B por cima.",
+  "status": "MATERIAL DO CRISTIANO recebido em 12/12: 102362 + 181559. Grade de 13/12 com os dois. NAO montar Plano B.",
   "imoveis": [
    "102362 casa com piscina Jardim Guapimirim (link do site)",
-   "(pendente: 2o imovel do Cristiano)"
+   "181559 casa de condominio Sunset Villas II, Praia Rasa, Armacao dos Buzios (link do site, 12/12)"
   ],
   "obs": "Cristiano 12/12: retirar a CADEIRA AZUL e a TELHA que estao na frente da casa (foto pid=18 do site).",
-  "fotos_102362": "12/12: logo nova removida com LaMa em todas as 18 fotos (p102362/final); cadeira azul e caixote/telha laranja removidos das fotos 01 e 17; foto 02 (piscina, so 1280x720) limpa da logo grande, coluna reconstruida. Preco site R$ 170.000. Documentacao: POSSE (sem RGI individual, IPTU em nome do detentor, possibilidade de usucapiao) - NAO usar 'Documentacao OK'; NAO aceita financiamento."
+  "fotos_102362": "12/12: logo nova removida com LaMa em todas as 18 fotos (p102362/final); cadeira azul e caixote/telha laranja removidos das fotos 01 e 17; foto 02 (piscina, so 1280x720) limpa da logo grande, coluna reconstruida. Preco site R$ 170.000. Documentacao: POSSE (sem RGI individual, IPTU em nome do detentor, possibilidade de usucapiao) - NAO usar 'Documentacao OK'; NAO aceita financiamento.",
+  "obs_181559": "Cristiano 12/12: escolher so as fotos mais bonitas/de mais qualidade (a maioria das bonitas); videos VARIADOS entre si (tipo de zoom, movimento), sempre com o ambiente inteiro; transicoes em alta, estilo comercial de TV. Mandar o video para ele aprovar."
  }
 }
