@@ -185,3 +185,10 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - `python3 captacao_anim.py video BPM saida_mudo.mp4` / `python3 captacao_anim.py carrossel pasta`: cenas em HTML (fotos reais ao fundo com pan lento, textos entrando um a um, chicote/punch/flash, contador), renderizadas quadro a quadro com Playwright; cada cena dura N batidas da música. Precisa das fontes `@fontsource/playfair-display` e `@fontsource/montserrat` (npm) na pasta do script e de `bg/*.jpg` + `icon.png`.
 - Cristiano (12/12): textos precisam de TEMPO PARA LER — cada cena 4-6 s, itens entrando em sequência; nada de lâmina passando em 2 s.
 - 12/12 (Cristiano): captação = 7 anos de experiência; sem asterisco; cenas de 7-9 s (mais lento, pode passar de 60 s); letras grandes. ILUSTRAÇÕES (unDraw) REPROVADAS pelo Cristiano: captação sem figuras, só azul escuro + texto grande.
+
+## LOGO NOVA com LaMa (12/12/2026) — melhor que o FSR
+- `pip install --break-system-packages torch torchvision && pip install --break-system-packages --no-deps simple-lama-inpainting` (modelo baixa do GitHub na 1ª vez).
+- `python3 remover_logo_nova.py pasta --so-mascara && python3 remover_logo_lama.py pasta` (uma foto por vez; ~50 s/foto em CPU; rodar com nohup, o processo único estourava memória).
+- Sobra às vezes um pedacinho ciano no centro: 2ª passada com máscara de ciano (B-R>40, G-R>25, B>120) na caixa central + LaMa.
+- Mesma técnica tira objetos pedidos pelo Cristiano (ex.: cadeira azul e caixote do 102362): máscara retangular no objeto + LaMa no recorte. Só objetos soltos (cadeira, balde, caixote); nunca alterar o imóvel.
+- Foto com proporção diferente das outras (ex.: 1280x720) fica de fora do script: limpar à parte.

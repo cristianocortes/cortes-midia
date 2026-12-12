@@ -56,6 +56,10 @@ m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
 m = cv2.dilate(m, np.ones((9, 9), np.uint8))
 
 out_dir = os.path.join(pasta, 'limpa'); os.makedirs(out_dir, exist_ok=True)
+# 12/12/2026: salva a mascara para o preenchimento com LaMa (remover_logo_lama.py), bem mais limpo que o FSR
+np.savez_compressed(os.path.join(out_dir, '_mascara.npz'), m=m, x0=x0, y0=y0, TW=TW, TH=TH)
+if '--so-mascara' in sys.argv:
+    print('mascara salva'); sys.exit(0)
 thumbs = []
 for f, im in zip(fs, ims):
     pad = 60
