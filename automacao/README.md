@@ -1,3 +1,16 @@
+# ⚠️ INSTRUÇÃO FIXA "FAZ UM ÂNGULO 360" (Cristiano, 13/12/2026)
+Quando o Cristiano mandar uma foto bem aberta (panorâmica, ultra-wide 0.5x ou 360°) e pedir "faz um ângulo 360", "faz o 360" ou parecido, seguir sem ele precisar explicar:
+1. IDENTIFICAR antes de começar e dizer o tipo e o giro possível: `python3 automacao/angulo360.py foto.jpg --so-diagnostico`
+   - 360° completa (2:1, fecha o círculo) → giro de 360°; panorâmica comum → deslize de ponta a ponta; ultra-wide 0.5x → pouco giro (até 90°): avisar que é melhor tirar panorâmica.
+2. CAMINHO PRINCIPAL (100% fiel, nada gerado): `python3 automacao/angulo360.py foto.jpg saida.mp4 [--selo "Bairro • Cidade-RJ"]`
+   - 360: câmera virtual girando na própria foto (perspectiva retilínea, sem olho de peixe, pitch 0 = paredes retas), FOV vertical 90° (≈59° horizontal; ajustável com --fov), 22 s por volta.
+   - Panorâmica/ultra: recorte 9:16 deslizando da esquerda para a direita (8-25 s conforme a largura).
+   - 1080x1920, 30 fps, velocidade constante com início/fim suaves, sem áudio (música do acervo depois com mix_acervo.sh: meta/ IG/FB, tiktok/ TikTok). Gera `<saida>_revisao.jpg` com 6 quadros: conferir antes de enviar.
+   - O script avisa foto escura, borrada, torta, emenda visível e baixa resolução → repassar ao Cristiano com a dica: celular na altura do peito, girar sem sair do lugar, luzes acesas e janelas abertas.
+3. CAMINHO ALTERNATIVO (gerador de vídeo) SÓ SE ELE PEDIR. Prompt: "Smooth slow 360-degree camera rotation inside this [room type], camera fixed at chest height in the center of the room, only rotating clockwise, no walking. Use the panoramic reference image as the exact layout of the whole room. Keep every wall, window, door, furniture, floor, ceiling, colors and lighting exactly as in the image. Do not add, remove, move or change any object. Realistic real estate tour, natural daylight, steady gimbal motion, straight vertical lines, no fisheye, no people, no text, no distortion. 10 seconds." Negativo: "people, text, watermark, extra furniture, changed layout, warped walls, bent lines, fisheye, blur, flicker, cartoon, CGI look, fast movement, zoom".
+4. ENTREGA: (a) o .mp4 pronto; (b) legenda da Imobiliária Côrtes com WhatsApp (21) 97662-0027 e hashtags da região; (c) o que conferir antes de postar.
+5. NÃO PODE FALHAR: imóvel exatamente como na foto; nunca mencionar inteligência artificial na legenda/post; só escrever "360°" na legenda se a foto cobrir o cômodo inteiro (tipo 360).
+
 # ⚠️ LOGO OFICIAL NOVA (Cristiano, 12/12/2026) — usar em TODOS os próximos trabalhos
 - Arquivo: `automacao/logo_cortes_dourada.png` (PNG transparente, 2648x1477: ícone de prédios azul + "IMOBILIÁRIA CÔRTES" em letra DOURADA). Original com fundo preto: `logo_cortes_dourada_original_fundo_preto.png`.
 - Substitui a `logo_cortes.png` (texto azul) e o ícone + "Imobiliária Côrtes" escrito à mão nas peças.
