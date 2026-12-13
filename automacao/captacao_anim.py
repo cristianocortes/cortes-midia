@@ -34,7 +34,7 @@ CENAS = [
 ]
 CARROSSEL_CAPA = ('for-sale', "{ILL}<div class='brand'><img src='{ICON}'><span>Imobiliária Côrtes</span></div><h1 style='font-size:104px'>Vender ou <em>alugar</em> seu imóvel?</h1><div class='sub'>Com quem tem <b>mais de 7 anos</b> de mercado</div><div class='pills'><span>VENDA</span><span class='f'>LOCAÇÃO COM SEGURADORA</span></div>")
 import glob as _g
-_IDIR = _g.glob(str(D / 'node_modules/undraw-svg/**/svgs'), recursive=True)[0]
+_IDIR = (_g.glob(str(D / 'node_modules/undraw-svg/**/svgs'), recursive=True) or [''])[0]  # figuras desativadas (Cristiano 12/12)
 def ill(n):
     return ''
     sv = open(f'{_IDIR}/{n}.svg').read().replace('<svg', '<svg preserveAspectRatio="xMidYMid meet"', 1)
