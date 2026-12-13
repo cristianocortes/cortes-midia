@@ -1,3 +1,12 @@
+# ⚠️ ESTRATÉGIA DE CAPTAÇÃO (VENDA + ALUGUEL) — APROVADA PELO CRISTIANO EM 13/12/2026
+Base: captação orgânica de 11/12 (vídeos longos institucionais) teve IG 25-55 views, TT 63-67 views, ~2 s assistidos, 0 comentários.
+1. Orgânico: série curta "Proprietário" 2x por semana (SEGUNDA e SEXTA), alternando VENDA e ALUGUEL, ocupando vagas do dia (os outros dias são de imóveis).
+2. Formato: 15-21 s (TT 15-16 s), dor do proprietário escrita JÁ NO 1º QUADRO (sem animação de entrada no gancho), 1 ideia por vídeo, pergunta fácil na tela (SIM/NÃO ou 1/2, alternando tipos), WhatsApp + logo dourada na tela final.
+   Ferramenta: `python3 automacao/divulgacao_anim.py config.json` (configs de exemplo em `automacao/divulgacao_cfg/`), depois `mix_acervo.sh` com música do acervo certo. Visual aprovado: azul-escuro, letras grandes, SEM fotos de imóveis e SEM figuras.
+3. Conteúdo só com fatos do Cristiano: avaliação profissional; fotos, vídeos e drone; redes, portais e anúncios patrocinados; documentação e financiamento até a entrega das chaves; pós-venda; aluguel garantido por seguradora (sem asterisco); especialistas em locação; administração do contrato e do aluguel; revisão contratual; assinatura digital com validade jurídica; firma reconhecida on-line; +7 anos; regularização/usucapião/inventário/adjudicação. Regiões: Guapimirim, Magé, Teresópolis, Região dos Lagos. Nunca prometer venda, prazo ou resultado.
+4. Versão longa (v5) só no tráfego pago (Click-to-WhatsApp), fora do Buffer.
+5. Medir: contatos de proprietários no WhatsApp por semana + comentários (não só views). Prova com imóvel alto padrão divulgado por nós só se ele aprovar.
+
 # ⚠️ INSTRUÇÃO FIXA "FAZ UM ÂNGULO 360" (Cristiano, 13/12/2026)
 Quando o Cristiano mandar uma foto bem aberta (panorâmica, ultra-wide 0.5x ou 360°) e pedir "faz um ângulo 360", "faz o 360" ou parecido, seguir sem ele precisar explicar:
 1. IDENTIFICAR antes de começar e dizer o tipo e o giro possível: `python3 automacao/angulo360.py foto.jpg --so-diagnostico`
