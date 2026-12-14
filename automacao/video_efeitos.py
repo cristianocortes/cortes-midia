@@ -1,6 +1,6 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
 "video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque)|zoom (zoom through com desfoque radial), "selo": "Bairro • Cidade-RJ" (fixo),
-"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca com balanco do passo), "trans": "piscar" (14/12, piscar de olho estilo TV), "segue_faixa" (14/12, faixa dourada pedindo para seguir). A MUSICA GERADA AQUI E SO PROVISORIA:
+"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca para frente, firme), "trans": "entra_esq"|"entra_dir" (14/12, imagem nova entra de um lado e depois do outro, empurrando a anterior; Cristiano gostou desse estilo), "trans": "corte" (14/12, corte seco num piscar de olhos: a imagem troca na hora; PADRAO pedido pelo Cristiano). EVITAR: piscar (palpebra), inclina, bumerangue, rampa = imagem "dancando", "segue_faixa" (14/12, faixa dourada pedindo para seguir). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
 Uso: python3 video_cheio.py config.json
@@ -71,15 +71,16 @@ def prep(sc):
     return (lado,big)
 def ease(t): return t*t*(3-2*t)
 MOV=None
+FOCO=0.5
 def frame_of(p,t,rev,zz=None):
     kind,big=p
     if kind=='vid': return big[min(len(big)-1,int(t*(len(big)-1)))]
     bh,bw=big.shape[:2]
     if kind=='vert':
-        z=1+((0.14 if MOV=='caminhar' else zz if zz is not None else 0.05))*ease(t); cw=int(W/z*bw/W) if False else int(min(bw,W)/z); ch=int(cw*H/W)
+        z=1+((0.14 if MOV=='caminhar' else 0.10 if MOV=='fixo' else zz if zz is not None else 0.05))*ease(t); cw=int(W/z*bw/W) if False else int(min(bw,W)/z); ch=int(cw*H/W)
         ch=min(ch,bh); cw=int(ch*W/H)
         x=(bw-cw)//2; maxy=bh-ch; y=int((1-ease(t))*maxy*0.5+maxy*0.25)
-        if MOV=='caminhar': y=int(np.clip(y+np.sin(t*2*np.pi*3.2)*0.012*ch,0,maxy)); x=int(np.clip(x+np.sin(t*2*np.pi*1.6)*0.01*cw,0,bw-cw))
+        if MOV=='fixo': y=maxy//2
         return cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
     if kind=='pan':
         # MOVIMENTOS (Cristiano 12/12: variar zoom/movimento, sempre com o ambiente inteiro):
@@ -90,15 +91,13 @@ def frame_of(p,t,rev,zz=None):
         if mov=='revela': z=1.22-0.22*ease(t)
         elif mov=='mergulho': z=1+0.16*ease(t)
         elif mov=='inclina': z=1.09
-        elif mov=='caminhar': z=1+0.13*ease(t)   # 14/12: como se a pessoa caminhasse dentro da casa (avanca + balanco do passo)
+        elif mov=='fixo': z=1+0.10*t   # 14/12 (v3): imagem PARADA, so avanca para frente (zoom firme), recorte no ponto 'foco' (0..1)
+        elif mov=='caminhar': z=1+0.16*t   # 14/12 (v2): andando para frente, avanco continuo e firme (sem balanco/giro: Cristiano nao quer imagem 'dancando')
         else: z=1+(zz if zz is not None else 0.04)*e
         cw=int(W/z); ch=int(H/z); maxx=bw-cw; x=int((1-e if rev else e)*maxx); y=(bh-ch)//2
+        if mov=='fixo': x=int(min(max(0,FOCO*bw-cw/2),maxx))
         if mov=='revela': y=int((bh-ch)*(0.5+0.3*(1-ease(t))*(1 if rev else -1)))
-        if mov=='caminhar':
-            bob=np.sin(t*2*np.pi*3.2); y=int(np.clip((bh-ch)//2+bob*0.012*ch,0,bh-ch))
         out_=cv2.resize(big[y:y+ch,x:x+cw],(W,H),interpolation=cv2.INTER_LINEAR)
-        if mov=='caminhar':
-            M=cv2.getRotationMatrix2D((W/2,H/2),0.6*np.sin(t*2*np.pi*1.6),1.0); out_=cv2.warpAffine(out_,M,(W,H),borderMode=cv2.BORDER_REFLECT)
         if mov=='inclina':
             ang=(2.5 if rev else -2.5)*(1-ease(t)); M=cv2.getRotationMatrix2D((W/2,H/2),ang,1.0)
             out_=cv2.warpAffine(out_,M,(W,H),borderMode=cv2.BORDER_REFLECT)
@@ -201,7 +200,7 @@ def marca(fr):
 def scene_frame(i,k):
     sf=int(SEGS[i]*FPS); t=k/(sf+xf_f); c=cenas[i]
     if c.get('efeito')=='bumerangue': t=1-abs(2*min(t,1)-1)   # vai e volta (pan/zoom)
-    global MOV; MOV=c.get('mov')
+    global MOV,FOCO; MOV=c.get('mov'); FOCO=c.get('foco',0.5)
     fr=frame_of(prepped[i],min(t,1),c.get('rev',i%2==1),c.get('zoom')).astype(np.float32)
     L=layers[i]
     if L is not None:
@@ -249,6 +248,11 @@ for i in range(n):
             yy,xx=np.ogrid[:H,:W]; hh_=max(1.0,op*H*0.62); ww_=W*0.78
             m=((xx-W/2)/ww_)**2+((yy-H/2)/hh_)**2; m=np.clip((1.0-m)*6,0,1).astype(np.float32)[...,None]
             bl=cv2.GaussianBlur(src,(0,0),max(0.1,6*(1-op))); fr=bl*m
+        if i>0 and tr in ('entra_esq','entra_dir') and k<9:   # 14/12 (Cristiano): imagem nova ENTRA pela esquerda/direita empurrando a anterior, rapida e limpa (sem borrao); alternar os lados
+            prev=scene_frame(i-1,int(SEGS[i-1]*FPS)+k); off=int(ease((k+1)/9)*W); comp=np.empty_like(fr)
+            if tr=='entra_esq': comp[:,off:]=prev[:,:W-off]; comp[:,:off]=fr[:,W-off:]
+            else: comp[:,:W-off]=prev[:,off:]; comp[:,W-off:]=fr[:,:off]
+            fr=comp
         if i>0 and tr=='flash' and k<6:
             fr=fr*(k/6)+255*(1-k/6)
         if i>0 and tr=='punch' and k<8:
