@@ -2,7 +2,7 @@
 (fundo azul-escuro da marca, letras grandes, SEM fotos de imoveis e SEM figuras), com gancho no 1o segundo,
 15-21 s, pergunta de interacao na tela e logo dourada oficial na tela final.
 uso: python3 divulgacao_anim.py config.json
-config: {"saida": "x_mudo.mp4", "bpm": 117, "cenas": [[batidas, "corte|whip|punch|flash", "html"], ...]}
+config: {"formato": "9:16"|"4:5", "v": {...override de tamanhos, ex. VH=1080 para 1:1}, "extra_css": "...", "saida": "x_mudo.mp4", "bpm": 117, "cenas": [[batidas, "corte|whip|punch|flash", "html"], ...]}
 placeholders no html: {CK} check dourado, {X} x de erro, {WA} icone WhatsApp, {LOGO} logo dourada oficial.
 Depois: mix_acervo.sh saida_mudo.mp4 <acervo>/X.m4a drop_s final.mp4 <duracao_da_1a_cena>"""
 import sys, json, base64, asyncio, io, pathlib, subprocess, shutil
@@ -32,11 +32,12 @@ async def render(cfgfile):
     bt = 60 / cfg['bpm']
     cenas = [('x', b, tr, pre(h)) for b, tr, h in cfg['cenas']]
     tl = [{'dur': b * bt, 'tr': tr} for (_, b, tr, _) in cenas]
-    html = C.html(cenas, V).replace('</style>', EXTRA + '</style>', 1)
+    VV = dict(C.C if cfg.get('formato') == '4:5' else V, **cfg.get('v', {}))   # 14/12: formatos de anuncio (9:16, 4:5, 1:1)
+    html = C.html(cenas, VV).replace('</style>', EXTRA + cfg.get('extra_css', '') + '</style>', 1)
     hp = D / ('_div_' + pathlib.Path(cfg['saida']).stem + '.html'); hp.write_text(html)
     fr = D / ('_frames_' + pathlib.Path(cfg['saida']).stem); shutil.rmtree(fr, ignore_errors=True); fr.mkdir()
     async with async_playwright() as p:
-        br = await p.chromium.launch(); pg = await br.new_page(viewport={'width': 1080, 'height': 1920})
+        br = await p.chromium.launch(); pg = await br.new_page(viewport={'width': 1080, 'height': VV['VH']})
         await pg.goto(f'file://{hp}'); await pg.wait_for_timeout(800)
         total = await pg.evaluate(C.JS, tl); n = int(total * 30)
         for k in range(n):
