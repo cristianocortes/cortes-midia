@@ -6,15 +6,17 @@ Se o Cristiano não aprovar os rascunhos do dia até as 07h00, o Claude aprova s
 - NUNCA deixar um dia sem post: no mínimo 2 posts por dia em CADA rede (Instagram, TikTok e Facebook).
 - Se não houver imóvel realmente bom no site, completar as vagas com anúncio de CAPTAÇÃO da imobiliária, no estilo dos vídeos de divulgação de 14/12 (automacao/divulgacao_anim.py, configs em automacao/divulgacao_cfg/; fundo azul da marca, logo dourada, 15-21 s, gancho de dor do proprietário, pergunta SIM/NÃO ou 1/2). Há 3 de captação já aprovados guardados como rascunho no Buffer (IG ALUGUEL, TT VENDA, FB VENDA) para reaproveitar primeiro.
 
-# ⚠️ ESTRATÉGIA CABO FRIO — APROVADA PELO CRISTIANO EM 14/12/2026 (só imóveis de Cabo Frio; Guapimirim continua igual)
-Base: semana 07-13/12: imóveis da Região dos Lagos foram razoáveis no IG (406 e 204 views) e fracos no TikTok (98-225 views, ~4 s assistidos). Comprador de praia costuma ser de fora (Rio = 8% do público): o post precisa ser achado pela busca.
-1. GRADE: no dia em que tiver Cabo Frio, no máximo 1 imóvel de Cabo Frio por rede, o outro é de Guapimirim (ou outra cidade da lista). TikTok: Guapimirim às 14h (fórmula do preço), Cabo Frio às 19h. IG/FB: alternar a ordem. Exceção: material que o Cristiano mandar para o dia (ex.: 15/12 só Cabo Frio) vale como ele mandou.
-2. GANCHO DE PRAIA (não de preço) no 1º quadro, só com dado do site: proximidade da praia, "mobiliado", "reformado" etc. ("Apê mobiliado perto da Praia do Forte"). Preço no fim, com contagem. TikTok 12-15 s.
-3. 1x por semana: vídeo COMPARAÇÃO Cabo Frio x Guapimirim ("R$ 550 mil: apê em Cabo Frio (1) ou casa com piscina em Guapimirim (2)? Comenta"), só com imóveis à venda e preços do site.
-4. BUSCA: IG com localização Cabo Frio (ou o bairro) marcada; título do TikTok com frase de busca ("apartamento à venda em Cabo Frio perto da praia"); hashtags com cidade + bairro + praia (#cabofrio #praiadoforte #algodoal ...).
-5. ENTORNO: pedir ao Cristiano 5-10 s reais da rua/praia/caminho até a praia; quando houver, abrir o vídeo com isso e rótulo verdadeiro. Nunca usar imagem que não seja do imóvel ou do entorno real.
-6. DISTÂNCIA: só se o site ou o Cristiano informar (a pé até a praia, tempo até o Rio). Nunca calcular nem inventar.
-7. Teste de 2 semanas: comparar Cabo Frio x Guapimirim na segunda 28/12 (views, tempo assistido, comentários) e propor manter ou ajustar.
+# ⚠️ ESTRATÉGIA BÚZIOS — APROVADA PELO CRISTIANO EM 14/12/2026 (só imóveis de Armação dos Búzios; Guapimirim e Cabo Frio seguem as regras normais)
+Cristiano 14/12: Búzios é onde ele tem MAIS EXPECTATIVA DE VENDA, com valores maiores: Búzios nunca pode ficar de fora da grade.
+Base: semana 07-13/12: Búzios razoável no IG (Marina R$ 3,29 mi 406 views; José Gonçalves 204) e fraco no TikTok (148-225 views, ~4-5 s). Comprador de Búzios costuma ser de fora (Rio = 8% do público): o post precisa ser achado pela busca.
+1. PRESENÇA: Búzios entra na grade pelo menos 3 dias por semana em cada rede, sempre que houver imóvel de Búzios à venda (site ou material do Cristiano), respeitando os 7 dias sem repetir o mesmo imóvel na mesma rede. No máximo 1 imóvel de Búzios por rede no dia; o outro é de Guapimirim (ou outra cidade da lista). Búzios de valor alto ocupa a vaga de "alto padrão" do dia (regra 7 do CRESCIMENTO).
+2. HORÁRIO: Búzios no horário mais forte de cada rede: IG 19h30 (Reel principal; quarta/quinta para o melhor de Búzios), FB 14h30 ou 18h30 (4 h de distância do IG), TikTok 19h (o 14h continua com Guapimirim e a fórmula do preço). Material do Cristiano para o dia vale como ele mandar.
+3. ABERTURA: o que Búzios tem de raro, só com dado do site: vista, piscina, praia/bairro conhecido, acabamento ("Casa com vista em Búzios", "A 5 min da praia" só se o site disser). Nada de gancho de "preço baixo" em imóvel caro: preço no fim, com contagem. TikTok 12-15 s.
+4. 1x por semana: vídeo COMPARAÇÃO Búzios x Guapimirim ("Casa em Búzios (1) ou casa com piscina em Guapimirim (2)? Comenta"), só com imóveis à venda e preços do site.
+5. BUSCA: IG com localização Armação dos Búzios (ou o bairro) marcada; título do TikTok com frase de busca ("casa à venda em Búzios RJ"); hashtags com #buzios + bairro + praia.
+6. ENTORNO: pedir ao Cristiano 5-10 s reais da rua/praia/vista; quando houver, abrir o vídeo com isso e rótulo verdadeiro. Foto aérea da região nunca abre o vídeo (regra de 11/12).
+7. DISTÂNCIA: só se o site ou o Cristiano informar. Nunca calcular nem inventar.
+8. Teste de 2 semanas: comparar Búzios x Guapimirim na segunda 28/12 (views, tempo assistido, comentários, contatos no WhatsApp) e propor manter ou ajustar.
 
 # ⚠️ ESTRATÉGIA DE CAPTAÇÃO (VENDA + ALUGUEL) — APROVADA PELO CRISTIANO EM 13/12/2026
 Base: captação orgânica de 11/12 (vídeos longos institucionais) teve IG 25-55 views, TT 63-67 views, ~2 s assistidos, 0 comentários.
