@@ -116,6 +116,7 @@
   ],
   "pedido": "Cristiano 14/12: so as melhores fotos; efeitos zoom, 'como se a pessoa caminhasse dentro da casa', transicao 'piscar de olho' estilo TV; gatilho para SEGUIR a pagina (todo dia imovel novo).",
   "obs": "181582: site traz bairro 'Parque Burle' no campo e 'Palmeiras' na descricao (selo usa Parque Burle; legenda cita os dois). imoveis.py so baixava 9 fotos (galeria em JSON com barras escapadas): corrigido.",
-  "posts": "Rascunhos 14/12 ~14h10 (aguardando aprovacao; se nao aprovar ate 7h, aprovacao automatica): IG 13h 181582 (Birth_Of_An_Era), TT 14h 181578 (Static_Eclipse), FB 14h30 181578 (Golden_Baile), FB 18h30 181582 (Rise), TT 19h 181582 (Mere_Wax), IG 19h30 181578 (El_mismo_ritmo). midia/2026-12-15/."
+  "posts": "Rascunhos 14/12 ~14h10 (aguardando aprovacao; se nao aprovar ate 7h, aprovacao automatica): IG 13h 181582 (Birth_Of_An_Era), TT 14h 181578 (Static_Eclipse), FB 14h30 181578 (Golden_Baile), FB 18h30 181582 (Rise), TT 19h 181582 (Mere_Wax), IG 19h30 181578 (El_mismo_ritmo). midia/2026-12-15/.",
+  "v4": "14/12 ~14h20: Cristiano reprovou a 1a versao (piscar de palpebra e imagens 'dancando'). Refeitos os 6 (v4): imagens firmes com zoom para frente, corte seco + entrada pela esquerda/direita. Assets trocados nos 6 rascunhos do Buffer. midia/2026-12-15/*/casa_*_v4.mp4."
  }
 }

@@ -224,3 +224,10 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - Foto com proporção diferente das outras (ex.: 1280x720) fica de fora do script: limpar à parte.
 
 - 14/12: `video_efeitos.py` ganhou `"mov": "caminhar"` (avanca com balanco do passo, como se a pessoa andasse dentro da casa), `"trans": "piscar"` (piscar de olho estilo TV: palpebras fecham e abrem na cena nova) e `"segue_faixa"` (faixa dourada 'TODO DIA UM IMOVEL NOVO AQUI / Segue ...' numa cena do meio; Cristiano 14/12: pouca gente seguindo). Usar a faixa + linha 🔔 na legenda em todo post de imovel. `imoveis.py` agora baixa a galeria inteira (antes so 9 fotos).
+
+## ESTILO DE VÍDEO (Cristiano 14/12/2026, depois de reprovar a 1ª versão de 15/12)
+- Imagens FIRMES: nada de imagem 'dançando' (sem balanço, giro/inclina, bumerangue, vai e vem, speed ramp, pan rápido de um lado pro outro).
+- Movimento = só ZOOM AVANÇANDO PARA FRENTE, como quem anda para dentro do ambiente (`"mov": "fixo"` + `"foco"` 0..1 no ponto mais bonito da foto).
+- Troca de imagem rápida, 'num piscar de olhos' = CORTE SECO na batida (`"trans": "corte"`), alternando com a imagem nova ENTRANDO PELA ESQUERDA e depois PELA DIREITA (`entra_esq` / `entra_dir`). NUNCA a transição de pálpebra (`piscar`).
+- Ir variando um pouco esses mesmos modelos entre os vídeos (ordem dos lados, ponto do zoom, ritmo), sem sair do estilo.
+- Referências que ele mandou (Instagram, não abrem daqui): DgeDpjZMtQS e DgYwB9sBkkM.
