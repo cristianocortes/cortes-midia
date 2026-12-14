@@ -227,7 +227,7 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 
 ## ESTILO DE VÍDEO (Cristiano 14/12/2026, depois de reprovar a 1ª versão de 15/12)
 - Imagens FIRMES: nada de imagem 'dançando' (sem balanço, giro/inclina, bumerangue, vai e vem, speed ramp, pan rápido de um lado pro outro).
-- Movimento = só ZOOM AVANÇANDO PARA FRENTE, como quem anda para dentro do ambiente (`"mov": "fixo"` + `"foco"` 0..1 no ponto mais bonito da foto).
+- FOTO INTEIRA SEMPRE (Cristiano 14/12, 2ª correção): percorrer a foto de ponta a ponta (`"mov": "pan"`, sempre na mesma direção, suave); NUNCA recortar só uma parte (o `fixo` com foco foi REPROVADO: 'o cliente quer ver a casa toda, não só a TV ou a bancada'). De vez em quando um zoomzinho para frente sem perder a foto inteira (`"mov": "mergulho"`, que também percorre a foto toda).
 - Troca de imagem rápida, 'num piscar de olhos' = CORTE SECO na batida (`"trans": "corte"`), alternando com a imagem nova ENTRANDO PELA ESQUERDA e depois PELA DIREITA (`entra_esq` / `entra_dir`). NUNCA a transição de pálpebra (`piscar`).
 - Ir variando um pouco esses mesmos modelos entre os vídeos (ordem dos lados, ponto do zoom, ritmo), sem sair do estilo.
 - Referências que ele mandou (Instagram, não abrem daqui): DgeDpjZMtQS e DgYwB9sBkkM.
