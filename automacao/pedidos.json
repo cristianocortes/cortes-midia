@@ -117,6 +117,14 @@
   "pedido": "Cristiano 14/12: so as melhores fotos; efeitos zoom, 'como se a pessoa caminhasse dentro da casa', transicao 'piscar de olho' estilo TV; gatilho para SEGUIR a pagina (todo dia imovel novo).",
   "obs": "181582: site traz bairro 'Parque Burle' no campo e 'Palmeiras' na descricao (selo usa Parque Burle; legenda cita os dois). imoveis.py so baixava 9 fotos (galeria em JSON com barras escapadas): corrigido.",
   "posts": "Rascunhos 14/12 ~14h10 (aguardando aprovacao; se nao aprovar ate 7h, aprovacao automatica): IG 13h 181582 (Birth_Of_An_Era), TT 14h 181578 (Static_Eclipse), FB 14h30 181578 (Golden_Baile), FB 18h30 181582 (Rise), TT 19h 181582 (Mere_Wax), IG 19h30 181578 (El_mismo_ritmo). midia/2026-12-15/.",
-  "v4": "14/12 ~14h20: Cristiano reprovou a 1a versao (piscar de palpebra e imagens 'dancando'). Refeitos os 6 (v4): imagens firmes com zoom para frente, corte seco + entrada pela esquerda/direita. Assets trocados nos 6 rascunhos do Buffer. midia/2026-12-15/*/casa_*_v4.mp4."
+  "v4": "14/12 ~14h20: Cristiano reprovou a 1a versao (piscar de palpebra e imagens 'dancando'). Refeitos os 6 (v4): imagens firmes com zoom para frente, corte seco + entrada pela esquerda/direita. Assets trocados nos 6 rascunhos do Buffer. midia/2026-12-15/*/casa_*_v4.mp4.",
+  "obs_2001": "Tarefa 20h01 (14/12, segunda): grade de 15/12 conferida no Buffer: 6 rascunhos Cabo Frio (181578/181582) aguardando aprovacao (IG 13h/19h30, TT 14h/19h, FB 14h30/18h30); terca = 2 TikToks (estrategia 07/12). Nada criado nem alterado; se nao aprovar ate 7h, a tarefa das 7h01 aprova. Checagem 48h: IG 102362 1.108 views/8,6 s (candidato a campeao); IG Marina 406, IG JG 204; TT 181559 98 views/3,9 s, TT Buzios 148 e 225 (abaixo da metade da ref); captacao 14/12 IG 14 views; 0 comentarios em todos."
+ },
+ "analise_semanal_2026-12-14": {
+  "semana_07_13_vs_01_06": "IG: 13 posts (antes 26), mediana 455 views (antes 233), media 724, tempo medio 7,5 s (antes 10,6), 7 comentarios, 51 compart. TT: 13 posts (antes 23), mediana 189 (antes 412), tempo medio 5,2 s, 1 comentario. FB: alcance mediano 266 (antes 230), 0 comentarios. Captacao organica foi o pior formato nas 3 redes.",
+  "leitura": "IG melhorou com 2 Reels/dia de Guapimirim (169467 3.436, 176046 1.182, 102362 1.108). TT caiu: imoveis de Buzios/Cabo Frio e captacao rendem pouco; o que funciona no TT e Guapimirim R$ 250-450 mil com preco no 1o quadro as 14h.",
+  "referencias_novas": "IG 420 views/post e 9 s (media 2 semanas); TT mediana 320 views (media 1.150 distorcida pelo viral) e 6 s.",
+  "ritmo": "Manter IG 2/dia, FB 2/dia, TT 2/dia (3 so qua/qui).",
+  "campeoes": "176046 (confirmado), 102362 e 169955/171047 candidatos; 179903 continua sem foto limpa."
  }
 }

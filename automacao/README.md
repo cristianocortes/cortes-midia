@@ -39,7 +39,7 @@ Base: Buffer TikTok, 51 vídeos (jul-dez/2026), views por faixa: 07-09h mediana 
 - TIKTOK: 2 por dia, todos os dias: 14h (vídeo mais forte, fórmula do preço surpreendente) + 19h. Sem 12h, sem manhã. 3º vídeo só se o Cristiano pedir.
 - INSTAGRAM: 13h + 19h30 (Insights: mais ativos 18h-21h, depois 12h-15h; quarta/quinta para o imóvel mais forte).
 - FACEBOOK: 14h30 + 18h30 (mesmas janelas; sem dado próprio ainda).
-- Na segunda 14/12: refazer esta conta com a semana nova e ajustar. 09/12: TT 169476 passou de 12h para 14h; 10/12: TT 171047 de 12h para 14h.
+- Segunda 14/12 (refeita): referências novas IG ≈ 420 views/post e 9 s; TT mediana ≈ 320 views e 6 s (média distorcida pelo viral). Ritmo mantido (IG 2, FB 2, TT 2; 3 só qua/qui). TT: priorizar Guapimirim R$ 250-450 mil com preço no 1º quadro às 14h. 09/12: TT 169476 passou de 12h para 14h; 10/12: TT 171047 de 12h para 14h.
 - ATENÇÃO rodízio: 169476 já saiu no TikTok em 05/12 17h55 (264 views) com o mesmo gancho; o historico.json não registrava. Sempre conferir no Buffer (sent) antes de repetir.
 
 # ⚠️ ESTRATÉGIA DO TIKTOK — APROVADA PELO CRISTIANO EM 07/12/2026 (substitui a parte do TikTok da regra 1 do bloco CRESCIMENTO no prompt da tarefa)
