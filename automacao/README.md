@@ -6,6 +6,16 @@ Se o Cristiano não aprovar os rascunhos do dia até as 07h00, o Claude aprova s
 - NUNCA deixar um dia sem post: no mínimo 2 posts por dia em CADA rede (Instagram, TikTok e Facebook).
 - Se não houver imóvel realmente bom no site, completar as vagas com anúncio de CAPTAÇÃO da imobiliária, no estilo dos vídeos de divulgação de 14/12 (automacao/divulgacao_anim.py, configs em automacao/divulgacao_cfg/; fundo azul da marca, logo dourada, 15-21 s, gancho de dor do proprietário, pergunta SIM/NÃO ou 1/2). Há 3 de captação já aprovados guardados como rascunho no Buffer (IG ALUGUEL, TT VENDA, FB VENDA) para reaproveitar primeiro.
 
+# ⚠️ ESTRATÉGIA CABO FRIO — APROVADA PELO CRISTIANO EM 14/12/2026 (só imóveis de Cabo Frio; Guapimirim continua igual)
+Base: semana 07-13/12: imóveis da Região dos Lagos foram razoáveis no IG (406 e 204 views) e fracos no TikTok (98-225 views, ~4 s assistidos). Comprador de praia costuma ser de fora (Rio = 8% do público): o post precisa ser achado pela busca.
+1. GRADE: no dia em que tiver Cabo Frio, no máximo 1 imóvel de Cabo Frio por rede, o outro é de Guapimirim (ou outra cidade da lista). TikTok: Guapimirim às 14h (fórmula do preço), Cabo Frio às 19h. IG/FB: alternar a ordem. Exceção: material que o Cristiano mandar para o dia (ex.: 15/12 só Cabo Frio) vale como ele mandou.
+2. GANCHO DE PRAIA (não de preço) no 1º quadro, só com dado do site: proximidade da praia, "mobiliado", "reformado" etc. ("Apê mobiliado perto da Praia do Forte"). Preço no fim, com contagem. TikTok 12-15 s.
+3. 1x por semana: vídeo COMPARAÇÃO Cabo Frio x Guapimirim ("R$ 550 mil: apê em Cabo Frio (1) ou casa com piscina em Guapimirim (2)? Comenta"), só com imóveis à venda e preços do site.
+4. BUSCA: IG com localização Cabo Frio (ou o bairro) marcada; título do TikTok com frase de busca ("apartamento à venda em Cabo Frio perto da praia"); hashtags com cidade + bairro + praia (#cabofrio #praiadoforte #algodoal ...).
+5. ENTORNO: pedir ao Cristiano 5-10 s reais da rua/praia/caminho até a praia; quando houver, abrir o vídeo com isso e rótulo verdadeiro. Nunca usar imagem que não seja do imóvel ou do entorno real.
+6. DISTÂNCIA: só se o site ou o Cristiano informar (a pé até a praia, tempo até o Rio). Nunca calcular nem inventar.
+7. Teste de 2 semanas: comparar Cabo Frio x Guapimirim na segunda 28/12 (views, tempo assistido, comentários) e propor manter ou ajustar.
+
 # ⚠️ ESTRATÉGIA DE CAPTAÇÃO (VENDA + ALUGUEL) — APROVADA PELO CRISTIANO EM 13/12/2026
 Base: captação orgânica de 11/12 (vídeos longos institucionais) teve IG 25-55 views, TT 63-67 views, ~2 s assistidos, 0 comentários.
 1. Orgânico: série curta "Proprietário" 2x por semana (SEGUNDA e SEXTA), alternando VENDA e ALUGUEL, ocupando vagas do dia (os outros dias são de imóveis).
