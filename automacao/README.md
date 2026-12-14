@@ -1,3 +1,6 @@
+## APROVAÇÃO AUTOMÁTICA ÀS 07h (Cristiano, 13/12/2026)
+Se o Cristiano não aprovar os rascunhos do dia até as 07h00, o Claude aprova sozinho: troca a tag para "aprovado" e agenda no horário planejado (ou no próximo horário livre dentro das janelas, se o planejado já passou). Isso é feito por uma tarefa agendada às 07h01. Nunca deixar o dia sem post por falta de aprovação.
+
 # ⚠️ ESTRATÉGIA DE CAPTAÇÃO (VENDA + ALUGUEL) — APROVADA PELO CRISTIANO EM 13/12/2026
 Base: captação orgânica de 11/12 (vídeos longos institucionais) teve IG 25-55 views, TT 63-67 views, ~2 s assistidos, 0 comentários.
 1. Orgânico: série curta "Proprietário" 2x por semana (SEGUNDA e SEXTA), alternando VENDA e ALUGUEL, ocupando vagas do dia (os outros dias são de imóveis).
