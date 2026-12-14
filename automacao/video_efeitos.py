@@ -88,8 +88,10 @@ def frame_of(p,t,rev,zz=None):
         #        | "inclina" (leve giro de 2,5 graus que se endireita, estilo comercial) | "mergulho" (push-in forte ate 1,16x)
         mov=MOV or 'pan'; e=ease(t)
         if mov=='rampa': e=ease(ease(t))
+        if mov=='rodar': e=t   # 14/12 (ref. reel delane.architecture): camera girando em velocidade CONSTANTE pela foto inteira; alternar 'rev' a cada cena (gira p/ um lado, depois p/ o outro) e CORTE SECO entre cenas
         if mov=='revela': z=1.22-0.22*ease(t)
         elif mov=='mergulho': z=1+0.16*ease(t)
+        elif mov=='rodar': z=1+(zz if zz is not None else 0.0)*t   # zoom 0 = so gira (mais lento); zoom 0.08-0.12 = gira avancando para frente
         elif mov=='inclina': z=1.09
         elif mov=='fixo': z=1+0.10*t   # 14/12 (v3): imagem PARADA, so avanca para frente (zoom firme), recorte no ponto 'foco' (0..1)
         elif mov=='caminhar': z=1+0.16*t   # 14/12 (v2): andando para frente, avanco continuo e firme (sem balanco/giro: Cristiano nao quer imagem 'dancando')
