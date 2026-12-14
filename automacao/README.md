@@ -222,3 +222,5 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - Sobra às vezes um pedacinho ciano no centro: 2ª passada com máscara de ciano (B-R>40, G-R>25, B>120) na caixa central + LaMa.
 - Mesma técnica tira objetos pedidos pelo Cristiano (ex.: cadeira azul e caixote do 102362): máscara retangular no objeto + LaMa no recorte. Só objetos soltos (cadeira, balde, caixote); nunca alterar o imóvel.
 - Foto com proporção diferente das outras (ex.: 1280x720) fica de fora do script: limpar à parte.
+
+- 14/12: `video_efeitos.py` ganhou `"mov": "caminhar"` (avanca com balanco do passo, como se a pessoa andasse dentro da casa), `"trans": "piscar"` (piscar de olho estilo TV: palpebras fecham e abrem na cena nova) e `"segue_faixa"` (faixa dourada 'TODO DIA UM IMOVEL NOVO AQUI / Segue ...' numa cena do meio; Cristiano 14/12: pouca gente seguindo). Usar a faixa + linha 🔔 na legenda em todo post de imovel. `imoveis.py` agora baixa a galeria inteira (antes so 9 fotos).

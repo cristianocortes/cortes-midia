@@ -26,7 +26,7 @@ def baixar(alvo,pasta):
     if alvo.isdigit():
         lst=listar(); alvo=[x['url'] for x in lst if x['codigo']==alvo][0]
     os.makedirs(pasta+'/orig',exist_ok=True)
-    t=get(alvo)
+    t=get(alvo).replace('\\/','/')  # galeria completa vem em JSON com barras escapadas (14/12: so pegava 9 fotos)
     if '?compra' not in alvo: raise SystemExit('So imoveis A VENDA (?compra)')
     fotos=[]; 
     for p in re.findall(r'(picture/image/\d+/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp))',t):
