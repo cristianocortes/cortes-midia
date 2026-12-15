@@ -118,8 +118,9 @@ layers=[]
 for i,c in enumerate(cenas):
     if i==0:
         ls=cfg['gancho'].split('\n'); sizes=[cfg.get('gancho_tam',86)]*len(ls)
+        if cfg.get('gancho_tams'): sizes=list(cfg['gancho_tams'])[:len(ls)]+[cfg.get('gancho_tam',86)]*max(0,len(ls)-len(cfg['gancho_tams']))   # 15/12: tamanho por linha (preco bem grande nos 2 primeiros s)
         lines=ls+([cfg['gancho_sub']] if cfg.get('gancho_sub') else [])
-        sizes=sizes+([40] if cfg.get('gancho_sub') else [])
+        sizes=sizes+([cfg.get('gancho_sub_tam',40)] if cfg.get('gancho_sub') else [])
         cols=[(255,255,255)]*len(ls)+[(190,235,255)]
         bold=[True]*len(ls)+[False]
         layers.append(text_layer(lines,int((420 if cfg.get('selo') else 300)*S),sizes,cols,bold=bold))
