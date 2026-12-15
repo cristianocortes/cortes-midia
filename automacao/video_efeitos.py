@@ -1,6 +1,6 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
 "video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque)|zoom (zoom through com desfoque radial), "selo": "Bairro • Cidade-RJ" (fixo),
-"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca para frente, firme), "trans": "entra_esq"|"entra_dir" (14/12, imagem nova entra de um lado e depois do outro, empurrando a anterior; Cristiano gostou desse estilo), "trans": "corte" (14/12, corte seco num piscar de olhos: a imagem troca na hora; PADRAO pedido pelo Cristiano). EVITAR: piscar (palpebra), inclina, bumerangue, rampa = imagem "dancando", "segue_faixa" (14/12, faixa dourada pedindo para seguir). A MUSICA GERADA AQUI E SO PROVISORIA:
+"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca para frente, firme), "trans": "entra_esq"|"entra_dir" (14/12, imagem nova entra de um lado e depois do outro, empurrando a anterior; Cristiano gostou desse estilo), "trans": "corte" (14/12, corte seco num piscar de olhos: a imagem troca na hora; PADRAO pedido pelo Cristiano). EVITAR: piscar (palpebra), inclina, bumerangue, rampa = imagem "dancando", "segue_faixa" (14/12, faixa dourada pedindo para seguir), "serie": "CÔRTES BÚZIOS" (15/12, faixa da serie fixa abaixo do selo), "gancho_tams": [150,74] (15/12, tamanho por linha do gancho). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
 Uso: python3 video_cheio.py config.json
@@ -123,7 +123,7 @@ for i,c in enumerate(cenas):
         sizes=sizes+([cfg.get('gancho_sub_tam',40)] if cfg.get('gancho_sub') else [])
         cols=[(255,255,255)]*len(ls)+[(190,235,255)]
         bold=[True]*len(ls)+[False]
-        layers.append(text_layer(lines,int((420 if cfg.get('selo') else 300)*S),sizes,cols,bold=bold))
+        layers.append(text_layer(lines,int((500 if cfg.get('serie') else 420 if cfg.get('selo') else 300)*S),sizes,cols,bold=bold))
     elif c.get('texto'):
         lines=[c['texto']]+([c['sub']] if c.get('sub') else []); sizes=[64]+([38] if c.get('sub') else [])
         layers.append(text_layer(lines,int(1180*S),sizes,[(255,255,255),(215,235,255)],bold=[True,False]))
@@ -139,6 +139,16 @@ if cfg.get('selo'):
     _d.ellipse([_cx-5*S,_y+10*S,_cx+5*S,_y+20*S],fill=(255,255,255,255))
     _d.text((_x+_pw+12*S,_y),_t,font=_f,fill=(255,255,255,255))
     _a=np.asarray(_im).astype(np.float32)/255; SELO=(_a[...,:3][...,::-1]*255,_a[...,3:4])
+# SERIE (Cristiano 15/12: "CORTES BUZIOS" / "CORTES CABO FRIO"): faixa dourada fixa logo abaixo do selo, do 1o frame ao fim, para o seguidor reconhecer a serie na hora
+if cfg.get('serie'):
+    _im=Image.new('RGBA',(W,H),(0,0,0,0)); _d=ImageDraw.Draw(_im); _f=ImageFont.truetype(FB,int(34*S))
+    _t=cfg['serie']; _w=_d.textlength(_t,font=_f); _x=(W-_w)/2; _y=int(392*S)
+    _d.rounded_rectangle([_x-24*S,_y-10*S,_x+_w+24*S,_y+50*S],radius=int(12*S),fill=(229,190,110,235))
+    _d.text((_x,_y),_t,font=_f,fill=(10,16,36,255))
+    _a=np.asarray(_im).astype(np.float32)/255; _sc,_sa=_a[...,:3][...,::-1]*255,_a[...,3:4]
+    if SELO is None: SELO=(_sc,_sa)
+    else:
+        _A=SELO[1]+_sa*(1-SELO[1]); _C=np.where(_A>0,(SELO[0]*SELO[1]*(1-_sa)+_sc*_sa)/np.maximum(_A,1e-4),0); SELO=(_C,_A)
 def selo(fr):
     if SELO is None: return fr
     return fr*(1-SELO[1])+SELO[0]*SELO[1]
