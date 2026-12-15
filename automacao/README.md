@@ -1,3 +1,22 @@
+# ⚠️⚠️ NOVO PROMPT DE CONTEÚDO IG/FB — CRISTIANO 15/12/2026 (vale sobre as regras de IG/FB anteriores quando houver conflito; música do acervo, fotos inteiras e nunca inventar dado continuam valendo)
+Base (relatório 15/12): IG 30 dias 24.425 views, 74,4% de não seguidores, 18 comentários, 88 shares, 56 saves, +70 seguidores; 28 de 32 reels com 0 comentários; vídeos de 29-30 s vistos 6-8 s; skip rate dos fracos 58-91%; só 5 stories. FB 28 dias: 44.398 views; foto única do sítio Parada Modelo R$ 650 mil = 13.080 views.
+Campeões: duplex aluguel Centro R$ 2.000/mês (3.448 views, 7 com., 30 shares, 27 follows); casa com piscina Jardim Guapimirim R$ 170 mil (1.663); Refúgio Encantador (1.656, 8 com.).
+1. IG: 1 reel forte por dia como teste principal, alternando com dias de 2 reels. Nunca 2 reels do mesmo imóvel no mesmo dia. Horários 12:32 e 19:31.
+2. 0-2 s: melhor cena + texto grande com BAIRRO e PREÇO. Nada de fachada fraca, logo ou conversa antes.
+3. Reel 15-20 s: abertura forte, 4-6 cenas curtas, preço e chamada no fim. Tour longo vai para link/WhatsApp.
+4. PROIBIDO "chuta o preço" (e contagem para revelar preço). Pergunta de OPINIÃO com preço aberto: "R$ 170 mil com piscina em Guapimirim: barato ou caro?", "Você pagaria R$ 2.000 nesse duplex no Centro?", "Riacho no quintal: sonho ou dor de cabeça?".
+5. Legenda IG: 1ª linha bairro + preço + diferencial; ficha curta (quartos, área, código); pergunta de opinião; "Manda pra quem quer sair do aluguel"; WhatsApp (21) 97662-0027; no máximo 5 hashtags locais.
+6. Fim de todo reel: "Segue a Côrtes que toda semana tem imóvel novo em Guapimirim".
+7. Todo post vem com o COMENTÁRIO FIXADO pronto (repete a pergunta de opinião). Cristiano responde na 1ª hora.
+8. STORY TODO DIA: enquete SIM/NÃO do imóvel do dia, bastidor de visita ou imóvel novo com foto e preço; entregar o texto do story junto.
+9. Pauta: aluguel até ~R$ 2.000, casa até ~R$ 400 mil, piscina, riacho e vista em Guapimirim e região. Alto padrão fora da região = exceção. (Conflito com a estratégia Búzios de 14/12: perguntado ao Cristiano em 15/12.)
+10. Captação de proprietário: no máximo 1 por semana, dor nos 2 primeiros s ("Seu imóvel está há meses sem vender?"), prova rápida, chamada para avaliação; separada do conteúdo de comprador.
+11. FB: repetir o formato da foto campeã (foto única forte, preço e bairro na 1ª linha), WhatsApp e link do imóvel logo no começo; republicar os reels com legenda adaptada.
+12. Bio IG sugerida: "Casas, sítios e aluguéis em Guapimirim e região 🏡 Novo imóvel toda semana · WhatsApp (21) 97662-0027"; fixar os 3 melhores reels.
+Entrega por dia: imóvel + objetivo (seguidor/comentário/compartilhamento/lead); roteiro segundo a segundo com texto dos 2 primeiros s; legenda IG; legenda FB; comentário fixado; story com enquete; horário (12:32 ou 19:31) e por quê.
+Metas 14 dias (não promessas): skip rate < 40%; watch time > metade da duração; sair do zero de comentários; mais shares/saves/follows por reel. Comparar cada reel com 48 h: views, % não seguidores, skip rate, watch time, shares+saves, comentários, follows, profile visits.
+1ª tarefa (15/12): perguntar ao Cristiano os imóveis disponíveis na semana (bairro, preço, quartos, área, código, diferencial) antes de montar o plano de 7 dias. Sem a resposta, a tarefa das 20h01 segue o Plano B só com dados do site, já com estas regras.
+
 ## APROVAÇÃO AUTOMÁTICA ÀS 07h (Cristiano, 13/12/2026)
 Se o Cristiano não aprovar os rascunhos do dia até as 07h00, o Claude aprova sozinho: troca a tag para "aprovado" e agenda no horário planejado (ou no próximo horário livre dentro das janelas, se o planejado já passou). Isso é feito por uma tarefa agendada às 07h01. Nunca deixar o dia sem post por falta de aprovação.
 
