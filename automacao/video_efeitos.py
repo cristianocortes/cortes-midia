@@ -173,8 +173,8 @@ y=int((400 if fc.get('pergunta') else 560)*S)
 _LD=os.path.join(os.path.dirname(os.path.abspath(__file__)),'logo_cortes_dourada.png')
 if os.path.exists(_LD):   # LOGO OFICIAL NOVA (Cristiano 12/12/2026): icone azul + nome dourado na tela final
     fin=Image.new('RGB',(W,H),(6,10,24)); d=ImageDraw.Draw(fin)
-    _L=Image.open(_LD).convert('RGBA'); _lw=int(520*S); _L=_L.resize((_lw,int(_L.size[1]*_lw/_L.size[0])),Image.LANCZOS)
-    y=int((385 if fc.get('pergunta') else 430)*S); fin.paste(_L,(int((W-_lw)/2),y),_L); y+=_L.size[1]+int(30*S)
+    _L=Image.open(_LD).convert('RGBA'); _lw=int((440 if cfg.get('serie') else 520)*S); _L=_L.resize((_lw,int(_L.size[1]*_lw/_L.size[0])),Image.LANCZOS)
+    y=int((465 if cfg.get('serie') else 385 if fc.get('pergunta') else 430)*S); fin.paste(_L,(int((W-_lw)/2),y),_L); y+=_L.size[1]+int(30*S)
     ct(y,'Realizando o seu sonho',ImageFont.truetype(FI,int(42*S)),(229,190,110)); y+=int(90*S)
 else:
     ct(y,'Imobiliária Côrtes',ImageFont.truetype(FB,int(92*S)),(255,255,255)); y+=int(130*S)

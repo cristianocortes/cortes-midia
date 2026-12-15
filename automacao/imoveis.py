@@ -12,7 +12,8 @@ def listar():
     while pag<40:
         url=BASE+'/imoveis-a-venda-para-comprar'+('' if pag==1 else f'?pagina={pag}')
         t=get(url)
-        links=re.findall(r'href="(/imovel/[^"]+?/(\d+)\?compra)"',t)
+        # 15/12: o site mudou o layout (links absolutos, sem ?compra); a listagem ja e so de VENDA
+        links=[(h+'?compra',c) for h,c in re.findall(r'href="(?:https://www\.imobiliariacortes\.com\.br)?(/imovel/[^"?]+?/(\d+))(?:\?compra)?"',t)]
         novos=[l for l in links if l[1] not in vistos]
         if not novos: break
         for href,cod in novos:
@@ -31,6 +32,9 @@ def baixar(alvo,pasta):
     fotos=[]; 
     for p in re.findall(r'(picture/image/\d+/[A-Za-z0-9_-]+\.(?:jpg|jpeg|png|webp))',t):
         if p not in fotos: fotos.append(p)
+    _c=re.search(r'/(\d+)\?compra',alvo)
+    if _c:   # 15/12: so as fotos DESTE imovel (a pagina traz tambem as dos imoveis sugeridos)
+        so=[p for p in fotos if f'/image/{_c.group(1)}/' in p]; fotos=so or fotos
     for i,p in enumerate(fotos):
         dst=f'{pasta}/orig/{i+1:02d}.jpg'
         if not os.path.exists(dst):
@@ -44,6 +48,8 @@ def baixar(alvo,pasta):
     preco=re.findall(r'R\$ ?[\d\.]+(?:,\d{2})?',tx)
     i=tx.find('Código do Imóvel'); j=tx.find('Anterior\nPróximo\nAnterior\nPróximo')
     desc=tx[j:i+40] if j>=0 and i>j else tx[max(0,i-4000):i+40]
+    k=tx.find('← Voltar para a lista'); k2=tx.find('Você também irá gostar')
+    if k>=0: desc=tx[k:k2 if k2>k else k+7000]; preco=re.findall(r'R\$ ?[\d\.]+(?:,\d{2})?',desc)   # layout novo 15/12
     cod=re.search(r'/(\d+)\?compra',alvo).group(1)
     mp=re.search(r'itemprop="price" content="(\d+)"',t)
     info={'codigo':cod,'url':alvo,'preco_meta':int(mp.group(1)) if mp else None,'precos_encontrados':list(dict.fromkeys(preco)),'descricao':desc,'n_fotos':len(fotos)}
