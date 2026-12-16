@@ -1,6 +1,6 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
 "video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque)|zoom (zoom through com desfoque radial), "selo": "Bairro • Cidade-RJ" (fixo),
-"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca para frente, firme), "trans": "entra_esq"|"entra_dir" (14/12, imagem nova entra de um lado e depois do outro, empurrando a anterior; Cristiano gostou desse estilo), "trans": "corte" (14/12, corte seco num piscar de olhos: a imagem troca na hora; PADRAO pedido pelo Cristiano). EVITAR: piscar (palpebra), inclina, bumerangue, rampa = imagem "dancando", "segue_faixa" (14/12, faixa dourada pedindo para seguir), "serie": "CÔRTES BÚZIOS" (15/12, faixa da serie fixa abaixo do selo), "gancho_tams": [150,74] (15/12, tamanho por linha do gancho). A MUSICA GERADA AQUI E SO PROVISORIA:
+"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca para frente, firme), "trans": "entra_esq"|"entra_dir" (14/12, imagem nova entra de um lado e depois do outro, empurrando a anterior; Cristiano gostou desse estilo), "trans": "corte" (14/12, corte seco num piscar de olhos: a imagem troca na hora; PADRAO pedido pelo Cristiano). EVITAR: piscar (palpebra), inclina, bumerangue, rampa = imagem "dancando", "segue_faixa" (14/12, faixa dourada pedindo para seguir), "serie": "CÔRTES BÚZIOS" (15/12, faixa da serie fixa abaixo do selo), "gancho_y": 1130 (16/12, altura do gancho, para nao tampar a casa na capa), "gancho_tams": [150,74] (15/12, tamanho por linha do gancho). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
 Uso: python3 video_cheio.py config.json
@@ -123,7 +123,7 @@ for i,c in enumerate(cenas):
         sizes=sizes+([cfg.get('gancho_sub_tam',40)] if cfg.get('gancho_sub') else [])
         cols=[(255,255,255)]*len(ls)+[(190,235,255)]
         bold=[True]*len(ls)+[False]
-        layers.append(text_layer(lines,int((500 if cfg.get('serie') else 420 if cfg.get('selo') else 300)*S),sizes,cols,bold=bold))
+        layers.append(text_layer(lines,int(cfg.get('gancho_y',500 if cfg.get('serie') else 420 if cfg.get('selo') else 300)*S),sizes,cols,bold=bold))
     elif c.get('texto'):
         lines=[c['texto']]+([c['sub']] if c.get('sub') else []); sizes=[64]+([38] if c.get('sub') else [])
         layers.append(text_layer(lines,int(1180*S),sizes,[(255,255,255),(215,235,255)],bold=[True,False]))
