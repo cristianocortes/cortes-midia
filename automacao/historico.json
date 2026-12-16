@@ -381,7 +381,9 @@
   },
   "180138": {
    "ultimo": {
-    "FB": "2026-12-03"
+    "FB": "2026-12-16",
+    "IG": "2026-12-16",
+    "TT": "2026-12-16"
    },
    "desempenho": {}
   },
@@ -566,8 +568,7 @@
   },
   "181578": {
    "ultimo": {
-    "IG": "2026-12-15",
-    "FB": "2026-12-15",
+    "FB": "2026-12-16",
     "TT": "2026-12-15"
    },
    "desempenho": {},
@@ -594,14 +595,14 @@
   },
   "181596": {
    "ultimo": {
-    "FB": "2026-12-16",
+    "IG": "2026-12-16",
     "TT": "2026-12-16"
    },
    "desempenho": {},
-   "obs": "Casa com piscina privativa, Baia Formosa, Armacao dos Buzios, R$ 421.000. Site: '2 dormitorios / 2 suites' no cabecalho x '2 quartos com closet, 1 suite master' na descricao (usar 2 quartos, sendo 1 suite master). NAO usar fotos 09/10/16 (TV ligada) nem 11 (dedo). Falta o IG.",
+   "obs": "Casa com piscina privativa, Baia Formosa, Armacao dos Buzios, R$ 421.000. Site: '2 dormitorios / 2 suites' no cabecalho x '2 quartos com closet, 1 suite master' na descricao (usar 2 quartos, sendo 1 suite master). NAO usar fotos 09/10/16 (TV ligada) nem 11 (dedo). Falta o FB.",
    "formatos_1612": {
-    "FB": "reel 17,9 s 18h30; piscina (05) + 'R$ 421 mil / Baia Formosa, Buzios'; barato ou caro; Flex",
-    "TT": "14,3 s 19h; piscina com cascata (03) + 'R$ 421 mil / Baia Formosa, Buzios'; 1 ou 2; Natural_Emotions"
+    "TT": "14,3 s 19h; piscina com cascata (03) + 'R$ 421 mil / Baia Formosa, Buzios'; 1 ou 2; Natural_Emotions",
+    "IG": "reel 17,9 s 12h32; piscina (05) + 'R$ 421 mil / Baia Formosa, Buzios'; barato ou caro; Flex"
    }
   }
  },
