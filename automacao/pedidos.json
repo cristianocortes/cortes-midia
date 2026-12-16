@@ -162,12 +162,13 @@
   "capa_ig": "Cristiano 16/12 escolheu a foto da casa + coqueiro + piscina (foto 02 do site) e pediu melhoria: melhorar_foto.py (clareia a sombra, so luz/cor, nada gerado). Video final casa_181596_IG_v4.mp4: abre com a piscina (03), termina com a foto dele; capa em 12,8 s."
  },
  "2026-12-17": {
-  "status": "GRADE COMPLETA criada em 16/12 ~16h com o material do Cristiano (2 links do site). NAO montar Plano B nem criar posts novos. Rascunhos aguardando aprovacao; se nao responder ate 7h, a tarefa das 7h01 aprova.",
+  "status": "GRADE PRONTA E APROVADA pelo Cristiano em 16/12 ~16h54: 6 posts agendados no Buffer com a tag aprovado. NAO montar Plano B nem criar posts novos.",
   "imoveis": [
    "LITORAL: 181657 casa Caravelas, Armacao dos Buzios",
    "LOCAL: 169549 casa duplex Cotia, Guapimirim"
   ],
   "posts": "LOCAL de dia: IG 12:32 169549 (6b22df61b08f9431c3f3dfe0, Break_It), TT 14:00 169549 (6b22df6295cc2090e9e16da7, Countless), FB 14:30 169549 (6b22df6295cc2090e9e16da9, 7_Belo). LITORAL a noite: FB 18:30 181657 (6b22df63b08f9431c3f3e06a, Steady), TT 19:00 181657 (6b22df6495cc2090e9e16dc9, Canyons), IG 19:31 181657 (6b22df64e64d65e1b9ad4f86, Driftwood_Hymn). midia/2026-12-17/.",
-  "confirmar": "169549: site diz 'a partir de R$ 650.000' no topo e R$ 649.000 sem piscina / R$ 679.000 com piscina na descricao; status 'Em Obras' com fotos de casa pronta. Posts usam 'a partir de R$ 650 mil'. Fotos 74-99 sao projeto 3D/plantas: NAO usar."
+  "confirmar": "169549: site diz 'a partir de R$ 650.000' no topo e R$ 649.000 sem piscina / R$ 679.000 com piscina na descricao; status 'Em Obras' com fotos de casa pronta. Posts usam 'a partir de R$ 650 mil'. Fotos 74-99 sao projeto 3D/plantas: NAO usar.",
+  "troca_videos": "Cristiano: o video com a melhor edicao vai sempre para o Instagram. 181657: o video casa_181657_FB (Steady, abre com a piscina) foi para o IG 19:31 e o casa_181657_IG (Driftwood_Hymn) para o FB 18:30. 169549 ficou como estava."
  }
 }
