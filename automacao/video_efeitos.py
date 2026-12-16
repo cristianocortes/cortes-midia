@@ -182,7 +182,7 @@ else:
     ct(y,'Realizando o seu sonho',ImageFont.truetype(FI,int(48*S)),(200,230,255)); y+=int(140*S)
 ct(y,fc['titulo'],ImageFont.truetype(FB,int(60*S)),(255,255,255)); y+=int(85*S)
 ct(y,fc['local'],ImageFont.truetype(FR,int(44*S)),(210,220,235)); y+=int(120*S)
-if fc.get('preco'): ct(y,fc['preco'],ImageFont.truetype(FB,int(84*S)),(240,201,119)); y+=int(115*S)
+if fc.get('preco'): ct(y,fc['preco'],ImageFont.truetype(FB,int(fc.get('preco_tam',84)*S)),(240,201,119)); y+=int(115*S)
 if fc.get('extra'): ct(y,fc['extra'],ImageFont.truetype(FR,int(42*S)),(255,255,255)); y+=int(110*S)
 ct(y,'WhatsApp (21) 97662-0027',ImageFont.truetype(FB,int(56*S)),(255,255,255)); y+=int(80*S)
 ct(y,'Cristiano Côrtes · CRECI 78491',ImageFont.truetype(FR,int(40*S)),(210,220,235)); y+=int(85*S)

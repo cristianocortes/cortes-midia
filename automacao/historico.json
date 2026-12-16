@@ -237,9 +237,17 @@
   },
   "169549": {
    "ultimo": {
-    "IG": "2026-12-03"
+    "IG": "2026-12-17",
+    "FB": "2026-12-17",
+    "TT": "2026-12-17"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs": "Duplex Cotia a partir de R$ 650 mil (649 sem / 679 com piscina). Fotos reais 01-73; 74-99 sao 3D/planta.",
+   "formatos_1712": {
+    "IG": "18 s 12h32; quintal+serra (54); SIM/NAO; Break_It",
+    "TT": "15,5 s 14h; quintal (54); 1 ou 2; Countless",
+    "FB": "16,8 s 14h30; quintal+serra (53); 1 ou 2; 7_Belo"
+   }
   },
   "169955": {
    "ultimo": {
@@ -603,6 +611,20 @@
    "formatos_1612": {
     "TT": "14,3 s 19h; piscina com cascata (03) + 'R$ 421 mil / Baia Formosa, Buzios'; 1 ou 2; Natural_Emotions",
     "IG": "reel 17,9 s 12h32; piscina (05) + 'R$ 421 mil / Baia Formosa, Buzios'; barato ou caro; Flex"
+   }
+  },
+  "181657": {
+   "ultimo": {
+    "IG": "2026-12-17",
+    "FB": "2026-12-17",
+    "TT": "2026-12-17"
+   },
+   "desempenho": {},
+   "obs": "Casa terrea Caravelas, Buzios R$ 1.078.000; 2q (1 suite) + anexo 2q; 930 m2; solar; cond R$ 561,98. Evitar fotos com quadros (20-23,25,26,28).",
+   "formatos_1712": {
+    "IG": "20 s 19h31; piscina (01); 1 ou 2; Driftwood_Hymn",
+    "TT": "16 s 19h; varanda+piscina (10); SIM/NAO; Canyons",
+    "FB": "18 s 18h30; piscina (02); SIM/NAO; Steady"
    }
   }
  },
