@@ -15,6 +15,7 @@ Como aplicar (notas do Claude, não são texto dele):
 - TEMPORADA: citar o potencial, nunca valor, ocupação ou retorno. Se for condomínio, perguntar se permite temporada antes de usar.
 - VISTA DA SERRA / LAZER: só se aparecer no material ou no site.
 - HASHTAGS: TikTok 3 a 5; Instagram até 5 (vale sobre os números das skills); Facebook até 3.
+- IMÓVEL RURAL (sítio, fazenda, terreno rural; Cristiano 17/12): não citar financiamento, porque é complicado financiar; citar só a documentação que ele confirmar (ex.: "escritura pública"). Não perguntar de novo sobre financiamento nesses casos. Nunca escrever que aceita financiamento.
 - FALTOU DADO: entregar o que dá, deixar de fora o que falta e mandar as perguntas numa lista única e curta no começo.
 - FORMATO: uma mensagem por imóvel, pronta para copiar, na ordem: perguntas (se houver), Portais, Roteiro, TikTok, Instagram, Facebook, Anúncios A/B/C, Horários.
 - Plano B (sem material até 20h): segue como antes, sem este pacote, a não ser que ele peça.
