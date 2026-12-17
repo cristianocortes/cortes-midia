@@ -1,3 +1,26 @@
+# ⚠️⚠️ CONTEXTO DE CONCORRÊNCIA — CRISTIANO, 17/12/2026 (regra fixa; revisar todo mês, próxima revisão: 18/01/2027, segunda)
+Texto dele:
+- Concorrentes usam título padrão de portal ("Casa com 3 Quartos à venda..."). Nos 4 portais, abra o título com um atributo concreto do imóvel (vista, piscina, condomínio, cachoeira, metragem do terreno) + bairro + cidade.
+- Nunca comece título com aviso negativo ("NÃO ACEITA FINANCIAMENTO", "sem RGI"). Se houver restrição, explique na descrição de forma positiva ("pagamento à vista" / "direto com o proprietário"). Quando a documentação estiver ok, destaque "RGI ok / documentação em dia".
+- Referência de preço em Guapimirim: casas entre R$ 3,2 mil/m² (Favoritta) e R$ 5,3 mil/m² (Miranda). Se o imóvel estiver abaixo da média, use isso no gancho ("abaixo do preço da região").
+- Gancho do Reels/TikTok (15-20 s, manter o estilo e as transições atuais): primeira frase com preço ou parcela + o melhor atributo. Ex.: "3 quartos em Guapimirim por menos de R$ 450 mil".
+- Nas variações A/B de Instagram/Facebook, teste sempre: A = gancho de preço/parcela; B = gancho de estilo de vida (natureza, serra, mar).
+- Sítios: inclua distância do Rio e o que dá para fazer no terreno. Alpha 1 (Limoeiro): a F.C. Patrício vende casas lá por R$ 620-800 mil; no anúncio da Côrtes, mostre o que o site dela não mostra (vídeo, vista da serra, lazer do condomínio). Magé: a San & Sil domina com ~300 anúncios de R$ 130-450 mil, só com fotos e título padrão. Destaque o que ela não mostra: vídeo, gancho e parcela.
+- Búzios/Cabo Frio: separe entrada (Rasa, Unamar: "sua casa na praia a partir de...") de alto padrão (Geribá, Ferradura: vista mar, pé na areia). Para apartamentos pequenos, cite potencial de aluguel de temporada sem prometer valores.
+- Suba o mesmo Reels como vídeo do anúncio no ZAP, Viva Real, OLX e Chaves na Mão.
+- Rodapé obrigatório: Cristiano Côrtes – CRECI 78491 | WhatsApp (21) 97662-0027.
+
+Como aplicar junto com as regras que já existem (notas do Claude, não são texto dele):
+- DADO SÓ DO SITE OU DO CRISTIANO: parcela, distância do Rio, vista mar, pé na areia, RGI ok e "direto com o proprietário" só entram se o site ou ele informar. Sem parcela informada, gancho de preço. Nunca calcular parcela nem distância.
+- "SÓ À VISTA"/restrição: positivo, mas claro na descrição; nunca esconder a restrição (ex.: sem RGI).
+- "ABAIXO DO PREÇO DA REGIÃO": só casa em Guapimirim, conta = preço ÷ área construída (privativa) do site; usar só se der menos de R$ 3.200/m². Entre 3,2 e 5,3 mil está na faixa: não usar. Não vale para sítio, terreno ou outra cidade.
+- NUNCA citar nome de concorrente em vídeo, legenda, anúncio ou comentário; os nomes são só referência interna.
+- A/B no orgânico: o mesmo imóvel sai com A em uma rede e B na outra (IG/FB), alternando a cada dia qual rede leva A; anotar em `formatos_` no historico.json. O 1º quadro continua com bairro + preço nas duas; muda a frase do gancho. No anúncio pago, A e B rodam no mesmo conjunto.
+- TikTok passa de 12-20 s para 15-20 s. Reels IG/FB: 15-20 s.
+- Rodapé: uma linha só no fim da legenda, antes das hashtags, exatamente como ele escreveu. O link wa.me continua onde já ficava.
+- PORTAIS: o Claude não tem acesso de publicação ao ZAP, Viva Real, OLX e Chaves na Mão. Entregar na mensagem de aprovação, por imóvel: o Reels do IG (arquivo) + título + descrição de portal, para o Cristiano subir.
+- Revisão mensal: na data acima, conferir preços e nomes da concorrência, propor a atualização ao Cristiano e trocar a data.
+
 # ⚠️⚠️ GRADE DIÁRIA LOCAL + LITORAL E TRÁFEGO PAGO — DECISÃO DO CRISTIANO 15/12/2026 (vale sobre a regra 9 do prompt IG/FB de 15/12 e sobre a "Estratégia Búzios" de 14/12 quando houver conflito)
 1. TODO DIA, em cada rede: 1 imóvel LOCAL (Guapimirim, Magé ou Teresópolis) + 1 imóvel do LITORAL (Búzios ou Cabo Frio). Nunca 2 do litoral no mesmo dia na mesma rede.
 2. Horários: IG LOCAL 12:32 e LITORAL 19:31; FB LOCAL 14:30 e LITORAL 18:30; TikTok LOCAL 14h (fórmula do preço) e LITORAL 19h. Rever em 2 semanas (segunda 28/12) comparando os dois lados; se o local cair muito, trocar os horários.
