@@ -189,12 +189,12 @@ ct(y,'WhatsApp (21) 97662-0027',ImageFont.truetype(FB,int(56*S)),(255,255,255));
 ct(y,'Cristiano Côrtes · CRECI 78491',ImageFont.truetype(FR,int(40*S)),(210,220,235)); y+=int(85*S*_g)
 if fc.get('pergunta'): ct(y,fc['pergunta'],ImageFont.truetype(FB,int(50*S)),(255,214,90)); y+=int(72*S*_g)
 if fc.get('segue'): ct(y,fc['segue'],ImageFont.truetype(FR,int(34*S)),(200,230,255)); y+=int(64*S*_g)
-if fc.get('proprietario'):   # captacao (Cristiano 16/12): "pergunta\nchamada", cor propria (turquesa da logo) so para esta linha
+if fc.get('proprietario'):   # captacao (Cristiano 16/12): "pergunta\nchamada", BRANCO em negrito (escolha final dele)
     _pl=fc['proprietario'].split('\n'); y+=int(8*S*_g)
     for _i,_t in enumerate(_pl):
         _tm=(42 if _i==0 else 36)*S; _ft=ImageFont.truetype(FB,int(_tm))
         while d.textlength(_t,font=_ft)>W*0.86: _tm-=1; _ft=ImageFont.truetype(FB,int(_tm))
-        ct(y,_t,_ft,tuple(fc.get('proprietario_cor',(45,235,215)))); y+=int(_tm*1.25)
+        ct(y,_t,_ft,tuple(fc.get('proprietario_cor',(255,255,255)))); y+=int(_tm*1.25)
 fin=cv2.cvtColor(np.asarray(fin),cv2.COLOR_RGB2BGR)
 n=len(cenas); SEGS=[c.get('seg',SEG) for c in cenas]
 # SINCRONIA COM A MUSICA: com "bpm" no config, cada cena dura um numero par de batidas (cortes caem na batida).
