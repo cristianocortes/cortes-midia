@@ -1,3 +1,24 @@
+# ⚠️⚠️ PACOTE DE ENTREGA POR IMÓVEL — CRISTIANO, 17/12/2026 (regra fixa, a partir do material da grade de 18/12; vale sobre as regras abaixo quando houver conflito)
+QUANDO: sempre que o Cristiano mandar o material dos imóveis para o dia seguinte, entregar para CADA imóvel (além dos vídeos e dos rascunhos no Buffer, que continuam iguais):
+1. PORTAIS (OLX, ZAP, Viva Real, Chaves na Mão): 2 títulos (tipo + bairro + diferencial) e 1 descrição completa, respeitando o limite de cada portal.
+2. REELS E TIKTOK (prioridade): 1 roteiro de 15 a 20 s, no estilo e com as MESMAS transições que ele já usa (não mudar). Gancho nos 3 primeiros segundos, com preço ou diferencial. TikTok: legenda curta e 3 a 5 hashtags (substitui "até 15").
+3. INSTAGRAM E FACEBOOK: legenda com hashtags locais + 3 variações de anúncio (A, B e C), dizendo o que cada uma testa. Carrossel só 1 vez por semana.
+4. HORÁRIO sugerido para cada rede.
+5. CONCORRENTES: quase nenhum usa vídeo; destacar sempre o vídeo. Guapimirim (Alpha 1 e condomínios): vista da serra e lazer do condomínio. Magé: preço no gancho. Búzios e Cabo Frio: argumento de investimento e temporada.
+6. SKILLS: anuncio-imovel-cortes, copy-anuncio-cortes, roteiro-reels-cortes e social-media-cortes; passar tudo pela revisor-cortes e entregar SÓ A VERSÃO FINAL (sem rascunho, sem lista do que mudou).
+7. Sempre CRECI 78491 e WhatsApp (21) 97662-0027. NUNCA inventar dados: se faltar algo, PERGUNTAR.
+
+Como aplicar (notas do Claude, não são texto dele):
+- LIMITES: ZAP e Viva Real = título 10 a 100 caracteres, descrição 50 a 3.000, sem HTML (documentação oficial developers.grupozap.com, conferida em 17/12/2026). OLX = título até ~70 (skill dele; limite oficial não encontrado). Chaves na Mão = não publica limite. Regra prática: títulos até 70 e descrição até 3.000, para o mesmo texto servir nos 4. Contar os caracteres por código antes de entregar.
+- TÍTULO DE PORTAL: a ordem agora é tipo + bairro + diferencial (a de 16/12 começava pelo atributo). Diferencial concreto (piscina, vista, condomínio, m²); nunca o padrão "Casa com 3 quartos à venda".
+- VARIAÇÕES: A = preço; B = estilo de vida; C = a terceira coisa que fizer mais sentido (litoral: investimento/temporada; condomínio: lazer; demais: chamada para o vídeo ou documentação ok, se confirmada). Cada uma muda UMA coisa. Texto principal com gancho até 125, título até 40, descrição até 30.
+- TEMPORADA: citar o potencial, nunca valor, ocupação ou retorno. Se for condomínio, perguntar se permite temporada antes de usar.
+- VISTA DA SERRA / LAZER: só se aparecer no material ou no site.
+- HASHTAGS: TikTok 3 a 5; Instagram até 5 (vale sobre os números das skills); Facebook até 3.
+- FALTOU DADO: entregar o que dá, deixar de fora o que falta e mandar as perguntas numa lista única e curta no começo.
+- FORMATO: uma mensagem por imóvel, pronta para copiar, na ordem: perguntas (se houver), Portais, Roteiro, TikTok, Instagram, Facebook, Anúncios A/B/C, Horários.
+- Plano B (sem material até 20h): segue como antes, sem este pacote, a não ser que ele peça.
+
 # ⚠️ CAPTAÇÃO SUTIL NOS VÍDEOS DE IMÓVEIS — CRISTIANO, 16/12/2026 à noite (a partir da grade de 18/12)
 Pedido dele: captar proprietários pelos vídeos de imóveis que já fazemos, em TODAS as regiões, no MESMO JEITO E ESTILO (confirmado por ele: Guapimirim, Magé, Teresópolis e Região dos Lagos; vale também para Cachoeiras de Macacu; só troca o nome da cidade), sempre de forma SUTIL: "só quem está lendo ali".
 1. LEGENDA (todo post de imóvel, 3 redes): uma linha discreta no fim, logo ACIMA do rodapé "Cristiano Côrtes – CRECI 78491 | WhatsApp...", começando com 🔑 (legenda não aceita cor; a chave é o destaque), sem caixa alta, com a cidade do imóvel: "🔑 Tem imóvel em Búzios e pensa em vender? Fale comigo." Sem repetir telefone nem link (o rodapé já traz). Variar a frase entre os posts. Em Búzios a linha também vai no bloco em espanhol: "🔑 ¿Tenés una propiedad en Búzios y pensás en vender? Escribime."
