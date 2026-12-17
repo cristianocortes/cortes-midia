@@ -13,7 +13,7 @@ Texto dele:
 Como aplicar junto com as regras que já existem (notas do Claude, não são texto dele):
 - DADO SÓ DO SITE OU DO CRISTIANO: parcela, distância do Rio, vista mar, pé na areia, RGI ok e "direto com o proprietário" só entram se o site ou ele informar. Sem parcela informada, gancho de preço. Nunca calcular parcela nem distância.
 - "SÓ À VISTA"/restrição: positivo, mas claro na descrição; nunca esconder a restrição (ex.: sem RGI).
-- "ABAIXO DO PREÇO DA REGIÃO": só casa em Guapimirim, conta = preço ÷ área construída (privativa) do site; usar só se der menos de R$ 3.200/m². Entre 3,2 e 5,3 mil está na faixa: não usar. Não vale para sítio, terreno ou outra cidade.
+- "ABAIXO DO PREÇO DA REGIÃO" (Cristiano 16/12 à noite: pode citar, muita gente não sabe que está abaixo): usar SEMPRE que for verdade, e de preferência mostrar o número ("R$ 3,5 mil/m², abaixo da média da região"). Casa em Guapimirim, conta = preço ÷ área construída (privativa) do site; vale se der menos de R$ 4.250/m² (meio da referência de 3,2 a 5,3 mil). Acima disso NÃO usar, pois seria propaganda enganosa: trocar por preço aberto + atributo, ou "barato ou caro?". Sítio, terreno e outras cidades: só com referência de preço própria.
 - NUNCA citar nome de concorrente em vídeo, legenda, anúncio ou comentário; os nomes são só referência interna.
 - A/B no orgânico: o mesmo imóvel sai com A em uma rede e B na outra (IG/FB), alternando a cada dia qual rede leva A; anotar em `formatos_` no historico.json. O 1º quadro continua com bairro + preço nas duas; muda a frase do gancho. No anúncio pago, A e B rodam no mesmo conjunto.
 - TikTok passa de 12-20 s para 15-20 s. Reels IG/FB: 15-20 s.
