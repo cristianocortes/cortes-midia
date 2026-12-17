@@ -192,7 +192,7 @@ if fc.get('segue'): ct(y,fc['segue'],ImageFont.truetype(FR,int(34*S)),(200,230,2
 if fc.get('proprietario'):   # captacao (Cristiano 16/12): "pergunta\nchamada", BRANCO em negrito (escolha final dele)
     _pl=fc['proprietario'].split('\n'); y+=int(8*S*_g)
     for _i,_t in enumerate(_pl):
-        _tm=(42 if _i==0 else 36)*S; _ft=ImageFont.truetype(FB,int(_tm))
+        _tm=(36 if _i==len(_pl)-1 and _i else 42)*S; _ft=ImageFont.truetype(FB,int(_tm))
         while d.textlength(_t,font=_ft)>W*0.86: _tm-=1; _ft=ImageFont.truetype(FB,int(_tm))
         ct(y,_t,_ft,tuple(fc.get('proprietario_cor',(255,255,255)))); y+=int(_tm*1.25)
 fin=cv2.cvtColor(np.asarray(fin),cv2.COLOR_RGB2BGR)
