@@ -173,5 +173,13 @@
   "obs_2001": "Tarefa 20h01 (16/12): grade de 17/12 conferida no Buffer: 6 posts agendados com tag aprovado (IG 12:32/19:31, TT 14h/19h, FB 14:30/18:30). Precos de 169549 e 181657 conferidos no site. Nada criado nem alterado.",
   "checagem_48h": "Litoral fraco no IG: 15/12 Cabo Frio 82 views e Marina 76 (ref 420, abaixo da metade); TT Cabo Frio 178 e 170; 0 comentarios. Desde 08/12 no IG (venda): Guapimirim mediana ~640 views (6 posts), litoral ~181 (5 posts ate 15/12). 102362 R$ 170 mil: TT 2.148, IG 1.312 (campeao). Sugerido ao Cristiano (aguardando resposta): imovel LOCAL no IG 19:31 e litoral 12:32 a partir de 18/12.",
   "alerta_fb_duplicado": "Os Reels do IG estao sendo compartilhados sozinhos no Facebook (posts via 'network' no Buffer desde 11/12): o FB recebe ate 4 posts/dia e o mesmo imovel 2x no dia. Avisado ao Cristiano em 16/12 para decidir: desligar o compartilhamento automatico no app do Instagram ou parar de criar posts proprios do FB."
+ },
+ "2026-12-18": {
+  "status": "MATERIAL DO CRISTIANO recebido em 17/12 ~9h35: 1o imovel (litoral). Ele avisou que vai mandar O OUTRO (local). Se nao mandar ate 20h, a tarefa das 20h01 completa SO as vagas LOCAIS (IG 12:32, TT 14:00, FB 14:30) com Plano B. NAO criar mais posts do litoral.",
+  "imoveis": [
+   "LITORAL: 181651 casa Geriba, Armacao dos Buzios, R$ 2.850.000"
+  ],
+  "posts": "Rascunhos 17/12 ~9h41 (aguardando aprovacao): FB 18:30 (6b23d86e1628344e26782b93, Better_With_You), TT 19:00 (6b23d86e3d798ec344de2584, Tailgate_Riff), IG 19:31 (6b23d86d1628344e26782b92, You_For_The_Summer). midia/2026-12-18/181651/.",
+  "confirmar": "181651: titulo e descricao dizem 4 suites, campo do site diz 5 dormitorios/5 suites (posts usam 4). Perguntado: documentacao/financiamento e se o condominio permite temporada."
  }
 }
