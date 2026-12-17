@@ -1,3 +1,10 @@
+# ⚠️ CAPTAÇÃO SUTIL NOS VÍDEOS DE IMÓVEIS — CRISTIANO, 16/12/2026 à noite (a partir da grade de 18/12)
+Pedido dele: captar proprietários pelos vídeos de imóveis que já fazemos, em TODAS as regiões (Guapimirim e região + Região dos Lagos), sempre de forma SUTIL: "só quem está lendo ali".
+1. LEGENDA (todo post de imóvel, 3 redes): uma linha discreta no fim, logo ACIMA do rodapé "Cristiano Côrtes – CRECI 78491 | WhatsApp...", sem emoji e sem caixa alta, com a cidade do imóvel: "Tem imóvel em Búzios e pensa em vender? Fale comigo." Sem repetir telefone nem link (o rodapé já traz). Variar a frase entre os posts. Em Búzios a linha também vai no bloco em espanhol: "¿Tenés una propiedad en Búzios y pensás en vender? Escribime."
+2. VÍDEO: só na TELA FINAL, linha pequena e apagada abaixo do "Segue": final.proprietario no video_efeitos.py (ex.: "Tem imóvel em Cabo Frio pra vender? Fale com a Côrtes."). Nunca no gancho, nas cenas, na capa ou na pergunta de interação.
+3. A chamada principal continua sendo a do comprador. Nunca prometer venda, prazo ou valor.
+4. Vídeo semanal para proprietário COM imóvel real (proposto para 21/12): Cristiano ainda NÃO respondeu; não produzir sem o ok dele.
+
 # ⚠️⚠️ CONTEXTO DE CONCORRÊNCIA — CRISTIANO, 17/12/2026 (regra fixa; revisar todo mês, próxima revisão: 18/01/2027, segunda)
 Texto dele:
 - Concorrentes usam título padrão de portal ("Casa com 3 Quartos à venda..."). Nos 4 portais, abra o título com um atributo concreto do imóvel (vista, piscina, condomínio, cachoeira, metragem do terreno) + bairro + cidade.
