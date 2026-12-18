@@ -85,10 +85,14 @@ p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24
 top=np.array([196,128,52],np.float32); bot=np.array([240,206,150],np.float32)
 noise=np.random.default_rng(1).normal(0,1.2,(H,W,3)).astype(np.float32)
 LIMS=[ceu_coluna(f)[0] for f in fr]
+np.save(dst+'.lims.npy',np.stack(LIMS))
 LS=np.stack(LIMS)
 for i,f in enumerate(fr):
     # mediana com os quadros vizinhos: risco de 1 quadro so (coluna solta) some; o movimento da camera e lento
-    lim=np.median(LS[max(0,i-1):i+2],0) if 0<i<len(fr)-1 else LS[i]
+    # (Cristiano 18/12: trecho do beiral consertado "piscando") janela de 7 quadros, percentil 35: se o conserto
+    # da borda aparece em parte dos quadros vizinhos, vale para todos; sem atraso no movimento da camera
+    j0,j1=max(0,i-3),min(len(fr),i+4)
+    lim=np.percentile(LS[j0:j1],35,axis=0)
     if hz is None: hz=float(np.percentile(lim,70))
     t=np.clip(yy/hz,0,1)
     grad=top*(1-t[...,None]**1.4)+bot*(t[...,None]**1.4)+noise
