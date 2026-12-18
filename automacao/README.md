@@ -1,3 +1,10 @@
+# ⚠️⚠️ HORÁRIOS INVERTIDOS — CRISTIANO, 17/12/2026 à noite (vale sobre o item 2 da "GRADE DIÁRIA LOCAL + LITORAL" de 15/12 e sobre o item 2 da "ESTRATÉGIA BÚZIOS" de 14/12)
+- DIA = LITORAL (Búzios/Cabo Frio): IG 12:32, TikTok 14:00, FB 14:30.
+- NOITE = LOCAL (Guapimirim, Magé, Teresópolis, Cachoeiras de Macacu): FB 18:30, TikTok 19:00, IG 19:31 (horário nobre para o público da região).
+- Motivo: 16/12 sítio 180138 à noite IG 1.706 / TT 2.117 views x Búzios 181596 de dia IG 286 / TT 210; desde 08/12 IG Guapimirim mediana ~640 x litoral ~180. Comprador do litoral é de fora e chega por busca/anúncio pago, depende menos do horário.
+- Litoral continua só dentro das janelas do dia (12h-15h); nunca entre 22h e 10h. Vale a partir de 18/12 (posts de 18/12 já trocados).
+- TESTE de 2 semanas: comparar os dois lados na segunda 28/12 (views, tempo assistido, comentários, contatos no WhatsApp) e propor manter ou ajustar.
+
 # ⚠️⚠️ PACOTE DE ENTREGA POR IMÓVEL — CRISTIANO, 17/12/2026 (regra fixa, a partir do material da grade de 18/12; vale sobre as regras abaixo quando houver conflito)
 QUANDO: sempre que o Cristiano mandar o material dos imóveis para o dia seguinte, entregar para CADA imóvel (além dos vídeos e dos rascunhos no Buffer, que continuam iguais):
 1. PORTAIS (OLX, ZAP, Viva Real, Chaves na Mão): 2 títulos (tipo + bairro + diferencial) e 1 descrição completa, respeitando o limite de cada portal.

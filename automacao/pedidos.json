@@ -184,6 +184,7 @@
   "confirmar": "181651: Cristiano confirmou 5 SUITES (site ainda diz 4 no titulo/descricao); falta documentacao/financiamento e se permite temporada. 181648: Cristiano 17/12: citar so 'escritura publica' e NAO citar financiamento; falta a distancia do Rio.",
   "obs_2001": "Tarefa 20h01 (17/12): grade de 18/12 conferida no Buffer: 6 rascunhos com tag 'aguardando aprovacao' (IG 12:32/19:31, TT 14h/19h, FB 14:30/18:30). Precos e dados de 181648 e 181651 batem com o site (181651: ficha diz 5 suites, titulo e descricao ainda dizem 4). Quadros dos 6 videos hospedados revisados por amostragem. Nada criado nem alterado no Buffer.",
   "checagem_48h": "180138 sitio Parada Modelo R$ 650 mil (16/12): IG 19:31 1.706 views, 9,1 s, 2 coment, 15 compart, 6 salvos (4x a ref); TT 19h 2.117 views, 9,8 s, 4 coment, 27 compart (6,6x a mediana): CANDIDATO A CAMPEAO. 181596 Buzios: IG 286 (4,8 s, 0 coment), TT 210 (4,7 s, 2 coment). 169549 Cotia (17/12, so ~3h30 de dados): IG 237, TT 106. FB, medido so poucas horas apos o post: proprios 54 e 22 impressoes; Reels compartilhados pelo IG 282 e 124.",
-  "aprovacao": "Cristiano aprovou tudo em 17/12 ~21h35 (resposta a tarefa 20h01). Agendados com tag aprovado: IG 12:32, TT 14:00 e FB 14:30 do 181648; FB 18:30, TT 19:00 e IG 19:31 do 181651."
+  "aprovacao": "Cristiano aprovou tudo em 17/12 ~21h35 (resposta a tarefa 20h01). Agendados com tag aprovado: IG 12:32, TT 14:00 e FB 14:30 do 181648; FB 18:30, TT 19:00 e IG 19:31 do 181651.",
+  "inversao_horarios": "Cristiano 17/12 ~23h30: inverter (litoral de dia, local a noite), ja valendo em 18/12. Remarcados: 181651 Geriba IG 12:32, TT 14:00, FB 14:30; 181648 sitio FB 18:30, TT 19:00, IG 19:31. Mesmos ids, tag aprovado."
  }
 }
