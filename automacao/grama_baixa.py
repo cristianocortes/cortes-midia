@@ -64,12 +64,15 @@ p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24
 for t,f in enumerate(fr):
     M=np.mean(MS[max(0,t-1):t+2],0); M=cv2.GaussianBlur(M,(0,0),2.0)
     G=cv2.warpPerspective(tex,H[t]@Ht,(w,h),flags=cv2.INTER_AREA,borderMode=cv2.BORDER_REFLECT)
-    G=cv2.GaussianBlur(G,(0,0),0.7)
+    G=cv2.GaussianBlur(G,(0,0),0.4)
     hs=cv2.cvtColor(G,cv2.COLOR_BGR2HSV).astype(np.float32); sel=M>0.5
     if sel.any():
         for k in range(3):
             ch=hs[...,k]; mu=ch[sel].mean(); sd=ch[sel].std()+1e-3
-            hs[...,k]=(ch-mu)*(0.6 if k==0 else 1.0)+alvo[k]*0.7+mu*0.3
+            # PADRAO UNICO DE GRAMA (Cristiano 18/12: todas iguais): matiz 36, saturacao 98+-28 (igual as fotos do site);
+            # brilho = do proprio video (luz da cena), com a mesma variacao (textura) da grama das fotos
+            tgt={0:(36,3.5),1:(98,28),2:(alvo[2]*0.92,26)}[k]
+            hs[...,k]=(ch-mu)/sd*tgt[1]+tgt[0]
     G=cv2.cvtColor(np.clip(hs,0,255).astype(np.uint8),cv2.COLOR_HSV2BGR).astype(np.float32)
     L=cv2.GaussianBlur(cv2.cvtColor(f,cv2.COLOR_BGR2GRAY).astype(np.float32),(0,0),30)
     G=np.clip(G*np.clip(L/max(1,L[sel].mean() if sel.any() else 1),0.8,1.15)[...,None],0,255)
