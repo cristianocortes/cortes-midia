@@ -52,6 +52,32 @@ def ceu_coluna(f):
         L=np.where(claro&(L<H-1),L+1,L)
     lim=L.astype(np.float32)
     GAP=None
+    # BEIRAL BRANCO x CEU BRANCO (Cristiano 18/12): onde a borda reta do telhado some (branco sobre branco), o ceu
+    # "come" o beiral e faz um degrau. Prolonga cada trecho reto da borda ate encostar em algo mais alto dos dois
+    # lados (fechado); em ponta solta de telhado nao prolonga.
+    def reta(a,b):
+        xs=np.arange(a,b); ys=lim[a:b]
+        if (ys>=H-5).any(): return None
+        k,c=np.polyfit(xs,ys,1)
+        if abs(k)>2 or np.abs(ys-(k*xs+c)).max()>1.8: return None
+        return k,c
+    novo=lim.copy()
+    for a in range(0,W-40,10):
+        r=reta(a,a+40)
+        if r is None: continue
+        k,c=r
+        for passo,ini in ((-1,a-1),(1,a+40)):
+            xs=[]; x=ini
+            while 0<=x<W and len(xs)<160:
+                yl=k*x+c
+                if lim[x]<=yl-3: break
+                xs.append(x); x+=passo
+            else:
+                continue
+            if 0<=x<W and xs:
+                xs=np.array(xs); yl=k*xs+c
+                if (lim[xs]-yl).max()>4: novo[xs]=np.minimum(novo[xs],yl)
+    lim=novo
     return lim,GAP
 hz=None
 p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-',
