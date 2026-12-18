@@ -175,7 +175,7 @@
   "alerta_fb_duplicado": "Os Reels do IG estao sendo compartilhados sozinhos no Facebook (posts via 'network' no Buffer desde 11/12): o FB recebe ate 4 posts/dia e o mesmo imovel 2x no dia. Avisado ao Cristiano em 16/12 para decidir: desligar o compartilhamento automatico no app do Instagram ou parar de criar posts proprios do FB."
  },
  "2026-12-18": {
-  "status": "GRADE COMPLETA de 18/12: 6 rascunhos aguardando aprovacao (material do Cristiano, 2 imoveis). NAO montar Plano B nem criar posts novos.",
+  "status": "GRADE PRONTA E APROVADA pelo Cristiano em 17/12 ~21h35: 6 posts agendados no Buffer com a tag aprovado. NAO montar Plano B nem criar posts novos.",
   "imoveis": [
    "LOCAL (de dia, pedido dele): 181648 sitio Marapora, Cachoeiras de Macacu, R$ 650.000",
    "LITORAL (a noite, pedido dele): 181651 casa Geriba, Armacao dos Buzios, R$ 2.850.000"
@@ -183,6 +183,7 @@
   "posts": "LOCAL de dia: IG 12:32 181648 (6b23dbbc1e8362c51a424b20, Cotton_Sky), TT 14:00 (6b23dbbce9982472682275d2, Suns), FB 14:30 (6b23dbbd1628344e26791bef, Gentle_The_Road). LITORAL a noite (v2, 5 suites): FB 18:30 181651 (6b23d86e1628344e26782b93, Better_With_You), TT 19:00 (6b23d86e3d798ec344de2584, Tailgate_Riff), IG 19:31 (6b23d86d1628344e26782b92, You_For_The_Summer). midia/2026-12-18/.",
   "confirmar": "181651: Cristiano confirmou 5 SUITES (site ainda diz 4 no titulo/descricao); falta documentacao/financiamento e se permite temporada. 181648: Cristiano 17/12: citar so 'escritura publica' e NAO citar financiamento; falta a distancia do Rio.",
   "obs_2001": "Tarefa 20h01 (17/12): grade de 18/12 conferida no Buffer: 6 rascunhos com tag 'aguardando aprovacao' (IG 12:32/19:31, TT 14h/19h, FB 14:30/18:30). Precos e dados de 181648 e 181651 batem com o site (181651: ficha diz 5 suites, titulo e descricao ainda dizem 4). Quadros dos 6 videos hospedados revisados por amostragem. Nada criado nem alterado no Buffer.",
-  "checagem_48h": "180138 sitio Parada Modelo R$ 650 mil (16/12): IG 19:31 1.706 views, 9,1 s, 2 coment, 15 compart, 6 salvos (4x a ref); TT 19h 2.117 views, 9,8 s, 4 coment, 27 compart (6,6x a mediana): CANDIDATO A CAMPEAO. 181596 Buzios: IG 286 (4,8 s, 0 coment), TT 210 (4,7 s, 2 coment). 169549 Cotia (17/12, so ~3h30 de dados): IG 237, TT 106. FB, medido so poucas horas apos o post: proprios 54 e 22 impressoes; Reels compartilhados pelo IG 282 e 124."
+  "checagem_48h": "180138 sitio Parada Modelo R$ 650 mil (16/12): IG 19:31 1.706 views, 9,1 s, 2 coment, 15 compart, 6 salvos (4x a ref); TT 19h 2.117 views, 9,8 s, 4 coment, 27 compart (6,6x a mediana): CANDIDATO A CAMPEAO. 181596 Buzios: IG 286 (4,8 s, 0 coment), TT 210 (4,7 s, 2 coment). 169549 Cotia (17/12, so ~3h30 de dados): IG 237, TT 106. FB, medido so poucas horas apos o post: proprios 54 e 22 impressoes; Reels compartilhados pelo IG 282 e 124.",
+  "aprovacao": "Cristiano aprovou tudo em 17/12 ~21h35 (resposta a tarefa 20h01). Agendados com tag aprovado: IG 12:32, TT 14:00 e FB 14:30 do 181648; FB 18:30, TT 19:00 e IG 19:31 do 181651."
  }
 }
