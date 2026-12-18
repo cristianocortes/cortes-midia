@@ -149,7 +149,8 @@
   ],
   "posts_local": "Rascunhos aguardando aprovacao: FB 18:30 (6b24a13ffe56bf747ce3405f, Beautiful, gancho B estilo de vida), TT 19:00 (6b24a1409ad967ec1ee960b0, Quiet_Morning_Air), IG 19:31 (6b24a13fc0c7ba1de17153e5, Rise_Up, gancho A preco). midia/2026-12-19/152110/.",
   "fotos": "Cristiano pediu ceu azul sem nuvens nas fotos externas: automacao/ceu_azul.py (so o ceu muda). Usadas 02,03,04,05,06 + quadro da fachada do video de 06/12 (V3 6,1 s; o texto antigo ficava no ceu). Os outros quadros dos videos antigos tem rotulo queimado no meio (limpeza deixou mancha): nao usados. NAO usar 01 (logo nova no meio, so 1 foto com logo), 11 (reflexo do fotografo no vidro), 08 (placa com logo de terceiro).",
-  "ig_v2": "Cristiano 18/12 ~0h05: ultima cena do IG mostrava so a ponta da casa. Trocada por 'volta pela casa' (fotos 06, 05, 03, 04 com ceu azul, pan no mesmo sentido + chicote) terminando com a casa inteira. casa_152110_IG_v2.mp4 (20,1 s) no rascunho IG 6b24a13fc0c7ba1de17153e5."
+  "ig_v2": "Cristiano 18/12 ~0h05: ultima cena do IG mostrava so a ponta da casa. Trocada por 'volta pela casa' (fotos 06, 05, 03, 04 com ceu azul, pan no mesmo sentido + chicote) terminando com a casa inteira. casa_152110_IG_v2.mp4 (20,1 s) no rascunho IG 6b24a13fc0c7ba1de17153e5.",
+  "video_360": "Cristiano 18/12 ~0h20: nos 3 videos, usar a VOLTA PELA FRENTE DA CASA do video dele de 06/12 (nao foto), so com o ceu azul. Trecho = abertura do V3_pov de 06/12 (0-6,8 s), ceu trocado quadro a quadro com automacao/ceu_video.py (--texto apaga o texto antigo que ficava no ceu). Fim dos 3 videos: IG 3,7 s (vel 1,8), FB 3,1 s (a partir de 0,8 s), TT 2,8 s (vel 2,4; TT abre agora com a foto 02). Arquivos *_360.mp4 nos 3 rascunhos. V2_viral nao usado (sobrava uma linha de texto)."
  },
  "2026-12-16": {
   "status": "MATERIAL DO CRISTIANO recebido em 15/12 ~17h. NAO montar Plano B. Grade nova (README topo): 1 LOCAL + 1 LITORAL por rede.",
