@@ -142,7 +142,13 @@
   "decisao": "Cristiano 15/12: anuncio pago = 181557 Marina (video novo, postar 19/12 19:31 e turbinar). 181596 vai para o organico do litoral; 181595 depois de confirmar a piscina. midia/2026-12-19/181557/casa_181557_META_anuncio.mp4 (20,2 s, musica Bloom)."
  },
  "2026-12-19": {
-  "obs": "Anuncio da Marina foi antecipado para 15/12 (nao reservar mais a vaga de 19/12)."
+  "obs": "Anuncio da Marina foi antecipado para 15/12 (nao reservar mais a vaga de 19/12).",
+  "status": "MATERIAL DO CRISTIANO recebido em 17/12 ~23h40: 152110 (LOCAL, a noite). NAO montar Plano B para a noite. A tarefa 20h01 de 18/12 completa SO o LITORAL de dia (IG 12:32, TT 14:00, FB 14:30), regra nova de horarios invertidos.",
+  "imoveis": [
+   "LOCAL (noite): 152110 casa nova Parada Modelo, Guapimirim, R$ 390.000; 112,73 m2 / terreno 364,26 m2; 2 quartos (1 suite); varanda gourmet com churrasqueira; documentacao OK e aceita financiamento (site). R$ 3,46 mil/m2 = abaixo da media da regiao. Ja saiu em 06/12 nas 3 redes (videos do Cristiano, sem codigo na epoca): NOVA RODADA."
+  ],
+  "posts_local": "Rascunhos aguardando aprovacao: FB 18:30 (6b24a13ffe56bf747ce3405f, Beautiful, gancho B estilo de vida), TT 19:00 (6b24a1409ad967ec1ee960b0, Quiet_Morning_Air), IG 19:31 (6b24a13fc0c7ba1de17153e5, Rise_Up, gancho A preco). midia/2026-12-19/152110/.",
+  "fotos": "Cristiano pediu ceu azul sem nuvens nas fotos externas: automacao/ceu_azul.py (so o ceu muda). Usadas 02,03,04,05,06 + quadro da fachada do video de 06/12 (V3 6,1 s; o texto antigo ficava no ceu). Os outros quadros dos videos antigos tem rotulo queimado no meio (limpeza deixou mancha): nao usados. NAO usar 01 (logo nova no meio, so 1 foto com logo), 11 (reflexo do fotografo no vidro), 08 (placa com logo de terceiro)."
  },
  "2026-12-16": {
   "status": "MATERIAL DO CRISTIANO recebido em 15/12 ~17h. NAO montar Plano B. Grade nova (README topo): 1 LOCAL + 1 LITORAL por rede.",
