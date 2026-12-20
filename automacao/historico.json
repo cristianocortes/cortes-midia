@@ -360,9 +360,9 @@
   },
   "179903": {
    "ultimo": {
-    "IG": "2026-11-29",
-    "FB": "2026-12-04",
-    "TT": "2026-12-02"
+    "IG": "2026-12-20",
+    "FB": "2026-12-20",
+    "TT": "2026-12-20"
    },
    "desempenho": {
     "TT_0212": {
@@ -373,7 +373,12 @@
      "tempo_medio_s": 11.83
     }
    },
-   "obs": "CAMPEAO absoluto (TT 02/12 14h: 21.111 views; IG 29/11: melhor Reel do mes). Volta 1x/semana em TT e IG com video novo."
+   "obs": "CAMPEAO absoluto (TT 02/12 14h: 21.111 views; IG 29/11: melhor Reel do mes). Volta 1x/semana em TT e IG com video novo.",
+   "formatos_2012": {
+    "IG": "18,7 s 19:31; abre piscina; A preco ('Casa com piscina por R$ 260 mil'); barato ou caro; Golden_Baile",
+    "FB": "20,6 s 18:30; abre varanda->gramado/piscina; B estilo de vida; 1 ou 2; Rise",
+    "TT": "15,7 s 19:00; abre piscina; preco no 1o quadro; SIM/NAO; Mere_Wax"
+   }
   },
   "179905": {
    "ultimo": {
