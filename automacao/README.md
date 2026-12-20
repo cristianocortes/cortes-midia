@@ -5,7 +5,9 @@
 - Série "Proprietário" (captação seg/sex) e o 2º post do dia ficam suspensos durante o teste. Story continua (no máximo 1 por dia).
 - Material do Cristiano até 20h continua com prioridade; sem material, Plano B do site seguindo a alternância.
 - AVALIAÇÃO na segunda 28/12 (junto com o teste dos horários): views, tempo assistido, comentários e contatos no WhatsApp por post, Guapimirim x Búzios e contra a semana de 2 posts/dia; propor manter, ajustar ou voltar ao ritmo anterior. Depois de 27/12, sem novo ok do Cristiano, volta o ritmo anterior.
-- Pendente de confirmação dele (20/12): Búzios no horário da noite (padrão adotado) x horário do dia (12:32/14:00/14:30); pausa da captação.
+- CONFIRMADO pelo Cristiano em 20/12: Búzios/litoral no horário da noite e captação pausada durante o teste. "Dia de Búzios" = dia da REGIÃO DOS LAGOS (Búzios OU Cabo Frio; ele usa "Búzios" para os dois).
+- PRORROGAÇÃO: se der certo, ele prorroga por mais 7 dias (28/12 a 03/01), mantendo a alternância (28 Lagos, 29 Guapimirim, 30 Lagos, 31 Guapimirim, 01 Lagos, 02 Guapimirim, 03 Lagos). Só prorrogar com o ok dele na análise de 28/12.
+- AVISO DIÁRIO (pedido dele 20/12): tarefa agendada de manhã cedo (07:17) manda push: qual imóvel sai HOJE à noite e de qual região é o material de AMANHÃ, para ele mandar o material cedo.
 
 # ⚠️⚠️ HORÁRIOS INVERTIDOS — CRISTIANO, 17/12/2026 à noite (vale sobre o item 2 da "GRADE DIÁRIA LOCAL + LITORAL" de 15/12 e sobre o item 2 da "ESTRATÉGIA BÚZIOS" de 14/12)
 - DIA = LITORAL (Búzios/Cabo Frio): IG 12:32, TikTok 14:00, FB 14:30.
