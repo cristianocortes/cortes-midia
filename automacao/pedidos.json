@@ -205,5 +205,10 @@
   "aprovacao": "Cristiano aprovou tudo em 17/12 ~21h35 (resposta a tarefa 20h01). Agendados com tag aprovado: IG 12:32, TT 14:00 e FB 14:30 do 181648; FB 18:30, TT 19:00 e IG 19:31 do 181651.",
   "inversao_horarios": "Cristiano 17/12 ~23h30: inverter (litoral de dia, local a noite), ja valendo em 18/12. Remarcados: 181651 Geriba IG 12:32, TT 14:00, FB 14:30; 181648 sitio FB 18:30, TT 19:00, IG 19:31. Mesmos ids, tag aprovado.",
   "aprovacao_auto_0701": "07h01 18/12: nenhum rascunho de hoje com tag 'aguardando aprovacao' no Buffer (Cristiano ja aprovou e agendou os 6 em 17/12 ~21h35). Nada aprovado nem alterado."
+ },
+ "2026-12-20": {
+  "status": "PEDIDO DO CRISTIANO 19/12 ~21h40: SO a campea 179903 (casa com piscina R$ 260 mil, Parada Ideal), 1 post por rede SO NESTE DIA (ele: 'nao e regra'), com a estrategia nova (bairro+preco nos 2 primeiros s, pergunta de opiniao com preco aberto, sem chute do preco, 15-20 s, selo, acervo). Horarios: FB 18:30, TT 19:00, IG 19:31. 181577 e 177730 (Plano B) cancelados.",
+  "bloqueio": "CDN de fotos cdn.vivalisto.com.br em 503 desde 19/12 20h04; retentativas de hora em hora. Fallback as 07h: trechos limpos dos videos midia/2026-12-02/179903 e 2026-12-04/179903.",
+  "dados_site": "R$ 260.000; terreno de esquina 906 m2; 180 m2 privativa; 1 quarto; piscina privativa; mobiliada; aceita pet; vista para a montanha; poco artesiano; varanda; cozinha gourmet; cessao de direitos, SEM RGI (posse, pode usucapir), NAO aceita financiamento."
  }
 }
