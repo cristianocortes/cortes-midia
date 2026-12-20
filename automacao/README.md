@@ -1,3 +1,12 @@
+# ⚠️⚠️ TESTE "1 POST POR DIA" — CRISTIANO, 20/12/2026 (7 dias: 21/12 a 27/12; vale sobre o ritmo de 2 posts/dia, os horários invertidos de 17/12 e a grade LOCAL + LITORAL de 15/12 enquanto durar)
+- Motivo (dele): na análise, compensa 1 vídeo por dia no horário estratégico (base: 20/12, só a campeã 179903 à noite).
+- 1 imóvel por dia, 1 post em CADA rede (vídeo, gancho, legenda e música próprios por rede), sempre no horário nobre da noite: FB 18:30, TikTok 19:00, IG 19:31.
+- ALTERNÂNCIA: dia de GUAPIMIRIM (região da serra) e dia de BÚZIOS, um sim, outro não: 21 Guapimirim (seg), 22 Búzios, 23 Guapimirim (qua), 24 Búzios, 25 Guapimirim, 26 Búzios, 27 Guapimirim. Búzios no mesmo horário da noite, para comparar em igualdade.
+- Série "Proprietário" (captação seg/sex) e o 2º post do dia ficam suspensos durante o teste. Story continua (no máximo 1 por dia).
+- Material do Cristiano até 20h continua com prioridade; sem material, Plano B do site seguindo a alternância.
+- AVALIAÇÃO na segunda 28/12 (junto com o teste dos horários): views, tempo assistido, comentários e contatos no WhatsApp por post, Guapimirim x Búzios e contra a semana de 2 posts/dia; propor manter, ajustar ou voltar ao ritmo anterior. Depois de 27/12, sem novo ok do Cristiano, volta o ritmo anterior.
+- Pendente de confirmação dele (20/12): Búzios no horário da noite (padrão adotado) x horário do dia (12:32/14:00/14:30); pausa da captação.
+
 # ⚠️⚠️ HORÁRIOS INVERTIDOS — CRISTIANO, 17/12/2026 à noite (vale sobre o item 2 da "GRADE DIÁRIA LOCAL + LITORAL" de 15/12 e sobre o item 2 da "ESTRATÉGIA BÚZIOS" de 14/12)
 - DIA = LITORAL (Búzios/Cabo Frio): IG 12:32, TikTok 14:00, FB 14:30.
 - NOITE = LOCAL (Guapimirim, Magé, Teresópolis, Cachoeiras de Macacu): FB 18:30, TikTok 19:00, IG 19:31 (horário nobre para o público da região).
