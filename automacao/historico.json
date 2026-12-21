@@ -298,12 +298,18 @@
   },
   "175672": {
    "ultimo": {
-    "IG": "2026-12-05",
-    "TT": "2026-12-08",
-    "FB": "2026-12-08"
+    "IG": "2026-12-21",
+    "FB": "2026-12-21",
+    "TT": "2026-12-21"
    },
    "desempenho": {},
-   "obs": "TT 08/12: video de 05/12 encurtado (18 s, sem banheiro) + selo + musica do acervo; FB 08/12 rascunho aprovado de 02/12"
+   "obs": "TT 08/12: video de 05/12 encurtado (18 s, sem banheiro) + selo + musica do acervo; FB 08/12 rascunho aprovado de 02/12",
+   "formatos_2112": {
+    "IG": "17,8 s 19:31; abre varanda/fachada com rede; B renda (\"Compra hoje e ja recebe aluguel\"); 1 ou 2 (morar x alugar); To_The_Top",
+    "FB": "18,1 s 18:30; abre varanda; A preco (\"R$ 325 mil na Cotia\"); SIM/NAO; El_mismo_ritmo",
+    "TT": "15,4 s 19:00; abre varanda; preco no 1o quadro (\"Casa ja alugada por R$ 325 mil\"); barato ou caro; Volcanic_Thrust",
+    "obs": "NOVA RODADA (Plano B): CDN de fotos do site em 503 desde 20/12 20h05; video feito com as filmagens do Cristiano de 05/12 (reel midia/2026-12-05/175672), rotulos antigos cobertos por faixas azuis com rotulos novos. Rascunhos FB 6b28705b544619e1604aa3ea, TT 6b28705c69ca630ae25f0e66, IG 6b28705c1ade8fa540d341e9."
+   }
   },
   "175730": {
    "obs": "VENDIDO 01/12: fora do rodizio"
