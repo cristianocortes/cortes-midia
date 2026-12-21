@@ -680,6 +680,20 @@
     "TT": "16,2 s 19:00; abre no rio; preco no 1o quadro; barato ou caro; speed ramp; Volcanic_Thrust",
     "obs": "Pedido do Cristiano 21/12: ACELERA rapido e CAMERA LENTA na parte que chama atencao (video_efeitos \"rampa\"), 100% estabilizado (estabilizar.py; rio e campo estabilizados, casa ja vinha estabilizada do iPhone). Termina no Rio Soberbo."
    }
+  },
+  "181593": {
+   "ultimo": {
+    "IG": "2026-12-22",
+    "FB": "2026-12-22",
+    "TT": "2026-12-22"
+   },
+   "desempenho": {},
+   "obs": "Casa vista mar Ferradura, Armacao dos Buzios R$ 2.090.000; 3 quartos, 110 m2 util / 300 m2 total, mobiliada, condominio fechado (R$ 870), IPTU R$ 3.000, piscina na frente da casa (site nao diz se e privativa), area gourmet. Ficha do site diz 'Ferradura - Rio de Janeiro/RJ' (titulo/descricao: Buzios). Foto 01 = aerea da regiao (nao usar). Plano B 21/12 20h01, NOVO.",
+   "formatos_2212": {
+    "IG": "gancho A preco (R$ 2,09 mi vista mar), escolha 1/2 vista ou piscina, Right_Where_I_Belong",
+    "FB": "gancho B estilo de vida (Acordar com vista pro mar), opiniao preco 'vale?', Where_I_Wanna_Be",
+    "TT": "preco no 1o quadro, SIM/NAO, Echo_Vector"
+   }
   }
  },
  "campeoes": {
