@@ -1,3 +1,9 @@
+# ⚠️⚠️ ESTILO APROVADO "É ASSIM QUE EU GOSTO" — CRISTIANO, 21/12/2026 (vídeo do sítio 105466, Rio Soberbo; vale para todo vídeo feito com FILMAGEM dele)
+- Referência: midia/2026-12-21/105466/sitio_105466_IG.mp4 (configs em automacao/estilo_2112_105466/).
+- SPEED RAMP em toda cena em que ele anda pra frente (e no campo/jardim): ACELERA rápido e cai em CÂMERA LENTA na parte que chama atenção; acelera, lento, acelera, lento. No video_efeitos.py: `"rampa": [2.4-2.8, 0.42-0.5]` em cada trecho de vídeo (o lento cai em ~45% da cena; escolher o `ss` para o lento pegar o melhor ponto). Gancho em velocidade normal/lenta para dar tempo de ler.
+- 100% ESTABILIZADO: rodar `estabilizar.py` em cada vídeo bruto (rio/água: faixa 0 0.35, para rastrear margem/pedras; caminhada/campo: 0.05 0.6, sigma 40). Medir antes/depois; vídeo do iPhone que já vem estável fica como está. NÃO usar o vidstab do ffmpeg em água.
+- Abrir e fechar na maior atração natural (rio/cachoeira), com preço + bairro no 1º quadro, selo fixo, rótulo curto por cena, transições corte/entra_esq/entra_dir/whip + 1 zoom, tela final com preço, pergunta e linha do proprietário.
+
 # ⚠️⚠️ TESTE "1 POST POR DIA" — CRISTIANO, 20/12/2026 (7 dias: 21/12 a 27/12; vale sobre o ritmo de 2 posts/dia, os horários invertidos de 17/12 e a grade LOCAL + LITORAL de 15/12 enquanto durar)
 - Motivo (dele): na análise, compensa 1 vídeo por dia no horário estratégico (base: 20/12, só a campeã 179903 à noite).
 - 1 imóvel por dia, 1 post em CADA rede (vídeo, gancho, legenda e música próprios por rede), sempre no horário nobre da noite: FB 18:30, TikTok 19:00, IG 19:31.

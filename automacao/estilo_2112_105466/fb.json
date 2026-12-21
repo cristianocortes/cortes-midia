@@ -1,0 +1,105 @@
+{
+ "saida": "ENTRADA/fb_mudo.mp4",
+ "bpm": 123,
+ "selo": "Limoeiro • Guapimirim-RJ",
+ "gancho": "R$ 1.499.000\n21.962 m² de natureza",
+ "gancho_tams": [
+  82,
+  62
+ ],
+ "gancho_sub": "Sítio com trilha até o Rio Soberbo",
+ "gancho_sub_tam": 42,
+ "capa_no_gancho": true,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue a página Imobiliária Côrtes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "ENTRADA/s2.mp4",
+   "ss": 2.6,
+   "seg": 2.93,
+   "vel": 0.8
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 0.5,
+   "seg": 1.95,
+   "texto": "Casa principal",
+   "sub": "2 suítes • 446 m² construídos",
+   "trans": "whip",
+   "rampa": [
+    2.4,
+    0.5
+   ]
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 6.0,
+   "seg": 1.95,
+   "texto": "Varanda",
+   "sub": "Marca quem sonha com um sítio",
+   "trans": "entra_dir",
+   "rampa": [
+    2.4,
+    0.5
+   ]
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 11.0,
+   "seg": 1.95,
+   "texto": "Sala com lareira",
+   "trans": "corte",
+   "rampa": [
+    2.4,
+    0.5
+   ]
+  },
+  {
+   "video": "ENTRADA/n1.mp4",
+   "ss": 6.5,
+   "seg": 1.95,
+   "texto": "Quarto com vista pra mata",
+   "texto_tam": 58,
+   "trans": "zoom",
+   "rampa": [
+    2.4,
+    0.5
+   ]
+  },
+  {
+   "video": "ENTRADA/r3.mp4",
+   "ss": 10.5,
+   "seg": 1.95,
+   "texto": "21.962 m² de terreno",
+   "texto_tam": 60,
+   "trans": "entra_esq",
+   "rampa": [
+    2.4,
+    0.5
+   ]
+  },
+  {
+   "video": "ENTRADA/s2.mp4",
+   "ss": 13.0,
+   "seg": 2.93,
+   "texto": "2 trilhas até o Rio Soberbo",
+   "texto_tam": 56,
+   "trans": "whip",
+   "rampa": [
+    2.4,
+    0.5
+   ]
+  }
+ ],
+ "final": {
+  "titulo": "Chácara • 21.962 m²",
+  "local": "Limoeiro • Guapimirim-RJ",
+  "preco": "R$ 1.499.000",
+  "extra": "Piscina • lareira • cód. 105466",
+  "pergunta": "Trocaria a cidade por aqui? SIM ou NÃO",
+  "segue": "Segue a página: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

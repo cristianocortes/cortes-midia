@@ -1,0 +1,104 @@
+{
+ "saida": "ENTRADA/tt_mudo.mp4",
+ "bpm": 152,
+ "selo": "Limoeiro • Guapimirim-RJ",
+ "gancho": "R$ 1.499.000 com trilha\naté o Rio Soberbo",
+ "gancho_tams": [
+  66,
+  66
+ ],
+ "gancho_sub": "Sítio de 21.962 m² em Guapimirim",
+ "gancho_sub_tam": 42,
+ "capa_no_gancho": true,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "ENTRADA/s2.mp4",
+   "ss": 7.0,
+   "seg": 2.37,
+   "vel": 0.9
+  },
+  {
+   "video": "ENTRADA/r3.mp4",
+   "ss": 0.0,
+   "seg": 1.58,
+   "texto": "Vista para a serra",
+   "trans": "zoom",
+   "rampa": [
+    2.8,
+    0.42
+   ]
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 3.5,
+   "seg": 1.58,
+   "texto": "Casa principal",
+   "sub": "2 suítes",
+   "trans": "whip",
+   "rampa": [
+    2.8,
+    0.42
+   ]
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 11.0,
+   "seg": 1.58,
+   "texto": "Sala com lareira",
+   "sub": "Manda pra quem quer sair da cidade",
+   "trans": "corte",
+   "rampa": [
+    2.8,
+    0.42
+   ]
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 18.0,
+   "seg": 1.58,
+   "texto": "Sala de estar",
+   "trans": "entra_esq",
+   "rampa": [
+    2.8,
+    0.42
+   ]
+  },
+  {
+   "video": "ENTRADA/r3.mp4",
+   "ss": 10.5,
+   "seg": 1.58,
+   "texto": "21.962 m² de terreno",
+   "texto_tam": 60,
+   "trans": "entra_dir",
+   "rampa": [
+    2.8,
+    0.42
+   ]
+  },
+  {
+   "video": "ENTRADA/s2.mp4",
+   "ss": 13.0,
+   "seg": 2.37,
+   "texto": "2 trilhas até o Rio Soberbo",
+   "texto_tam": 56,
+   "trans": "whip",
+   "rampa": [
+    2.8,
+    0.42
+   ]
+  }
+ ],
+ "final": {
+  "titulo": "Chácara • 21.962 m²",
+  "local": "Limoeiro • Guapimirim-RJ",
+  "preco": "R$ 1.499.000",
+  "extra": "Piscina • lareira • cód. 105466",
+  "pergunta": "R$ 1.499.000: barato ou caro?",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "saida": "ENTRADA/ig_mudo.mp4",
+ "bpm": 144,
+ "selo": "Limoeiro • Guapimirim-RJ",
+ "gancho": "Trilha até o\nRio Soberbo",
+ "gancho_tams": [
+  78,
+  78
+ ],
+ "gancho_sub": "Sítio no Limoeiro • R$ 1.499.000",
+ "gancho_sub_tam": 44,
+ "capa_no_gancho": true,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "ENTRADA/s2.mp4",
+   "ss": 6.6,
+   "seg": 2.5,
+   "vel": 0.8
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 3.5,
+   "seg": 1.67,
+   "texto": "Casa principal",
+   "sub": "2 suítes • 446 m² construídos",
+   "trans": "corte",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 11.0,
+   "seg": 1.67,
+   "texto": "Sala com lareira",
+   "trans": "entra_esq",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  },
+  {
+   "video": "ENTRADA/n4.mp4",
+   "ss": 24.0,
+   "seg": 1.67,
+   "texto": "Sala de almoço",
+   "sub": "Manda pra quem sonha em morar no mato",
+   "trans": "whip",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  },
+  {
+   "video": "ENTRADA/n1.mp4",
+   "ss": 6.5,
+   "seg": 1.67,
+   "texto": "Quarto com vista pra mata",
+   "texto_tam": 58,
+   "trans": "entra_dir",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  },
+  {
+   "video": "ENTRADA/r3.mp4",
+   "ss": 0.0,
+   "seg": 1.67,
+   "texto": "Vista para a serra",
+   "trans": "zoom",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  },
+  {
+   "video": "ENTRADA/r3.mp4",
+   "ss": 10.5,
+   "seg": 1.67,
+   "texto": "21.962 m² de terreno",
+   "texto_tam": 60,
+   "trans": "whip",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  },
+  {
+   "video": "ENTRADA/s2.mp4",
+   "ss": 13.0,
+   "seg": 2.5,
+   "texto": "2 trilhas até o Rio Soberbo",
+   "texto_tam": 56,
+   "trans": "corte",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  }
+ ],
+ "final": {
+  "titulo": "Chácara • 21.962 m²",
+  "local": "Limoeiro • Guapimirim-RJ",
+  "preco": "R$ 1.499.000",
+  "extra": "Piscina • lareira • cód. 105466",
+  "pergunta": "Rio ou lareira? Comenta 1 ou 2",
+  "segue": "Segue a Côrtes: toda semana tem imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}
