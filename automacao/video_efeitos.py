@@ -54,13 +54,27 @@ def text_layer(lines, y, sizes, colors=None, shadow=True, bold=None):
 def prep(sc):
     if sc.get('video'):   # TRECHO DE VIDEO REAL (Cristiano): {"video": arq, "ss": inicio, "seg": dur, "vel": 1.0}
         cap=cv2.VideoCapture(sc['video']); fps=cap.get(cv2.CAP_PROP_FPS) or 30
-        cap.set(cv2.CAP_PROP_POS_MSEC,sc.get('ss',0)*1000); n=int((sc.get('seg',SEG)+XF)*sc.get('vel',1.0)*fps)+1; fr=[]
+        # 21/12 (Cristiano): SPEED RAMP "acelera rapidao e depois joga lento" nas cenas andando pra frente/campo:
+        # "rampa": [rapido, lento] (ex. [2.6, 0.45]) -> a cena comeca acelerada e cai em camera lenta no trecho que chama atencao
+        # ("rampa_corte": fracao da cena em que vira lento, padrao 0.45). Lento com mistura de quadros (sem travadinha).
+        RP=sc.get('rampa'); NOUT=int((sc.get('seg',SEG)+XF)*FPS)+1
+        if RP:
+            a_=sc.get('rampa_corte',0.45); u=np.arange(NOUT)/max(1,int(sc.get('seg',SEG)*FPS))
+            v=RP[1]+(RP[0]-RP[1])*(1-np.clip((u-a_+0.08)/0.16,0,1)**2*(3-2*np.clip((u-a_+0.08)/0.16,0,1)))
+            tsrc=np.concatenate([[0],np.cumsum(v[:-1])])*fps/FPS
+        cap.set(cv2.CAP_PROP_POS_MSEC,sc.get('ss',0)*1000); n=(int(tsrc[-1])+2) if RP else int((sc.get('seg',SEG)+XF)*sc.get('vel',1.0)*fps)+1; fr=[]
         for _ in range(n):
             ok,im=cap.read()
             if not ok: break
             h,w=im.shape[:2]; s_=max(W/w,H/h); im=cv2.resize(im,(int(w*s_+.5),int(h*s_+.5)),interpolation=cv2.INTER_CUBIC)
             y=(im.shape[0]-H)//2; x=(im.shape[1]-W)//2; im=im[y:y+H,x:x+W]
             bl=cv2.GaussianBlur(im,(0,0),1.6); im=cv2.addWeighted(im,1.4,bl,-0.4,0); fr.append(grade(im))
+        if RP and fr:
+            out=[]
+            for ts in tsrc:
+                i0=min(int(ts),len(fr)-1); i1=min(i0+1,len(fr)-1); f_=ts-int(ts)
+                out.append(fr[i0] if f_<0.05 or i0==i1 else cv2.addWeighted(fr[i0],1-f_,fr[i1],f_,0))
+            fr=out
         return ('vid',fr)
     img=cv2.imread(sc['arquivo']); img=grade(img); h,w=img.shape[:2]
     lado=sc.get('lado','pan')
