@@ -298,9 +298,9 @@
   },
   "175672": {
    "ultimo": {
-    "IG": "2026-12-21",
-    "FB": "2026-12-21",
-    "TT": "2026-12-21"
+    "IG": "2026-12-05",
+    "FB": "2026-12-08",
+    "TT": "2026-12-08"
    },
    "desempenho": {},
    "obs": "TT 08/12: video de 05/12 encurtado (18 s, sem banheiro) + selo + musica do acervo; FB 08/12 rascunho aprovado de 02/12",
@@ -308,7 +308,7 @@
     "IG": "17,8 s 19:31; abre varanda/fachada com rede; B renda (\"Compra hoje e ja recebe aluguel\"); 1 ou 2 (morar x alugar); To_The_Top",
     "FB": "18,1 s 18:30; abre varanda; A preco (\"R$ 325 mil na Cotia\"); SIM/NAO; El_mismo_ritmo",
     "TT": "15,4 s 19:00; abre varanda; preco no 1o quadro (\"Casa ja alugada por R$ 325 mil\"); barato ou caro; Volcanic_Thrust",
-    "obs": "NOVA RODADA (Plano B): CDN de fotos do site em 503 desde 20/12 20h05; video feito com as filmagens do Cristiano de 05/12 (reel midia/2026-12-05/175672), rotulos antigos cobertos por faixas azuis com rotulos novos. Rascunhos FB 6b28705b544619e1604aa3ea, TT 6b28705c69ca630ae25f0e66, IG 6b28705c1ade8fa540d341e9."
+    "obs": "NOVA RODADA (Plano B): CDN de fotos do site em 503 desde 20/12 20h05; video feito com as filmagens do Cristiano de 05/12 (reel midia/2026-12-05/175672), rotulos antigos cobertos por faixas azuis com rotulos novos. Rascunhos FB 6b28705b544619e1604aa3ea, TT 6b28705c69ca630ae25f0e66, IG 6b28705c1ade8fa540d341e9. | TROCADO pelo sitio 105466 a pedido do Cristiano (21/12 ~12h): videos do 175672 NAO sairam (ficam em midia/2026-12-21/175672 para outro dia)."
    }
   },
   "175730": {
@@ -664,6 +664,21 @@
     "IG": "18 s 12h32; piscina (02); A preco; 1 ou 2; Cotton_Sky",
     "TT": "17 s 14h; piscina (02 invertida); m2 por preco; barato ou caro; Suns",
     "FB": "18 s 14h30; gramado (06); B estilo de vida; barato ou caro; Gentle_The_Road"
+   }
+  },
+  "105466": {
+   "ultimo": {
+    "IG": "2026-12-21",
+    "FB": "2026-12-21",
+    "TT": "2026-12-21"
+   },
+   "desempenho": {},
+   "obs": "Chacara Limoeiro, Guapimirim R$ 1.499.000; 21.962 m2; 445,98 m2 constr.; 8+ dorm, 2 suites; casa principal c/ lareira, chale, kitnet, casa de caseiro, piscina, 2 saunas, campo, salao de jogos, 2 trilhas p/ cachoeira. Cristiano 21/12: a cachoeira/rio das trilhas e o RIO SOBERBO (\"grande potencial\"). Fotos do site com logo nova (CDN fora em 21/12); videos do Cristiano 21/12 (576x1024 WhatsApp): rio (verde cristalino), campo com vista da serra, jardim/chale, casa principal, salas, quarto. Rural: nao citar financiamento.",
+   "formatos_2112": {
+    "IG": "18,6 s 19:31; abre no Rio Soberbo (poco verde); B natureza (\"Trilha ate o Rio Soberbo\"); 1 ou 2 (rio x lareira); speed ramp; To_The_Top",
+    "FB": "19,1 s 18:30; abre no rio; A preco (\"R$ 1.499.000 / 21.962 m2 de natureza\"); SIM/NAO; speed ramp; El_mismo_ritmo",
+    "TT": "16,2 s 19:00; abre no rio; preco no 1o quadro; barato ou caro; speed ramp; Volcanic_Thrust",
+    "obs": "Pedido do Cristiano 21/12: ACELERA rapido e CAMERA LENTA na parte que chama atencao (video_efeitos \"rampa\"), 100% estabilizado (estabilizar.py; rio e campo estabilizados, casa ja vinha estabilizada do iPhone). Termina no Rio Soberbo."
    }
   }
  },
