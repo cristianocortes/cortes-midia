@@ -233,12 +233,13 @@
   "aprovacao_auto_0701": "07h01: sem aprovacao do Cristiano ate 7h; aprovei e agendei 3 posts do 181593 (Ferradura, Buzios): FB 18:30 6b29b28c14f5e292b150f6ba, TT 19:00 6b29b28d0c4260396de286bb, IG 19:31 6b29b28d0c4260396de286bd (tag aprovado). Push enviado."
  },
  "2026-12-23": {
-  "status": "MATERIAL DO CRISTIANO 22/12 ~10h30 (8 videos DJI + descricao): casa nova Centro Guapimirim R$ 360 mil = cod. 174569 do site (preco, 2 quartos e Centro batem). Dia de Guapimirim no teste. NAO montar Plano B.",
+  "status": "GRADE PRONTA E APROVADA (material do Cristiano 22/12). NAO montar Plano B nem criar posts novos para 23/12.",
   "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b2a7ddbcc1f5b7f8251e422, TT 19:00 6b2a7ddb38914ac607b12f76, IG 19:31 6b2a7ddc38914ac607b12f86. midia/2026-12-23/174569/. Configs em automacao/estilo_2312_174569/.",
   "estabilizacao": "DJI com gimbal ja estavel: estabilizar.py medido em v3/v6 nao melhorou de forma clara (v6 piorou no eixo y); usados os originais em 60 fps (camera lenta mais suave). estabilizar.py agora mantem o fps original.",
   "obs": "Cristiano abriu outra conversa para o mesmo video; pediu para fazer aqui. Conferir se a outra nao criou posts duplicados para 23/12.",
   "v2": "Cristiano 22/12 ~10h50: faltou a cena ENTRANDO NA CASA (importante): nova cena 'Entrando na casa' = caminhada ate a porta de vidro (video 1) ACELERADA com lento na porta, e 'atravessar a porta' (zoom) para dentro da sala. Resto aprovado por ele. v2 nos 3 rascunhos (mesmos IDs): IG 20,9 s, FB 22 s, TT 15,9 s. midia/2026-12-23/174569/*_v2.mp4.",
   "v3": "Cristiano 22/12 ~11h30 mandou o video real de ENTRADA pela porta da frente (DJI_20261222_092722). Ordem pedida: frente > entrando (rapido, lento ao ver a sala) > take dentro da sala > indo pra cozinha (rapido, lento) > resto igual. Estabilizacao total: estabilizar.py (sigma 70, zoom 1.08) usado onde melhorou (fachada, entrada, cozinha, torneira, serra); sala/banheiro/quartos ficaram com o original do gimbal (estabilizar.py e vidstab pioraram, paredes lisas sem ponto para rastrear). v3 nos 3 rascunhos (mesmos IDs): IG 22,9 s, FB 22 s, TT 15,9 s.",
-  "v4_v5": "Cristiano 22/12 13h06: pedaco de janela 'fantasma' na borda (borda espelhada da estabilizacao). estabilizar.py corrigido: zoom automatico (0 = auto, ate 1.20) e correcao reduzida no quadro que deixaria borda; nunca mais BORDER_REFLECT. Depois pediu o take da TORNEIRA GOURMET tambem no FB e TT. Final nos rascunhos (mesmos IDs): IG v4 22,9 s, FB v5 24,3 s, TT v5 17,3 s."
+  "v4_v5": "Cristiano 22/12 13h06: pedaco de janela 'fantasma' na borda (borda espelhada da estabilizacao). estabilizar.py corrigido: zoom automatico (0 = auto, ate 1.20) e correcao reduzida no quadro que deixaria borda; nunca mais BORDER_REFLECT. Depois pediu o take da TORNEIRA GOURMET tambem no FB e TT. Final nos rascunhos (mesmos IDs): IG v4 22,9 s, FB v5 24,3 s, TT v5 17,3 s.",
+  "aprovacao": "Cristiano APROVOU em 22/12 ~13h40: FB 18:30, TT 19:00, IG 19:31 agendados com tag aprovado (IG v4, FB v5, TT v5). Nada a fazer na aprovacao automatica das 07h01."
  }
 }
