@@ -63,9 +63,11 @@ def prep(sc):
             v=RP[1]+(RP[0]-RP[1])*(1-np.clip((u-a_+0.08)/0.16,0,1)**2*(3-2*np.clip((u-a_+0.08)/0.16,0,1)))
             tsrc=np.concatenate([[0],np.cumsum(v[:-1])])*fps/FPS
         cap.set(cv2.CAP_PROP_POS_MSEC,sc.get('ss',0)*1000); n=(int(tsrc[-1])+2) if RP else int((sc.get('seg',SEG)+XF)*sc.get('vel',1.0)*fps)+1; fr=[]
-        for _ in range(n):
+        _need=set(int(x) for x in tsrc)|set(int(x)+1 for x in tsrc) if RP else None   # 22/12: so processa/guarda os quadros usados (menos memoria com video 60 fps)
+        for _k in range(n):
             ok,im=cap.read()
             if not ok: break
+            if _need is not None and _k not in _need: fr.append(None); continue
             h,w=im.shape[:2]; s_=max(W/w,H/h); im=cv2.resize(im,(int(w*s_+.5),int(h*s_+.5)),interpolation=cv2.INTER_CUBIC)
             y=(im.shape[0]-H)//2; x=(im.shape[1]-W)//2; im=im[y:y+H,x:x+W]
             bl=cv2.GaussianBlur(im,(0,0),1.6); im=cv2.addWeighted(im,1.4,bl,-0.4,0); fr.append(grade(im))
@@ -73,8 +75,11 @@ def prep(sc):
             out=[]
             for ts in tsrc:
                 i0=min(int(ts),len(fr)-1); i1=min(i0+1,len(fr)-1); f_=ts-int(ts)
-                out.append(fr[i0] if f_<0.05 or i0==i1 else cv2.addWeighted(fr[i0],1-f_,fr[i1],f_,0))
-            fr=out
+                a_,b_=fr[i0],fr[i1] if fr[i1] is not None else fr[i0]
+                if a_ is None: a_=next(x for x in reversed(fr[:i0]) if x is not None)
+                out.append(a_ if f_<0.05 or i0==i1 or b_ is None else cv2.addWeighted(a_,1-f_,b_,f_,0))
+            fr=out; del out
+        fr=[cv2.imencode('.jpg',x,[cv2.IMWRITE_JPEG_QUALITY,96])[1] for x in fr if x is not None]   # 22/12: quadros guardados em JPEG q96 (video 60 fps com 9 cenas estourava a memoria)
         return ('vid',fr)
     img=cv2.imread(sc['arquivo']); img=grade(img); h,w=img.shape[:2]
     lado=sc.get('lado','pan')
@@ -88,7 +93,7 @@ MOV=None
 FOCO=0.5
 def frame_of(p,t,rev,zz=None):
     kind,big=p
-    if kind=='vid': return big[min(len(big)-1,int(t*(len(big)-1)))]
+    if kind=='vid': return cv2.imdecode(big[min(len(big)-1,int(t*(len(big)-1)))],cv2.IMREAD_COLOR)
     bh,bw=big.shape[:2]
     if kind=='vert':
         z=1+((0.14 if MOV=='caminhar' else 0.10 if MOV=='fixo' else zz if zz is not None else 0.05))*ease(t); cw=int(W/z*bw/W) if False else int(min(bw,W)/z); ch=int(cw*H/W)

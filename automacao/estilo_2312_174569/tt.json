@@ -17,36 +17,36 @@
  },
  "fotos": [
   {
-   "video": "/home/claude/w/dji/src/v1.mov",
+   "video": "/home/claude/w/dji/est/v1.mp4",
    "ss": 4.6,
    "seg": 2.1,
    "vel": 0.9
   },
   {
-   "video": "/home/claude/w/dji/src/v1.mov",
-   "ss": 6.6,
+   "video": "/home/claude/w/dji/est/v1c.mp4",
+   "ss": 0.4,
    "seg": 1.4,
    "rampa": [
-    2.6,
+    4.2,
     0.5
    ],
    "texto": "Entrando na casa",
-   "trans": "corte"
+   "trans": "whip"
   },
   {
    "video": "/home/claude/w/dji/src/v2.mov",
-   "ss": 0.2,
+   "ss": 1.6,
    "seg": 1.4,
    "rampa": [
-    2.8,
-    0.5
+    1.6,
+    0.45
    ],
-   "texto": "Sala e cozinha",
-   "trans": "zoom"
+   "texto": "Sala",
+   "trans": "corte"
   },
   {
-   "video": "/home/claude/w/dji/src/v3.mov",
-   "ss": 5.6,
+   "video": "/home/claude/w/dji/est/v3.mp4",
+   "ss": 0.0,
    "seg": 1.6,
    "rampa": [
     2.8,
@@ -89,7 +89,7 @@
    "trans": "entra_dir"
   },
   {
-   "video": "/home/claude/w/dji/src/v8.mov",
+   "video": "/home/claude/w/dji/est/v8.mp4",
    "ss": 0.6,
    "seg": 2.1,
    "texto": "Vista pra serra",
