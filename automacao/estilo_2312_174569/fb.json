@@ -18,9 +18,20 @@
  "fotos": [
   {
    "video": "/home/claude/w/dji/src/v1.mov",
-   "ss": 5.0,
+   "ss": 4.2,
    "seg": 2.5,
    "vel": 0.7
+  },
+  {
+   "video": "/home/claude/w/dji/src/v1.mov",
+   "ss": 6.0,
+   "seg": 1.95,
+   "rampa": [
+    2.2,
+    0.45
+   ],
+   "texto": "Entrando na casa",
+   "trans": "corte"
   },
   {
    "video": "/home/claude/w/dji/src/v2.mov",
@@ -31,7 +42,7 @@
     0.5
    ],
    "texto": "Sala integrada à cozinha",
-   "trans": "entra_dir",
+   "trans": "zoom",
    "texto_tam": 58
   },
   {
