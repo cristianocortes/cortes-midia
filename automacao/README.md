@@ -1,3 +1,10 @@
+# ⚠️⚠️⚠️ SEM POST SEPARADO NO FACEBOOK — CRISTIANO, 22/12/2026 à noite (vale sobre TODAS as regras abaixo e sobre o prompt da tarefa das 20h01 que fala em vídeo/post/horário do Facebook)
+- O Instagram do Cristiano já compartilha AUTOMATICAMENTE no Facebook. Então NÃO fazer vídeo separado para o Facebook e NÃO criar post no canal do Facebook no Buffer (6b0f1c048541f09ecb0e7e62).
+- Por imóvel: só 2 vídeos (Instagram com música do acervo meta/, que também vai para o Facebook; TikTok com música do acervo tiktok/) e só 2 rascunhos no Buffer: TikTok 19:00 e Instagram 19:31.
+- Legenda do Instagram vale para as duas redes: manter o link do WhatsApp (wa.me) nela.
+- Aprovação automática das 07h01 e checagem diária: ignorar o canal do Facebook. Rascunho antigo de FB sem tag (ex.: 6b2a7ddbcc1f5b7f8251e422, 174569) NÃO deve ser reaproveitado nem agendado.
+- Se ele pedir de novo um post só do Facebook (carrossel, foto), aí sim fazer.
+
 # ⚠️⚠️ ESTILO APROVADO "É ASSIM QUE EU GOSTO" — CRISTIANO, 21/12/2026 (vídeo do sítio 105466, Rio Soberbo; vale para todo vídeo feito com FILMAGEM dele)
 - Referência: midia/2026-12-21/105466/sitio_105466_IG.mp4 (configs em automacao/estilo_2112_105466/).
 - SPEED RAMP em toda cena em que ele anda pra frente (e no campo/jardim): ACELERA rápido e cai em CÂMERA LENTA na parte que chama atenção; acelera, lento, acelera, lento. No video_efeitos.py: `"rampa": [2.4-2.8, 0.42-0.5]` em cada trecho de vídeo (o lento cai em ~45% da cena; escolher o `ss` para o lento pegar o melhor ponto). Gancho em velocidade normal/lenta para dar tempo de ler.
