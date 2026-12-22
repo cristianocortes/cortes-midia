@@ -474,11 +474,17 @@
   },
   "174569": {
    "ultimo": {
-    "IG": "2026-12-06",
-    "FB": "2026-12-06",
-    "TT": "2026-12-06"
+    "IG": "2026-12-23",
+    "FB": "2026-12-23",
+    "TT": "2026-12-23"
    },
-   "desempenho": {}
+   "desempenho": {},
+   "obs_2212": "Material do Cristiano 22/12 (8 videos DJI 60 fps, gimbal). Casa nova Centro Guapimirim R$ 360.000, 2 quartos, 70 m2, construida 2026, aceita financiamento (Cristiano). Ordem pedida: frente > entrando > coisas boas > quartos; final na vista da serra (video 8). Speed ramp em cada trecho. R$ 5,1 mil/m2: NAO usar 'abaixo do preco da regiao'.",
+   "formatos_2312": {
+    "IG": "gancho B estilo de vida (Sair do aluguel no Centro), SIM/NAO, Photocopy",
+    "FB": "gancho A preco (R$ 360 mil casa nova no Centro), 1 ou 2 morar/investir, My_World",
+    "TT": "preco no 1o quadro, opiniao barato ou caro, Driftline_Bloom"
+   }
   },
   "177032": {
    "ultimo": {

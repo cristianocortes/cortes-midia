@@ -1,0 +1,98 @@
+{
+ "selo": "Centro • Guapimirim-RJ",
+ "capa_no_gancho": true,
+ "saida": "out/ig_mudo.mp4",
+ "bpm": 117,
+ "musica_wav": "out/ig.wav",
+ "gancho": "Sair do aluguel\nno Centro",
+ "gancho_tams": [
+  84,
+  84
+ ],
+ "gancho_sub": "Casa nova • 2 quartos • R$ 360 mil",
+ "gancho_sub_tam": 46,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "/home/claude/w/dji/src/v1.mov",
+   "ss": 4.3,
+   "seg": 2.6,
+   "vel": 0.8
+  },
+  {
+   "video": "/home/claude/w/dji/src/v2.mov",
+   "ss": 0.0,
+   "seg": 1.95,
+   "rampa": [
+    2.6,
+    0.45
+   ],
+   "texto": "Entrando na casa",
+   "trans": "whip"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v4.mov",
+   "ss": 0.05,
+   "seg": 1.95,
+   "vel": 1.3,
+   "texto": "Cozinha americana",
+   "sub": "Torneira gourmet • acabamento de primeira",
+   "trans": "corte"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v5.mov",
+   "ss": 1.4,
+   "seg": 1.95,
+   "rampa": [
+    2.6,
+    0.45
+   ],
+   "texto": "Banheiro com box blindex",
+   "trans": "entra_dir",
+   "texto_tam": 58
+  },
+  {
+   "video": "/home/claude/w/dji/src/v6.mov",
+   "ss": 0.4,
+   "seg": 1.95,
+   "rampa": [
+    2.6,
+    0.45
+   ],
+   "texto": "Quarto 1",
+   "sub": "Manda pra quem vive no aluguel",
+   "trans": "whip"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v7.mov",
+   "ss": 0.2,
+   "seg": 1.95,
+   "rampa": [
+    2.6,
+    0.45
+   ],
+   "texto": "Quarto 2",
+   "trans": "entra_esq"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v8.mov",
+   "ss": 0.2,
+   "seg": 2.4,
+   "texto": "Vista pra serra",
+   "trans": "corte",
+   "vel": 0.7
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • 2 quartos",
+  "local": "Centro • Guapimirim-RJ",
+  "preco": "R$ 360.000",
+  "extra": "Aceita financiamento • cód. 174569",
+  "pergunta": "Trocaria o aluguel por ela? SIM ou NÃO",
+  "segue": "Segue a Côrtes: toda semana tem imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

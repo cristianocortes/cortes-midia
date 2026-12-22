@@ -1,0 +1,101 @@
+{
+ "selo": "Centro • Guapimirim-RJ",
+ "capa_no_gancho": true,
+ "saida": "out/fb_mudo.mp4",
+ "bpm": 103,
+ "musica_wav": "out/fb.wav",
+ "gancho": "R$ 360 mil\ncasa nova no Centro",
+ "gancho_tams": [
+  96,
+  66
+ ],
+ "gancho_sub": "2 quartos • aceita financiamento",
+ "gancho_sub_tam": 44,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue a página Imobiliária Côrtes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "/home/claude/w/dji/src/v1.mov",
+   "ss": 5.0,
+   "seg": 2.5,
+   "vel": 0.7
+  },
+  {
+   "video": "/home/claude/w/dji/src/v2.mov",
+   "ss": 0.4,
+   "seg": 1.95,
+   "rampa": [
+    2.4,
+    0.5
+   ],
+   "texto": "Sala integrada à cozinha",
+   "trans": "entra_dir",
+   "texto_tam": 58
+  },
+  {
+   "video": "/home/claude/w/dji/src/v3.mov",
+   "ss": 0.0,
+   "seg": 1.95,
+   "rampa": [
+    2.4,
+    0.5
+   ],
+   "texto": "Cozinha americana",
+   "trans": "whip"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v5.mov",
+   "ss": 0.8,
+   "seg": 1.95,
+   "rampa": [
+    2.4,
+    0.5
+   ],
+   "texto": "Banheiro",
+   "sub": "Box blindex",
+   "trans": "corte"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v6.mov",
+   "ss": 0.2,
+   "seg": 1.95,
+   "rampa": [
+    2.4,
+    0.5
+   ],
+   "texto": "Quarto 1",
+   "trans": "entra_esq"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v7.mov",
+   "ss": 0.4,
+   "seg": 1.95,
+   "rampa": [
+    2.4,
+    0.5
+   ],
+   "texto": "Quarto 2",
+   "sub": "Salva pra mostrar pra família",
+   "trans": "whip"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v8.mov",
+   "ss": 1.0,
+   "seg": 2.4,
+   "texto": "Vista pra serra",
+   "trans": "zoom",
+   "vel": 0.7
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • 2 quartos",
+  "local": "Centro • Guapimirim-RJ",
+  "preco": "R$ 360.000",
+  "extra": "Aceita financiamento • cód. 174569",
+  "pergunta": "Morar (1) ou investir (2)? Comenta",
+  "segue": "Segue a Côrtes: toda semana tem imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

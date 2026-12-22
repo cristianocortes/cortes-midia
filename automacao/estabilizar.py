@@ -27,7 +27,8 @@ tr=np.cumsum(np.array(tr),axis=0)
 k=int(sig*3); x=np.arange(-k,k+1); w=np.exp(-x**2/(2*sig**2)); w/=w.sum()
 pad=np.pad(tr,((k,k),(0,0)),mode='edge'); sm=np.stack([np.convolve(pad[:,j],w,'valid') for j in range(3)],1)
 d=sm-tr
-p=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','15','-preset','fast','-pix_fmt','yuv420p',dst],stdin=subprocess.PIPE)
+_fps=cv2.VideoCapture(src).get(cv2.CAP_PROP_FPS) or 30   # 22/12: mantem o fps original (DJI 60 fps = camera lenta mais suave no speed ramp)
+p=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',f'{_fps:.3f}','-i','-','-c:v','libx264','-crf','15','-preset','fast','-pix_fmt','yuv420p',dst],stdin=subprocess.PIPE)
 for im,(dx,dy,da) in zip(frames(),d):
     M=cv2.getRotationMatrix2D((W/2,H/2),np.degrees(da),Z); M[0,2]+=dx*Z; M[1,2]+=dy*Z
     p.stdin.write(cv2.warpAffine(im,M,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT).tobytes())

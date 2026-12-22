@@ -1,0 +1,98 @@
+{
+ "selo": "Centro • Guapimirim-RJ",
+ "capa_no_gancho": true,
+ "saida": "out/tt_mudo.mp4",
+ "bpm": 172,
+ "musica_wav": "out/tt.wav",
+ "gancho": "2 quartos no Centro\npor R$ 360 mil",
+ "gancho_tams": [
+  74,
+  90
+ ],
+ "gancho_sub": "Guapimirim • casa nova",
+ "gancho_sub_tam": 46,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "/home/claude/w/dji/src/v1.mov",
+   "ss": 4.8,
+   "seg": 2.1,
+   "vel": 0.9
+  },
+  {
+   "video": "/home/claude/w/dji/src/v2.mov",
+   "ss": 0.2,
+   "seg": 1.4,
+   "rampa": [
+    2.8,
+    0.5
+   ],
+   "texto": "Entrando",
+   "trans": "whip"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v3.mov",
+   "ss": 5.6,
+   "seg": 1.6,
+   "rampa": [
+    2.8,
+    0.5
+   ],
+   "texto": "Cozinha americana",
+   "trans": "corte"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v5.mov",
+   "ss": 1.8,
+   "seg": 1.4,
+   "rampa": [
+    2.8,
+    0.5
+   ],
+   "texto": "Banheiro",
+   "trans": "whip"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v6.mov",
+   "ss": 0.6,
+   "seg": 1.4,
+   "rampa": [
+    2.8,
+    0.5
+   ],
+   "texto": "Quarto 1",
+   "trans": "corte"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v7.mov",
+   "ss": 0.6,
+   "seg": 1.4,
+   "rampa": [
+    2.8,
+    0.5
+   ],
+   "texto": "Quarto 2",
+   "trans": "entra_dir"
+  },
+  {
+   "video": "/home/claude/w/dji/src/v8.mov",
+   "ss": 0.6,
+   "seg": 2.1,
+   "texto": "Vista pra serra",
+   "trans": "zoom",
+   "vel": 0.8
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • 2 quartos",
+  "local": "Centro • Guapimirim-RJ",
+  "preco": "R$ 360.000",
+  "extra": "Aceita financiamento • cód. 174569",
+  "pergunta": "R$ 360 mil no Centro: barato ou caro?",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

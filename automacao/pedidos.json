@@ -231,5 +231,11 @@
   "checagem_48h": "179903 (20/12) IG 1.954 views/7,7 s/11 salvos (4,6x a ref), FB 404 impr./12 cliques, TT 260 views/5,4 s; 0 comentarios no IG e TT apos 24 h. 105466 (21/12) ainda sem dados.",
   "analise_semanal_2026-12-21": "14-20/12: Guapimirim/serra a noite segue muito acima (180138 TT 11.255 / IG 2.129; 179903 IG 1.954; 152110 IG 1.477; 181648 IG 1.111) x Buzios/Cabo Frio de dia IG 118-319 views, 3,7-6 s. Comentarios caem: 0 no 179903. 22/12 e o 1o Buzios a noite do teste: comparar na segunda 28/12.",
   "aprovacao_auto_0701": "07h01: sem aprovacao do Cristiano ate 7h; aprovei e agendei 3 posts do 181593 (Ferradura, Buzios): FB 18:30 6b29b28c14f5e292b150f6ba, TT 19:00 6b29b28d0c4260396de286bb, IG 19:31 6b29b28d0c4260396de286bd (tag aprovado). Push enviado."
+ },
+ "2026-12-23": {
+  "status": "MATERIAL DO CRISTIANO 22/12 ~10h30 (8 videos DJI + descricao): casa nova Centro Guapimirim R$ 360 mil = cod. 174569 do site (preco, 2 quartos e Centro batem). Dia de Guapimirim no teste. NAO montar Plano B.",
+  "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b2a7ddbcc1f5b7f8251e422, TT 19:00 6b2a7ddb38914ac607b12f76, IG 19:31 6b2a7ddc38914ac607b12f86. midia/2026-12-23/174569/. Configs em automacao/estilo_2312_174569/.",
+  "estabilizacao": "DJI com gimbal ja estavel: estabilizar.py medido em v3/v6 nao melhorou de forma clara (v6 piorou no eixo y); usados os originais em 60 fps (camera lenta mais suave). estabilizar.py agora mantem o fps original.",
+  "obs": "Cristiano abriu outra conversa para o mesmo video; pediu para fazer aqui. Conferir se a outra nao criou posts duplicados para 23/12."
  }
 }
