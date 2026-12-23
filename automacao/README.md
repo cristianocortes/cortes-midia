@@ -1,3 +1,9 @@
+# ⚠️ FOTO HORIZONTAL: DUAS FOTOS NA MESMA CENA — CRISTIANO, 23/12/2026 (permissão, vale para fotos do site e para fotos que ele enviar)
+- Pode usar DUAS fotos horizontais na mesma cena 9:16: uma em cima e outra embaixo, ao mesmo tempo, a de cima andando para a DIREITA e a de baixo para a ESQUERDA (ou o contrário com `"rev": true`). Cada foto continua INTEIRA, percorrida de ponta a ponta; nunca recorte lateral.
+- `video_efeitos.py`: cena `{"dupla": ["foto_cima.jpg", "foto_baixo.jpg"], "seg": 2.5-3, "texto": "..."}` (linha branca fina separando; `zoom` padrão 0 para não perder nada da foto).
+- Usar de vez em quando, misturada com as cenas de 1 foto em tela cheia (não o vídeo todo). Melhor com 2 ambientes que combinam (sala + cozinha, quarto + banheiro, piscina + área gourmet). Nunca na abertura (0-3 s), que é a melhor cena sozinha em tela cheia. O rótulo da cena tem que valer para as duas fotos.
+- Mandar 1 vídeo de TESTE ao Cristiano na 1ª vez que usar.
+
 # ⚠️⚠️⚠️ SEM POST SEPARADO NO FACEBOOK — CRISTIANO, 22/12/2026 à noite (vale sobre TODAS as regras abaixo e sobre o prompt da tarefa das 20h01 que fala em vídeo/post/horário do Facebook)
 - O Instagram do Cristiano já compartilha AUTOMATICAMENTE no Facebook. Então NÃO fazer vídeo separado para o Facebook e NÃO criar post no canal do Facebook no Buffer (6b0f1c048541f09ecb0e7e62).
 - Por imóvel: só 2 vídeos (Instagram com música do acervo meta/, que também vai para o Facebook; TikTok com música do acervo tiktok/) e só 2 rascunhos no Buffer: TikTok 19:00 e Instagram 19:31.

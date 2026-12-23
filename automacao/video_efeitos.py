@@ -1,6 +1,6 @@
 """video_efeitos.py: igual ao video_cheio.py + por foto: "seg" (duracao), "zoom" (0.04-0.15), "rev",
 "video": trecho de video real (ss, seg, vel), "trans": fade|flash|punch|whip (chicote com desfoque)|zoom (zoom through com desfoque radial), "selo": "Bairro • Cidade-RJ" (fixo),
-"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca para frente, firme), "trans": "entra_esq"|"entra_dir" (14/12, imagem nova entra de um lado e depois do outro, empurrando a anterior; Cristiano gostou desse estilo), "trans": "corte" (14/12, corte seco num piscar de olhos: a imagem troca na hora; PADRAO pedido pelo Cristiano). EVITAR: piscar (palpebra), inclina, bumerangue, rampa = imagem "dancando", "segue_faixa" (14/12, faixa dourada pedindo para seguir), "serie": "CÔRTES BÚZIOS" (15/12, faixa da serie fixa abaixo do selo), "gancho_y": 1130 (16/12, altura do gancho, para nao tampar a casa na capa), por foto "texto_y"/"texto_tam"/"sub_tam" (16/12), "gancho_tams": [150,74] (15/12, tamanho por linha do gancho). A MUSICA GERADA AQUI E SO PROVISORIA:
+"contagem": true (3-2-1 no fim), "mov": pan|rampa|revela|inclina|mergulho (12/12), "trans": whip_v (chicote vertical, 12/12), final.pergunta/final.segue, "gancho_tam" (tamanho do gancho), "capa_no_gancho": true (gancho ja aparece no 1o frame = capa), "efeito": "bumerangue" (pan/zoom vai e volta), "mov": "caminhar" (14/12, avanca para frente, firme), "trans": "entra_esq"|"entra_dir" (14/12, imagem nova entra de um lado e depois do outro, empurrando a anterior; Cristiano gostou desse estilo), "trans": "corte" (14/12, corte seco num piscar de olhos: a imagem troca na hora; PADRAO pedido pelo Cristiano). EVITAR: piscar (palpebra), inclina, bumerangue, rampa = imagem "dancando", "segue_faixa" (14/12, faixa dourada pedindo para seguir), "serie": "CÔRTES BÚZIOS" (15/12, faixa da serie fixa abaixo do selo), "gancho_y": 1130 (16/12, altura do gancho, para nao tampar a casa na capa), por foto "texto_y"/"texto_tam"/"sub_tam" (16/12), "gancho_tams": [150,74] (15/12, tamanho por linha do gancho), "dupla": [foto_cima, foto_baixo] (23/12, duas fotos horizontais inteiras na mesma cena, uma anda p/ a direita e a outra p/ a esquerda). A MUSICA GERADA AQUI E SO PROVISORIA:
 sempre trocar pela do acervo com mix_acervo.sh (Meta no IG/FB, TikTok no TT). Cristiano 06/12: nunca musica gerada.
 Video vertical 9:16 em TELA CHEIA (sem faixa desfocada), textos, tela final e musica original.
 Uso: python3 video_cheio.py config.json
@@ -81,6 +81,14 @@ def prep(sc):
             fr=out; del out
         fr=[cv2.imencode('.jpg',x,[cv2.IMWRITE_JPEG_QUALITY,96])[1] for x in fr if x is not None]   # 22/12: quadros guardados em JPEG q96 (video 60 fps com 9 cenas estourava a memoria)
         return ('vid',fr)
+    if sc.get('dupla'):   # 23/12 (Cristiano): DUAS FOTOS HORIZONTAIS na mesma cena, uma em cima e outra embaixo,
+        # cada uma INTEIRA percorrida de ponta a ponta ao mesmo tempo: a de cima anda para um lado e a de baixo para o outro.
+        # "dupla": [foto_cima, foto_baixo]; "rev" inverte os sentidos; "zoom" (padrao 0 = foto inteira). So fotos horizontais.
+        hh=H//2; bigs=[]
+        for f_ in sc['dupla'][:2]:
+            im=grade(cv2.imread(f_)); h,w=im.shape[:2]; s_=max(hh/h,W/w)*1.02
+            bigs.append(cv2.resize(im,(int(w*s_+.5),int(h*s_+.5)),interpolation=cv2.INTER_AREA if s_<1 else cv2.INTER_CUBIC))
+        return ('dupla',bigs)
     img=cv2.imread(sc['arquivo']); img=grade(img); h,w=img.shape[:2]
     lado=sc.get('lado','pan')
     if h>=w*0.9:   # foto vertical/quadrada: preenche a largura
@@ -94,6 +102,14 @@ FOCO=0.5
 def frame_of(p,t,rev,zz=None):
     kind,big=p
     if kind=='vid': return cv2.imdecode(big[min(len(big)-1,int(t*(len(big)-1)))],cv2.IMREAD_COLOR)
+    if kind=='dupla':
+        hh=H//2; out_=np.zeros((H,W,3),np.uint8); e=ease(t); z=1+(zz if zz is not None else 0.0)*e
+        for j,b_ in enumerate(big):
+            bh,bw=b_.shape[:2]; cw=min(bw,int(W/z)); ch=min(bh,int(hh/z)); maxx=bw-cw
+            para_dir=(j==0)!=bool(rev); x=int((e if para_dir else 1-e)*maxx); y=(bh-ch)//2
+            out_[j*hh:(j+1)*hh]=cv2.resize(b_[y:y+ch,x:x+cw],(W,hh),interpolation=cv2.INTER_LINEAR)
+        out_[hh-3:hh+3]=255   # linha branca fina separando as duas fotos
+        return out_
     bh,bw=big.shape[:2]
     if kind=='vert':
         z=1+((0.14 if MOV=='caminhar' else 0.10 if MOV=='fixo' else zz if zz is not None else 0.05))*ease(t); cw=int(W/z*bw/W) if False else int(min(bw,W)/z); ch=int(cw*H/W)
