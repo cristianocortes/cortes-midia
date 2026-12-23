@@ -2,12 +2,12 @@
  "selo": "Centro • Guapimirim-RJ",
  "capa_no_gancho": true,
  "saida": "out/ig_mudo.mp4",
- "bpm": 117,
+ "bpm": 152,
  "musica_wav": "out/ig.wav",
- "gancho": "Sair do aluguel\nno Centro",
+ "gancho": "ÚLTIMA UNIDADE\nno Centro",
  "gancho_tams": [
-  84,
-  84
+  92,
+  80
  ],
  "gancho_sub": "Casa nova • 2 quartos • R$ 360 mil",
  "gancho_sub_tam": 46,
@@ -105,14 +105,18 @@
    "seg": 2.4,
    "texto": "Vista pra serra",
    "trans": "corte",
-   "vel": 0.7
+   "vel": 0.7,
+   "sub": "Essa pode ser sua oportunidade do ano",
+   "texto_y": 760,
+   "texto_tam": 64,
+   "sub_tam": 44
   }
  ],
  "final": {
-  "titulo": "Casa nova • 2 quartos",
+  "titulo": "Última unidade disponível",
   "local": "Centro • Guapimirim-RJ",
   "preco": "R$ 360.000",
-  "extra": "Aceita financiamento • cód. 174569",
+  "extra": "Aceita financiamento • pode ser sua já",
   "pergunta": "Trocaria o aluguel por ela? SIM ou NÃO",
   "segue": "Segue a Côrtes: toda semana tem imóvel novo",
   "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
