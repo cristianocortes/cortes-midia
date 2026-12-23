@@ -19,8 +19,44 @@ FONTS = ''.join([ff('GV', 'great-vibes/files/great-vibes-latin-400-normal.woff2'
                  ff('MS', 'montserrat/files/montserrat-latin-800-normal.woff2', 800)])
 LOGO = 'data:image/png;base64,' + base64.b64encode((D / 'logo_cortes_dourada.png').read_bytes()).decode()
 WA = '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg>'
-STAR = "<svg viewBox='0 0 100 100' width='170' height='170'><defs><radialGradient id='sg'><stop offset='0' stop-color='#fff6d8'/><stop offset='.55' stop-color='#f0c977'/><stop offset='1' stop-color='#c9962f'/></radialGradient></defs><path d='M50 4 61 38 96 38 68 59 79 94 50 73 21 94 32 59 4 38 39 38Z' fill='url(#sg)'/></svg>"
-HOUSE = "<svg viewBox='0 0 200 170' width='300' height='255' fill='none' stroke='#f0c977' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path class='dr' pathLength='1' d='M20 80 100 14 180 80'/><path class='dr' pathLength='1' d='M40 66V156H160V66'/><path class='dr' pathLength='1' d='M84 156V108H116V156'/><path class='dr' pathLength='1' d='M136 44V22H152V57'/><circle class='glow' cx='100' cy='76' r='9' fill='#f0c977' stroke='none'/></svg>"
+STAR = "<svg viewBox='0 0 100 100' width='210' height='210'><defs><radialGradient id='sg'><stop offset='0' stop-color='#fff6d8'/><stop offset='.55' stop-color='#f0c977'/><stop offset='1' stop-color='#c9962f'/></radialGradient></defs><path d='M50 4 61 38 96 38 68 59 79 94 50 73 21 94 32 59 4 38 39 38Z' fill='url(#sg)'/></svg>"
+def _house():
+    # 23/12 (Cristiano): casinha de Natal mais bonita e chamativa: telhado vermelho com neve, chamine com fumaca,
+    # janelas acesas, porta com guirlanda, pisca-pisca no beiral, pinheiro enfeitado e presentes. So ilustracao (nao e imovel).
+    L = []
+    cols = ['#ff4b4b', '#ffd34d', '#4be37a', '#5ab8ff', '#ff8fd0']
+    k = 0
+    for (x0, y0, x1, y1) in [(62, 168, 200, 62), (200, 62, 338, 168)]:
+        for i in range(9):
+            u = (i + .5) / 9; x = x0 + (x1 - x0) * u; y = y0 + (y1 - y0) * u + 26
+            L.append(f"<circle class='lt' data-i='{k}' cx='{x:.1f}' cy='{y:.1f}' r='5.2' fill='{cols[k % 5]}'/>"); k += 1
+    orn = ''.join(f"<circle class='lt' data-i='{k+j}' cx='{x}' cy='{y}' r='4.2' fill='{cols[(k+j) % 5]}'/>" for j, (x, y) in enumerate([(30, 214), (52, 232), (24, 252), (46, 266), (36, 188)]))
+    return ("<svg viewBox='-10 20 420 300' width='780' height='557'><defs>"
+      "<linearGradient id='wl' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff3dc'/><stop offset='1' stop-color='#e9d3a8'/></linearGradient>"
+      "<linearGradient id='rf' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c9373a'/><stop offset='1' stop-color='#8e1f25'/></linearGradient>"
+      "<radialGradient id='wg'><stop offset='0' stop-color='#fff4c2'/><stop offset='.6' stop-color='#ffc85a'/><stop offset='1' stop-color='#f09a2a'/></radialGradient>"
+      "<radialGradient id='halo'><stop offset='0' stop-color='rgba(255,210,120,.55)'/><stop offset='1' stop-color='rgba(255,210,120,0)'/></radialGradient>"
+      "<linearGradient id='tr' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2f9a5a'/><stop offset='1' stop-color='#17633a'/></linearGradient></defs>"
+      "<ellipse class='hal' cx='200' cy='210' rx='210' ry='120' fill='url(#halo)'/>"
+      "<g class='smoke'><circle cx='272' cy='70' r='9' fill='rgba(255,255,255,.55)'/><circle cx='282' cy='52' r='12' fill='rgba(255,255,255,.4)'/><circle cx='296' cy='32' r='15' fill='rgba(255,255,255,.25)'/></g>"
+      "<rect x='258' y='76' width='30' height='62' fill='#9b3b2e'/><path d='M258 88h30M258 102h30M258 116h30M273 76v12M266 88v14M280 102v14' stroke='#7a2b21' stroke-width='2'/><rect x='252' y='70' width='42' height='12' rx='6' fill='#fff'/>"
+      "<rect x='92' y='150' width='216' height='142' fill='url(#wl)'/>"
+      "<path d='M84 172 200 80 316 172Z' fill='url(#wl)'/><circle class='win' cx='200' cy='136' r='17' fill='url(#wg)' stroke='#7a4a26' stroke-width='5'/><path d='M200 119v34M183 136h34' stroke='#7a4a26' stroke-width='3'/>"
+      "<path d='M38 182 200 52 362 182 344 196 200 86 56 196Z' fill='url(#rf)'/><path d='M56 196 200 86 344 196' fill='none' stroke='#6e161b' stroke-width='3'/>"
+            "<path d='M56 168 200 58 344 168' fill='none' stroke='#fff' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/><ellipse cx='80' cy='160' rx='5' ry='8' fill='#fff'/><ellipse cx='110' cy='137' rx='5' ry='8' fill='#fff'/><ellipse cx='140' cy='114' rx='5' ry='8' fill='#fff'/><ellipse cx='170' cy='91' rx='5' ry='8' fill='#fff'/><ellipse cx='230' cy='91' rx='5' ry='8' fill='#fff'/><ellipse cx='260' cy='114' rx='5' ry='8' fill='#fff'/><ellipse cx='290' cy='137' rx='5' ry='8' fill='#fff'/><ellipse cx='320' cy='160' rx='5' ry='8' fill='#fff'/>"
+      "<rect class='win' x='112' y='192' width='58' height='52' rx='4' fill='url(#wg)' stroke='#7a4a26' stroke-width='5'/><path d='M141 192v52M112 218h58' stroke='#7a4a26' stroke-width='4'/>"
+      "<rect class='win' x='230' y='192' width='58' height='52' rx='4' fill='url(#wg)' stroke='#7a4a26' stroke-width='5'/><path d='M259 192v52M230 218h58' stroke='#7a4a26' stroke-width='4'/>"
+      "<path d='M112 244h58v6h-58zM230 244h58v6h-58z' fill='#fff'/>"
+      "<path d='M176 292v-62a24 24 0 0 1 48 0v62Z' fill='#7a3f1f'/><path d='M182 292v-58a18 18 0 0 1 36 0v58' fill='none' stroke='#5c2e15' stroke-width='3'/><circle cx='212' cy='262' r='3.5' fill='#f0c977'/>"
+      "<circle cx='200' cy='232' r='14' fill='none' stroke='#1f8a4c' stroke-width='8'/><path d='M194 244l6-6 6 6' fill='#d62f35'/><circle cx='200' cy='243' r='3.5' fill='#d62f35'/>"
+      "<ellipse cx='200' cy='300' rx='205' ry='16' fill='#fff' opacity='.95'/><path d='M182 292h36l8 10h-52Z' fill='#d9d2c4'/>"
+      "<path d='M36 160 6 214h18L-2 254h22l-28 44h80l-28-44h22l-26-40h18Z' fill='url(#tr)' transform='translate(4 0)'/><rect x='34' y='296' width='12' height='10' fill='#6b3f22'/>"
+      "<path d='M40 146l4 9 10 1-8 6 3 10-9-6-9 6 3-10-8-6 10-1Z' fill='#ffd34d' class='tstar'/>"
+      + orn +
+      "<rect x='318' y='270' width='34' height='28' rx='3' fill='#d62f35'/><rect x='332' y='270' width='6' height='28' fill='#f0c977'/><rect x='318' y='280' width='34' height='6' fill='#f0c977'/>"
+      "<rect x='352' y='280' width='26' height='18' rx='3' fill='#2f6fd6'/><rect x='362' y='280' width='5' height='18' fill='#fff'/>"
+      + ''.join(L) + "</svg>")
+HOUSE = _house()
 # cenas em batidas (cada cena = numero par de batidas): duracao generosa para dar tempo de ler (Cristiano 12/12)
 CENAS = [
  (10, "<div class='star a'>{STAR}</div><div class='script a'>Feliz Natal</div><div class='sub a'>a todos os nossos <b>clientes e amigos</b></div>"),
@@ -34,23 +70,23 @@ CSS = """
 html,body{width:1080px;height:1920px;overflow:hidden;background:#060f2c;font-family:MS;color:#fff}
 #bg{position:absolute;inset:0}
 .scene{position:absolute;inset:0;opacity:0}
-.col{position:absolute;left:80px;right:80px;top:330px;bottom:500px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:34px;text-align:center}
+.col{position:absolute;left:60px;right:60px;top:300px;bottom:470px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:34px;text-align:center}
 .a{opacity:0}
-.script{font-family:GV;font-size:230px;line-height:1;color:#f0c977;text-shadow:0 0 40px rgba(240,201,119,.45),0 6px 24px rgba(0,0,0,.6)}
-h1{font-family:PF;font-weight:900;font-size:96px;line-height:1.06;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.script{font-family:GV;font-size:310px;line-height:.95;color:#f0c977;text-shadow:0 0 40px rgba(240,201,119,.45),0 6px 24px rgba(0,0,0,.6)}
+h1{font-family:PF;font-weight:900;font-size:128px;line-height:1.04;text-shadow:0 4px 24px rgba(0,0,0,.6)}
 h1 em{font-style:normal;color:#f0c977}
-.k{color:#e5be6e;font-weight:800;letter-spacing:6px;font-size:44px;text-transform:uppercase}
-.sub{font-size:50px;font-weight:500;color:#e6ecfa;line-height:1.3}.sub b{color:#fff;font-weight:800}
-.sub.big{font-family:PF;font-style:italic;font-weight:700;font-size:72px;color:#f6e4bb}
-.orn{color:#e5be6e;font-size:40px;letter-spacing:22px}
+.k{color:#e5be6e;font-weight:800;letter-spacing:6px;font-size:60px;text-transform:uppercase}
+.sub{font-size:66px;font-weight:500;color:#e6ecfa;line-height:1.3}.sub b{color:#fff;font-weight:800}
+.sub.big{font-family:PF;font-style:italic;font-weight:700;font-size:96px;line-height:1.15;color:#f6e4bb}
+.orn{color:#e5be6e;font-size:52px;letter-spacing:22px}
 .star{filter:drop-shadow(0 0 30px rgba(240,201,119,.85))}
-.house .dr{stroke-dasharray:1;stroke-dashoffset:1}
-.logo{width:620px;height:auto}
-.slog{font-family:PF;font-style:italic;font-weight:700;font-size:58px;color:#f0c977;margin-top:-10px}
-.bf{font-size:44px;font-weight:500;line-height:1.3;color:#e6ecfa}.bf b{color:#f0c977;font-weight:800}
-.btn{display:inline-flex;align-items:center;gap:18px;background:#25d366;color:#fff;font-weight:800;font-size:54px;padding:22px 46px;border-radius:80px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.house{margin-bottom:-10px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
+.logo{width:720px;height:auto}
+.slog{font-family:PF;font-style:italic;font-weight:700;font-size:76px;color:#f0c977;margin-top:-14px}
+.bf{font-size:58px;font-weight:500;line-height:1.3;color:#e6ecfa}.bf b{color:#f0c977;font-weight:800}
+.btn{display:inline-flex;align-items:center;gap:18px;background:#25d366;color:#fff;font-weight:800;font-size:70px;padding:24px 54px;border-radius:80px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
 .wa svg{width:1.05em;height:1.05em;display:block}
-.creci{font-size:36px;color:#c9d4ee;font-weight:500}
+.creci{font-size:48px;color:#c9d4ee;font-weight:500}
 #flash{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,236,190,.9),rgba(240,201,119,0) 60%);opacity:0}
 """
 JS = r"""
@@ -82,6 +118,10 @@ window.render=function(t){
   const lt=t-t0; el.querySelectorAll('.a').forEach((a,j)=>{const e=ease((lt-.15-j*0.55)/.6); a.style.opacity=e; a.style.transform=`translateY(${(1-e)*50}px) scale(${.96+.04*e})`;});
   const st=el.querySelector('.star'); if(st){const e=ease(lt/.9); st.style.transform=`scale(${.3+.7*e}) rotate(${(1-e)*-90}deg)`; st.style.opacity=Math.min(1,lt/.4);}
   el.querySelectorAll('.dr').forEach((p,k)=>{p.style.strokeDashoffset=1-ease((lt-.2-k*.3)/1.1);});
+  el.querySelectorAll('.lt').forEach(c=>{const i=+c.dataset.i; c.style.opacity=(lt<.6?0:1)*(.35+.65*(.5+.5*Math.sin(t*6+i*1.9)));});
+  el.querySelectorAll('.win').forEach((w,k)=>{w.style.opacity=.35+.65*ease((lt-.9-k*.35)/.4);});
+  const sm=el.querySelector('.smoke'); if(sm){const p=(t*.6)%1; sm.style.transform=`translate(${p*8}px,${-p*14}px)`; sm.style.opacity=.5+.5*Math.sin(p*3.14);}
+  const hl=el.querySelector('.hal'); if(hl) hl.style.opacity=.6+.4*Math.sin(t*2.4);
   const gl=el.querySelector('.glow'); if(gl) gl.style.opacity=ease((lt-1.6)/.5)*(.7+.3*Math.sin(t*5));
   const sl=el.querySelector('.script'); if(sl&&lt>1) sl.style.transform=`scale(${1+.015*Math.sin(lt*2.2)})`;
  });
