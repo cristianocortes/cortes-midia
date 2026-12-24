@@ -31,7 +31,7 @@ def _house():
             u = (i + .5) / 9; x = x0 + (x1 - x0) * u; y = y0 + (y1 - y0) * u + 26
             L.append(f"<circle class='lt' data-i='{k}' cx='{x:.1f}' cy='{y:.1f}' r='5.2' fill='{cols[k % 5]}'/>"); k += 1
     orn = ''.join(f"<circle class='lt' data-i='{k+j}' cx='{x}' cy='{y}' r='4.2' fill='{cols[(k+j) % 5]}'/>" for j, (x, y) in enumerate([(30, 214), (52, 232), (24, 252), (46, 266), (36, 188)]))
-    return ("<svg viewBox='-10 20 420 300' width='780' height='557'><defs>"
+    return ("<svg viewBox='-10 20 420 300' width='700' height='500'><defs>"
       "<linearGradient id='wl' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff3dc'/><stop offset='1' stop-color='#e9d3a8'/></linearGradient>"
       "<linearGradient id='rf' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c9373a'/><stop offset='1' stop-color='#8e1f25'/></linearGradient>"
       "<radialGradient id='wg'><stop offset='0' stop-color='#fff4c2'/><stop offset='.6' stop-color='#ffc85a'/><stop offset='1' stop-color='#f09a2a'/></radialGradient>"
@@ -88,7 +88,7 @@ CENAS = [
  (10, "<div class='star a'>{STAR}</div><div class='script a'>Feliz Natal</div><div class='sub a'>a todos os nossos <b>clientes e amigos</b></div>"),
  (12, "<div class='k a'>Que este Natal seja de</div><h1 class='a'>paz, amor e <em>família reunida</em></h1><div class='orn a'>✦ ✦ ✦</div>"),
  (12, "<h1 class='a'>Se o sonho da <em>casa própria</em></h1><div class='sub big a'>não se realizou este ano…</div>"),
- (12, "<div class='house a'>{HOUSE}</div><div class='k a'>Em 2027</div><h1 class='a'>a gente te ajuda a <em>realizar</em></h1>"),
+ (12, "<div class='house a'>{HOUSE}</div><div class='yrw a'><div class='em'>EM</div><div class='y27'>2027<i class='spk' data-i='0' style='left:-6%;top:8%;width:44px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='1' style='left:100%;top:4%;width:38px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='2' style='left:8%;top:78%;width:30px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='3' style='left:92%;top:74%;width:34px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='4' style='left:46%;top:-14%;width:26px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='5' style='left:58%;top:96%;width:24px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i></div></div><h1 class='a'>a gente te ajuda a <em>realizar</em></h1>"),
  (16, "<div class='lw a'><img class='logo' src='{LOGO}'><svg class='lsnow' viewBox='0 0 720 402'><path class='cap' fill='#fff' d=''/><g class='fl'></g></svg><div class='hat'>{HAT}</div></div><div class='slog a'>Realizando o seu sonho</div><div class='bf a'>Boas Festas e um <b>2027</b> cheio de conquistas!</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='creci a'>Cristiano Côrtes · CRECI 78491</div>"),
 ]
 CSS = """
@@ -110,6 +110,9 @@ h1 em{font-style:normal;color:#f0c977}
 .lw{position:relative}.logo{width:720px;height:auto;display:block}
 .hat{position:absolute;left:250px;top:-80px;width:250px;transform-origin:50% 85%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45))}
 .lsnow{position:absolute;left:0;top:0;width:720px;height:402px;overflow:visible;filter:drop-shadow(0 2px 3px rgba(120,150,200,.5))}
+.yrw{display:flex;flex-direction:column;align-items:center;margin:-6px 0 -10px}.em{color:#e5be6e;font-weight:800;letter-spacing:10px;font-size:52px;margin-bottom:-18px}
+.y27{position:relative;font-family:PF;font-weight:900;font-size:270px;line-height:1;letter-spacing:6px;background:linear-gradient(110deg,#e0a83e 0%,#ffd77a 28%,#fffdf2 46%,#fff1c4 54%,#ffd77a 72%,#e0a83e 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.spk{position:absolute;display:block;opacity:0;filter:drop-shadow(0 0 8px rgba(255,230,160,.95))}.spk svg{width:100%;height:auto;display:block}
 .bolas{position:absolute;inset:0;pointer-events:none}.bb{position:absolute;top:236px;transform-origin:50% 0}.str{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:linear-gradient(#e5be6e,#b08a45)}.bl{position:absolute;left:0;right:0;bottom:0;transform:translateY(80%);filter:drop-shadow(0 10px 16px rgba(0,0,0,.5))}
 .slog{font-family:PF;font-style:italic;font-weight:700;font-size:76px;color:#f0c977;margin-top:-14px}
 .bf{font-size:58px;font-weight:500;line-height:1.3;color:#e6ecfa}.bf b{color:#f0c977;font-weight:800}
@@ -161,6 +164,10 @@ window.render=function(t){
    for(let j=0;j<22;j++){const p=CT[(j*7+3)%CT.length]; const tl=1.0+j*0.22; const u=Math.min(1,Math.max(0,(lt-tl+1.2)/1.2)); if(u<=0) continue; const y=p[1]-420*(1-u)-3; const x=p[0]+Math.sin(lt*2+j)*6*(1-u); hh+=`<circle cx='${x.toFixed(1)}' cy='${y.toFixed(1)}' r='${(4+j%3)}' fill='#fff'/>`;}
    fg.innerHTML=hh;}
   el.querySelectorAll('.bb').forEach(bb=>{const i=+bb.dataset.i; const e=ease((lt-.2-i*.12)/.7); bb.style.transform=`translateY(${(1-e)*-420}px) rotate(${Math.sin(t*1.6+i*1.3)*4*(.4+.6*e)}deg)`;});
+  const yr=el.querySelector('.y27'); if(yr){const ph=((t%(2*BT))/(2*BT)); const pu=.5+.5*Math.cos(ph*2*Math.PI); const e=ease((lt-.5)/.6);
+   yr.style.transform=`scale(${(.6+.4*e)*(1+.14*pu)})`; yr.style.backgroundPosition=`${(100-((lt*45)%160)).toFixed(1)}% 0`;
+   yr.style.filter=`drop-shadow(0 0 ${(18+34*pu).toFixed(1)}px rgba(255,220,130,${(.7+.3*pu).toFixed(2)})) drop-shadow(0 0 ${(40+40*pu).toFixed(1)}px rgba(240,180,60,${(.25+.3*pu).toFixed(2)}))`;
+   yr.querySelectorAll('.spk').forEach(sp=>{const i=+sp.dataset.i; const v=Math.max(0,Math.sin(t*3.2+i*1.7)); sp.style.opacity=(lt>1?1:0)*v; sp.style.transform=`scale(${.4+.8*v}) rotate(${t*60+i*30}deg)`;});}
   const gl=el.querySelector('.glow'); if(gl) gl.style.opacity=ease((lt-1.6)/.5)*(.7+.3*Math.sin(t*5));
   const sl=el.querySelector('.script'); if(sl&&lt>1) sl.style.transform=`scale(${1+.015*Math.sin(lt*2.2)})`;
  });
@@ -172,7 +179,7 @@ async def main():
     for n, _ in CENAS: sc.append([t, t + n * B]); t += n * B
     TOT = t
     body = ''.join(f"<div class='scene'><div class='col'>{h.replace('{STAR}', STAR).replace('{HOUSE}', HOUSE).replace('{LOGO}', LOGO).replace('{WA}', WA).replace('{HAT}', HAT)}</div>{("<div class='bolas'>"+BOLAS+"</div>") if '{HAT}' in h else ''}</div>" for _, h in CENAS)
-    html = f"<html><head><meta charset='utf-8'><style>{FONTS}{CSS}</style></head><body><canvas id='bg'></canvas>{body}<div id='flash'></div><script>const SC={sc};const CT={json.dumps(CONT)};{JS}</script></body></html>"
+    html = f"<html><head><meta charset='utf-8'><style>{FONTS}{CSS}</style></head><body><canvas id='bg'></canvas>{body}<div id='flash'></div><script>const BT={B};const SC={sc};const CT={json.dumps(CONT)};{JS}</script></body></html>"
     fr = pathlib.Path(OUT + '_frames'); shutil.rmtree(fr, ignore_errors=True); fr.mkdir()
     (fr / 'page.html').write_text(html)
     async with async_playwright() as p:
