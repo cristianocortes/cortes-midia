@@ -1,3 +1,11 @@
+# ⚠️⚠️ BÚZIOS NO ORGÂNICO — CRISTIANO, 24/12/2026 (Búzios é de extrema importância; SÓ orgânico, sem anúncio pago; vale sobre a 'Estratégia Búzios' de 14/12 no que conflitar)
+- Base (Windsor, 30 dias até 24/12): Reels de Búzios/Cabo Frio 105-372 de alcance e 4-6 s assistidos x Guapimirim à noite ~1.000-2.500. O público seguidor é local (Guapimirim/Rio/Magé); o comprador de Búzios não segue.
+- Ganchos (alternar, 1 por post): (1) mar/praia ou distância da praia no 1º quadro + preço acessível; (2) POV de fim de semana ('POV: sábado de manhã na sua casa em Búzios'); (3) comparação Búzios x Guapimirim, 'Comenta 1 ou 2'; (4) fato raro confirmado (piscina com vista pro mar, a X min da praia); (5) potencial de temporada, sem prometer valor. Preço alto (milhões) nunca no gancho.
+- Todo Reel de Búzios como REEL DE TESTE (Buffer metadata.instagram.trialReelGraduationStrategy = 'automatic'): aparece primeiro para não seguidores.
+- 1ª linha da legenda com a busca 'Casa à venda em Búzios RJ' + bairro; texto na tela com Búzios + bairro; 12-15 s.
+- Localização no app: pedir ao Cristiano para marcar Armação dos Búzios (Buffer não marcou).
+- Parcerias (colaboradores no Reel) só com conta de Búzios que ele indicar e que aceitar.
+
 # ⚠️ FOTO HORIZONTAL: DUAS FOTOS NA MESMA CENA — CRISTIANO, 23/12/2026 (permissão, vale para fotos do site e para fotos que ele enviar)
 - Pode usar DUAS fotos horizontais na mesma cena 9:16: uma em cima e outra embaixo, ao mesmo tempo, a de cima andando para a DIREITA e a de baixo para a ESQUERDA (ou o contrário com `"rev": true`). Cada foto continua INTEIRA, percorrida de ponta a ponta; nunca recorte lateral.
 - `video_efeitos.py`: cena `{"dupla": ["foto_cima.jpg", "foto_baixo.jpg"], "seg": 2.5-3, "texto": "..."}` (linha branca fina separando; `zoom` padrão 0 para não perder nada da foto).

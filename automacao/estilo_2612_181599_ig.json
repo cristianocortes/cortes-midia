@@ -1,0 +1,77 @@
+{
+ "selo": "Alto da Rasa • Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "saida": "out/ig2_mudo.mp4",
+ "musica_wav": "out/ig2.wav",
+ "bpm": 129,
+ "gancho": "A 5 min da\nPraia da Marina",
+ "gancho_tams": [
+  96,
+  96
+ ],
+ "gancho_sub": "Casa com piscina em Búzios • R$ 679 mil",
+ "gancho_sub_tam": 46,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/home/claude/w/c181599/orig/25.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/21.jpg",
+   "seg": 1.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "2 casas no mesmo terreno",
+   "sub": "térreo + 2º andar independentes"
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/14.jpg",
+   "seg": 1.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Área gourmet",
+   "sub": "Salva pra comparar depois"
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/20.jpg",
+   "seg": 1.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "entra_esq",
+   "texto": "Sala ampla"
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/15.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Varanda de frente",
+   "sub": "pra piscina"
+  }
+ ],
+ "final": {
+  "titulo": "Casa com piscina",
+  "local": "Alto da Rasa • Armação dos Búzios-RJ",
+  "preco": "R$ 679.000",
+  "pergunta": "Morar ou temporada? Comenta 1 ou 2",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}

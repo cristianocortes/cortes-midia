@@ -1,0 +1,76 @@
+{
+ "selo": "Alto da Rasa • Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "saida": "out/tt2_mudo.mp4",
+ "musica_wav": "out/tt2.wav",
+ "bpm": 136,
+ "gancho": "POV: sábado de manhã\nna sua casa em Búzios",
+ "gancho_tams": [
+  78,
+  78
+ ],
+ "gancho_sub": "Alto da Rasa • R$ 679 mil",
+ "gancho_sub_tam": 48,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/home/claude/w/c181599/orig/15.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0.08,
+   "rev": false
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/21.jpg",
+   "seg": 1.8,
+   "mov": "rodar",
+   "zoom": 0.08,
+   "rev": true,
+   "trans": "whip",
+   "texto": "2 casas no mesmo terreno",
+   "sub": "A 5 min da Praia da Marina"
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/11.jpg",
+   "seg": 1.8,
+   "mov": "rodar",
+   "zoom": 0.08,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Sala"
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/13.jpg",
+   "seg": 1.8,
+   "mov": "rodar",
+   "zoom": 0.08,
+   "rev": true,
+   "trans": "entra_esq",
+   "texto": "Área gourmet",
+   "sub": "Manda pra quem sonha com Búzios"
+  },
+  {
+   "arquivo": "/home/claude/w/c181599/orig/25.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0.08,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Piscina privativa"
+  }
+ ],
+ "final": {
+  "titulo": "Casa com piscina",
+  "local": "Alto da Rasa • Armação dos Búzios-RJ",
+  "preco": "R$ 679.000",
+  "pergunta": "Búzios (1) ou Guapimirim (2)? Comenta",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}
