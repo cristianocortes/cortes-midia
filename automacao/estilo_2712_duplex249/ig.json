@@ -1,0 +1,94 @@
+{
+ "saida": "ig_mudo.mp4",
+ "musica_wav": "ig_mudo.mp4.wav",
+ "bpm": 129,
+ "selo": "Guapimirim-RJ",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho": "Duplex por\nR$ 249 mil",
+ "gancho_tams": [
+  96,
+  96
+ ],
+ "gancho_sub": "A 2 min da cachoeira • Guapimirim-RJ",
+ "gancho_sub_tam": 46,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "/home/claude/w27/src/v1.mov",
+   "ss": 1.2,
+   "seg": 2.8,
+   "vel": 0.7
+  },
+  {
+   "video": "/home/claude/w27/src/v2.mov",
+   "ss": 0.0,
+   "seg": 1.9,
+   "texto": "Entrando na casa",
+   "trans": "whip",
+   "rampa": [
+    2.6,
+    0.45
+   ]
+  },
+  {
+   "video": "/home/claude/w27/src/v3.mov",
+   "ss": 0.3,
+   "seg": 1.9,
+   "texto": "Sala com escada",
+   "sub": "casa duplex",
+   "trans": "corte",
+   "rampa": [
+    2.4,
+    0.45
+   ]
+  },
+  {
+   "video": "/home/claude/w27/src/v4.mov",
+   "ss": 0.2,
+   "seg": 1.9,
+   "texto": "Cozinha",
+   "sub": "bancada de granito",
+   "trans": "entra_esq",
+   "rampa": [
+    2.2,
+    0.5
+   ]
+  },
+  {
+   "video": "/home/claude/w27/src/v6.mov",
+   "ss": 0.3,
+   "seg": 1.9,
+   "texto": "Quarto",
+   "sub": "Manda pra quem quer sair do aluguel",
+   "trans": "whip",
+   "rampa": [
+    2.4,
+    0.45
+   ]
+  },
+  {
+   "video": "/home/claude/w27/src/v7.mov",
+   "ss": 0.2,
+   "seg": 2.8,
+   "texto": "Quarto com varanda",
+   "trans": "zoom",
+   "rampa": [
+    1.8,
+    0.5
+   ]
+  }
+ ],
+ "final": {
+  "titulo": "Última unidade • 2 quartos",
+  "local": "Guapimirim-RJ",
+  "preco": "R$ 249.000",
+  "pergunta": "R$ 249 mil: barato ou caro?",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

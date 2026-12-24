@@ -1,0 +1,78 @@
+{
+ "saida": "tt_mudo.mp4",
+ "musica_wav": "tt_mudo.mp4.wav",
+ "bpm": 136,
+ "selo": "Guapimirim-RJ",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho": "Última unidade\npor R$ 249 mil",
+ "gancho_tams": [
+  96,
+  96
+ ],
+ "gancho_sub": "Duplex 2 quartos • a 2 min do rio",
+ "gancho_sub_tam": 46,
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "video": "/home/claude/w27/src/v1.mov",
+   "ss": 2.2,
+   "seg": 2.6,
+   "vel": 0.7
+  },
+  {
+   "video": "/home/claude/w27/src/v3.mov",
+   "ss": 0.8,
+   "seg": 1.8,
+   "texto": "Sala com escada",
+   "trans": "whip",
+   "rampa": [
+    2.4,
+    0.45
+   ]
+  },
+  {
+   "video": "/home/claude/w27/src/v4.mov",
+   "ss": 0.6,
+   "seg": 1.8,
+   "texto": "Cozinha",
+   "trans": "corte",
+   "rampa": [
+    2.2,
+    0.5
+   ]
+  },
+  {
+   "video": "/home/claude/w27/src/v6.mov",
+   "ss": 1.0,
+   "seg": 1.8,
+   "texto": "2 quartos",
+   "sub": "A 2 min do rio",
+   "trans": "entra_dir",
+   "rampa": [
+    2.4,
+    0.45
+   ]
+  },
+  {
+   "video": "/home/claude/w27/src/v7.mov",
+   "ss": 0.0,
+   "seg": 2.6,
+   "vel": 0.8,
+   "texto": "Quarto com varanda",
+   "trans": "zoom"
+  }
+ ],
+ "final": {
+  "titulo": "Última unidade • 2 quartos",
+  "local": "Guapimirim-RJ",
+  "preco": "R$ 249.000",
+  "pergunta": "Sairia do aluguel por ela? SIM ou NÃO",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}
