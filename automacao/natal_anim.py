@@ -3,7 +3,7 @@ Fundo azul-escuro da marca, neve e luzes douradas, textos entrando em sequencia,
 uso: python3 natal_anim.py BPM saida_mudo.mp4 [pasta_fontes]   (pasta_fontes = onde esta node_modules/@fontsource)
 Fontes: npm i @fontsource/playfair-display @fontsource/great-vibes @fontsource/montserrat
 Musica: so do acervo (mix_acervo.sh), nunca gerada."""
-import sys, base64, asyncio, pathlib, subprocess, shutil
+import sys, base64, asyncio, pathlib, subprocess, shutil, json
 from playwright.async_api import async_playwright
 D = pathlib.Path(__file__).parent
 BPM = float(sys.argv[1]); OUT = sys.argv[2]
@@ -58,12 +58,14 @@ def _house():
       + ''.join(L) + "</svg>")
 HOUSE = _house()
 # 23/12 (Cristiano): chapeu de Papai Noel na logo + bolinhas de Natal penduradas, so na tela final
-HAT = ("<svg viewBox='0 0 260 190' width='250' height='183'><defs><linearGradient id='hr' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#e8403f'/><stop offset='1' stop-color='#a3151c'/></linearGradient></defs>"
+HAT = ("<svg viewBox='0 0 260 190' width='250' height='183'><g transform='translate(260 0) scale(-1 1)'><defs><linearGradient id='hr' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#e8403f'/><stop offset='1' stop-color='#a3151c'/></linearGradient></defs>"
        "<path d='M40 140C52 80 92 26 160 18c40-4 70 14 82 44 4 10-6 16-14 10-16-12-34-14-48-6 10 30 16 60 18 84Z' fill='url(#hr)'/>"
        "<path d='M150 30c-30 14-52 50-60 100' stroke='rgba(255,255,255,.18)' stroke-width='10' fill='none' stroke-linecap='round'/>"
+       "<path class='hsn' d='M62 104C84 62 116 32 160 22c32-4 58 8 74 32' stroke='#fff' stroke-width='0' fill='none' stroke-linecap='round'/>"
+       "<g class='hdots'><circle cx='96' cy='96' r='4' fill='#fff'/><circle cx='130' cy='60' r='3.5' fill='#fff'/><circle cx='120' cy='112' r='3' fill='#fff'/><circle cx='178' cy='44' r='3.5' fill='#fff'/><circle cx='150' cy='90' r='3' fill='#fff'/></g>"
        "<circle cx='236' cy='72' r='20' fill='#fff'/><circle cx='230' cy='66' r='7' fill='#f1f1f1'/>"
        "<rect x='22' y='128' width='196' height='44' rx='22' fill='#fff'/>"
-       "<path d='M40 140c14-6 26 6 40 0s26 6 40 0 26 6 40 0 26 6 40 0' stroke='#e9e9ef' stroke-width='5' fill='none'/></svg>")
+       "<path d='M40 140c14-6 26 6 40 0s26 6 40 0 26 6 40 0 26 6 40 0' stroke='#e9e9ef' stroke-width='5' fill='none'/></g></svg>")
 def _bola(cor, c2):
     return (f"<svg viewBox='0 0 100 120' width='100%'><defs><radialGradient id='b{cor[1:]}' cx='.35' cy='.4' r='.75'><stop offset='0' stop-color='#fff' stop-opacity='.85'/><stop offset='.18' stop-color='{cor}'/><stop offset='1' stop-color='{c2}'/></radialGradient></defs>"
             f"<rect x='38' y='4' width='24' height='16' rx='3' fill='#e5be6e'/><circle cx='50' cy='70' r='46' fill='url(#b{cor[1:]})'/>"
@@ -71,13 +73,23 @@ def _bola(cor, c2):
 BOLAS = ''.join(f"<div class='bb' data-i='{i}' style='left:{x}px;height:{l}px;width:{w}px'><div class='str'></div><div class='bl'>{_bola(c1,c2)}</div></div>"
     for i,(x,l,w,c1,c2) in enumerate([(28,270,104,'#e23b3b','#7d0f15'),(140,150,82,'#f0c977','#9c6a1c'),(214,360,70,'#2fae63','#0d4f2b'),
                                       (800,350,70,'#3b7ee2','#0f2d7d'),(872,160,84,'#e23b3b','#7d0f15'),(960,280,100,'#2fae63','#0d4f2b')]))
+def _contorno():
+    # topo do icone da logo (em px da logo exibida com 720 de largura): onde a neve gruda (Cristiano 23/12)
+    from PIL import Image; import numpy as np
+    a = np.asarray(Image.open(D / 'logo_cortes_dourada.png').convert('RGBA'))[..., 3] > 110
+    sc = 720 / a.shape[1]; pts = []
+    for xd in range(232, 488, 4):
+        xs = int(xd / sc); ys = np.where(a[:int(a.shape[0] * .78), max(0, xs - 3):xs + 4].any(axis=1))[0]
+        if len(ys): pts.append([xd, round(float(ys[0] * sc), 1)])
+    return pts
+CONT = _contorno()
 # cenas em batidas (cada cena = numero par de batidas): duracao generosa para dar tempo de ler (Cristiano 12/12)
 CENAS = [
  (10, "<div class='star a'>{STAR}</div><div class='script a'>Feliz Natal</div><div class='sub a'>a todos os nossos <b>clientes e amigos</b></div>"),
  (12, "<div class='k a'>Que este Natal seja de</div><h1 class='a'>paz, amor e <em>família reunida</em></h1><div class='orn a'>✦ ✦ ✦</div>"),
  (12, "<h1 class='a'>Se o sonho da <em>casa própria</em></h1><div class='sub big a'>não se realizou este ano…</div>"),
  (12, "<div class='house a'>{HOUSE}</div><div class='k a'>Em 2027</div><h1 class='a'>a gente te ajuda a <em>realizar</em></h1>"),
- (16, "<div class='lw a'><img class='logo' src='{LOGO}'><div class='hat'>{HAT}</div></div><div class='slog a'>Realizando o seu sonho</div><div class='bf a'>Boas Festas e um <b>2027</b> cheio de conquistas!</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='creci a'>Cristiano Côrtes · CRECI 78491</div>"),
+ (16, "<div class='lw a'><img class='logo' src='{LOGO}'><svg class='lsnow' viewBox='0 0 720 402'><path class='cap' fill='#fff' d=''/><g class='fl'></g></svg><div class='hat'>{HAT}</div></div><div class='slog a'>Realizando o seu sonho</div><div class='bf a'>Boas Festas e um <b>2027</b> cheio de conquistas!</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='creci a'>Cristiano Côrtes · CRECI 78491</div>"),
 ]
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
@@ -96,7 +108,8 @@ h1 em{font-style:normal;color:#f0c977}
 .star{filter:drop-shadow(0 0 30px rgba(240,201,119,.85))}
 .house{margin-bottom:-10px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
 .lw{position:relative}.logo{width:720px;height:auto;display:block}
-.hat{position:absolute;left:272px;top:-78px;width:250px;transform-origin:30% 85%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45))}
+.hat{position:absolute;left:250px;top:-80px;width:250px;transform-origin:50% 85%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45))}
+.lsnow{position:absolute;left:0;top:0;width:720px;height:402px;overflow:visible;filter:drop-shadow(0 2px 3px rgba(120,150,200,.5))}
 .bolas{position:absolute;inset:0;pointer-events:none}.bb{position:absolute;top:236px;transform-origin:50% 0}.str{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:linear-gradient(#e5be6e,#b08a45)}.bl{position:absolute;left:0;right:0;bottom:0;transform:translateY(80%);filter:drop-shadow(0 10px 16px rgba(0,0,0,.5))}
 .slog{font-family:PF;font-style:italic;font-weight:700;font-size:76px;color:#f0c977;margin-top:-14px}
 .bf{font-size:58px;font-weight:500;line-height:1.3;color:#e6ecfa}.bf b{color:#f0c977;font-weight:800}
@@ -138,7 +151,15 @@ window.render=function(t){
   el.querySelectorAll('.win').forEach((w,k)=>{w.style.opacity=.35+.65*ease((lt-.9-k*.35)/.4);});
   const sm=el.querySelector('.smoke'); if(sm){const p=(t*.6)%1; sm.style.transform=`translate(${p*8}px,${-p*14}px)`; sm.style.opacity=.5+.5*Math.sin(p*3.14);}
   const hl=el.querySelector('.hal'); if(hl) hl.style.opacity=.6+.4*Math.sin(t*2.4);
-  const ht=el.querySelector('.hat'); if(ht){const e=ease((lt-.9)/.5); const b=Math.sin(Math.min(1,Math.max(0,(lt-.9)/.9))*Math.PI*3)*(1-ease((lt-.9)/1.2))*8; ht.style.opacity=Math.min(1,Math.max(0,(lt-.9)/.25)); ht.style.transform=`translateY(${(1-e)*-260}px) rotate(${-12+b}deg)`;}
+  const ht=el.querySelector('.hat'); if(ht){const e=ease((lt-.9)/.5); const b=Math.sin(Math.min(1,Math.max(0,(lt-.9)/.9))*Math.PI*3)*(1-ease((lt-.9)/1.2))*8; ht.style.opacity=Math.min(1,Math.max(0,(lt-.9)/.25)); ht.style.transform=`translateY(${(1-e)*-260}px) rotate(${10-b}deg)`;
+   const hs=ht.querySelector('.hsn'); const sn=ease((lt-2.0)/3.5); hs.setAttribute('stroke-width',(sn*13).toFixed(1)); ht.querySelector('.hdots').style.opacity=ease((lt-2.6)/2.5);}
+  const cap=el.querySelector('.cap'); if(cap){const sn=ease((lt-1.2)/4.5); const P=CT; let up='',dn='';
+   for(let k=0;k<P.length;k++){const p=P[k]; const q=P[Math.max(0,k-1)], r=P[Math.min(P.length-1,k+1)]; const sl=Math.abs((r[1]-q[1])/(r[0]-q[0]||1)); const fl=Math.max(0,1-sl/1.6);
+    const h=sn*(6+16*fl)*(0.75+0.25*Math.sin(k*2.3)); up+=(k?'L':'M')+p[0]+' '+(p[1]-h).toFixed(1); dn='L'+p[0]+' '+(p[1]+2.5)+dn;}
+   cap.setAttribute('d',up+dn+'Z'); cap.style.opacity=sn>0?1:0;
+   const fg=el.querySelector('.fl'); let hh='';
+   for(let j=0;j<22;j++){const p=CT[(j*7+3)%CT.length]; const tl=1.0+j*0.22; const u=Math.min(1,Math.max(0,(lt-tl+1.2)/1.2)); if(u<=0) continue; const y=p[1]-420*(1-u)-3; const x=p[0]+Math.sin(lt*2+j)*6*(1-u); hh+=`<circle cx='${x.toFixed(1)}' cy='${y.toFixed(1)}' r='${(4+j%3)}' fill='#fff'/>`;}
+   fg.innerHTML=hh;}
   el.querySelectorAll('.bb').forEach(bb=>{const i=+bb.dataset.i; const e=ease((lt-.2-i*.12)/.7); bb.style.transform=`translateY(${(1-e)*-420}px) rotate(${Math.sin(t*1.6+i*1.3)*4*(.4+.6*e)}deg)`;});
   const gl=el.querySelector('.glow'); if(gl) gl.style.opacity=ease((lt-1.6)/.5)*(.7+.3*Math.sin(t*5));
   const sl=el.querySelector('.script'); if(sl&&lt>1) sl.style.transform=`scale(${1+.015*Math.sin(lt*2.2)})`;
@@ -151,7 +172,7 @@ async def main():
     for n, _ in CENAS: sc.append([t, t + n * B]); t += n * B
     TOT = t
     body = ''.join(f"<div class='scene'><div class='col'>{h.replace('{STAR}', STAR).replace('{HOUSE}', HOUSE).replace('{LOGO}', LOGO).replace('{WA}', WA).replace('{HAT}', HAT)}</div>{("<div class='bolas'>"+BOLAS+"</div>") if '{HAT}' in h else ''}</div>" for _, h in CENAS)
-    html = f"<html><head><meta charset='utf-8'><style>{FONTS}{CSS}</style></head><body><canvas id='bg'></canvas>{body}<div id='flash'></div><script>const SC={sc};{JS}</script></body></html>"
+    html = f"<html><head><meta charset='utf-8'><style>{FONTS}{CSS}</style></head><body><canvas id='bg'></canvas>{body}<div id='flash'></div><script>const SC={sc};const CT={json.dumps(CONT)};{JS}</script></body></html>"
     fr = pathlib.Path(OUT + '_frames'); shutil.rmtree(fr, ignore_errors=True); fr.mkdir()
     (fr / 'page.html').write_text(html)
     async with async_playwright() as p:
