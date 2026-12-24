@@ -105,6 +105,15 @@ if os.environ.get('MODO') == 'sonho':
         CENAS.append((8 if len(OP) > 3 else 10, f"<div class='opc a'><div class='card'><img class='kb' src='{_f(f)}'></div><div class='num'>{n}</div></div><h1 class='a' style='font-size:{"86" if len(t)>18 else "104"}px;white-space:nowrap'>{t}</h1><div class='loc a'>📍 {loc}</div><div class='av a'>imóvel à venda</div>"))
     CENAS.append((8, "<div class='k a'>Comenta aqui</div><div class='nums a'>"+''.join(f'<span>{o[0]}</span>' for o in OP)+"</div><div class='script a' style='font-size:150px'>e conta pra gente</div><div class='sub a'>👇 qual é o seu sonho para <b>2027</b></div>" if True else ""))
     CENAS.append((14, "<div class='lw a'><img class='logo' src='{LOGO}'><svg class='lsnow' viewBox='0 0 720 402'><path class='cap' fill='#fff' d=''/><g class='fl'></g></svg><div class='hat'>{HAT}</div></div><div class='slog a'>Realizando o seu sonho</div><div class='bf a'>Em <b>2027</b>, a gente te ajuda a realizar o seu!</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='creci a'>Cristiano Côrtes · CRECI 78491</div>"))
+# 24/12 (Cristiano): versao so para PROPRIETARIOS e AMIGOS, sem nenhum anuncio de imovel, mesmo ritmo/visual
+if os.environ.get('MODO') == 'proprietarios':
+    CENAS = [
+     (10, "<div class='star a'>{STAR}</div><div class='script a'>Feliz Natal</div><div class='sub a'>aos nossos <b>clientes e amigos</b></div>"),
+     (12, "<div class='k a'>Obrigado pela</div><h1 class='a'><em>confiança e parceria</em> em 2026</h1><div class='orn a'>✦ ✦ ✦</div>"),
+     (12, "<div class='k a' style='font-size:50px;letter-spacing:4px'>Que o seu Natal seja de</div><h1 class='a'>paz, saúde e <em>família reunida</em></h1>"),
+     (12, "<div class='house a'>{HOUSE}</div><div class='yrw a'><div class='em'>EM</div><div class='y27'>2027{SPK}</div></div><h1 class='a'>seguimos <em>juntos</em></h1>"),
+     (16, "<div class='lw a'><img class='logo' src='{LOGO}'><svg class='lsnow' viewBox='0 0 720 402'><path class='cap' fill='#fff' d=''/><g class='fl'></g></svg><div class='hat'>{HAT}</div></div><div class='slog a'>Realizando o seu sonho</div><div class='bf a'>Boas Festas e um <b>2027</b> cheio de conquistas!</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='creci a'>Cristiano Côrtes · CRECI 78491</div>"),
+    ]
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#060f2c;font-family:MS;color:#fff}
