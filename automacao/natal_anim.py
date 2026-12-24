@@ -84,13 +84,26 @@ def _contorno():
     return pts
 CONT = _contorno()
 # cenas em batidas (cada cena = numero par de batidas): duracao generosa para dar tempo de ler (Cristiano 12/12)
+SPK = "<i class='spk' data-i='0' style='left:-6%;top:8%;width:44px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='1' style='left:100%;top:4%;width:38px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='2' style='left:8%;top:78%;width:30px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='3' style='left:92%;top:74%;width:34px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='4' style='left:46%;top:-14%;width:26px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='5' style='left:58%;top:96%;width:24px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i>"
 CENAS = [
  (10, "<div class='star a'>{STAR}</div><div class='script a'>Feliz Natal</div><div class='sub a'>a todos os nossos <b>clientes e amigos</b></div>"),
  (12, "<div class='k a'>Que este Natal seja de</div><h1 class='a'>paz, amor e <em>família reunida</em></h1><div class='orn a'>✦ ✦ ✦</div>"),
  (12, "<h1 class='a'>Se o sonho da <em>casa própria</em></h1><div class='sub big a'>não se realizou este ano…</div>"),
- (12, "<div class='house a'>{HOUSE}</div><div class='yrw a'><div class='em'>EM</div><div class='y27'>2027<i class='spk' data-i='0' style='left:-6%;top:8%;width:44px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='1' style='left:100%;top:4%;width:38px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='2' style='left:8%;top:78%;width:30px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='3' style='left:92%;top:74%;width:34px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='4' style='left:46%;top:-14%;width:26px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i><i class='spk' data-i='5' style='left:58%;top:96%;width:24px'><svg viewBox='0 0 40 40'><path d='M20 0C22 14 26 18 40 20 26 22 22 26 20 40 18 26 14 22 0 20 14 18 18 14 20 0Z' fill='#fff6d6'/></svg></i></div></div><h1 class='a'>a gente te ajuda a <em>realizar</em></h1>"),
+ (12, "<div class='house a'>{HOUSE}</div><div class='yrw a'><div class='em'>EM</div><div class='y27'>2027{SPK}</div></div><h1 class='a'>a gente te ajuda a <em>realizar</em></h1>"),
  (16, "<div class='lw a'><img class='logo' src='{LOGO}'><svg class='lsnow' viewBox='0 0 720 402'><path class='cap' fill='#fff' d=''/><g class='fl'></g></svg><div class='hat'>{HAT}</div></div><div class='slog a'>Realizando o seu sonho</div><div class='bf a'>Boas Festas e um <b>2027</b> cheio de conquistas!</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='creci a'>Cristiano Côrtes · CRECI 78491</div>"),
 ]
+# 25/12 (Cristiano 23/12): "Qual e o seu sonho para 2027? Comenta 1, 2 ou 3" no mesmo visual de Natal, com fotos REAIS de imoveis a venda
+import os
+if os.environ.get('MODO') == 'sonho':
+    def _f(p): return 'data:image/jpeg;base64,' + base64.b64encode(pathlib.Path(p).read_bytes()).decode()
+    OP = [('1', 'Casa com piscina', 'Baía Formosa • Búzios-RJ', os.environ.get('F1', 'f1.jpg')),
+          ('2', 'Sítio na natureza', 'Parada Modelo • Guapimirim-RJ', os.environ.get('F2', 'f2.jpg')),
+          ('3', 'Casa com vista pro mar', 'Ferradura • Búzios-RJ', os.environ.get('F3', 'f3.jpg'))]
+    CENAS = [(10, "<div class='star a'>{STAR}</div><div class='k a'>Qual é o seu</div><div class='script a' style='font-size:250px'>sonho</div><div class='yrw a'><div class='em'>PARA</div><div class='y27' style='font-size:220px'>2027{SPK}</div></div>")]
+    for n, t, loc, f in OP:
+        CENAS.append((10, f"<div class='opc a'><div class='card'><img class='kb' src='{_f(f)}'></div><div class='num'>{n}</div></div><h1 class='a' style='font-size:{"86" if len(t)>18 else "104"}px;white-space:nowrap'>{t}</h1><div class='loc a'>📍 {loc}</div><div class='av a'>imóvel à venda</div>"))
+    CENAS.append((8, "<div class='k a'>Comenta aqui</div><div class='nums a'><span>1</span><span>2</span><span>3</span></div><div class='script a' style='font-size:150px'>e conta pra gente</div><div class='sub a'>👇 qual é o seu sonho para <b>2027</b></div>"))
+    CENAS.append((14, "<div class='lw a'><img class='logo' src='{LOGO}'><svg class='lsnow' viewBox='0 0 720 402'><path class='cap' fill='#fff' d=''/><g class='fl'></g></svg><div class='hat'>{HAT}</div></div><div class='slog a'>Realizando o seu sonho</div><div class='bf a'>Em <b>2027</b>, a gente te ajuda a realizar o seu!</div><div class='btnw a'><div class='btn'><span class='wa'>{WA}</span>(21) 97662-0027</div></div><div class='creci a'>Cristiano Côrtes · CRECI 78491</div>"))
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#060f2c;font-family:MS;color:#fff}
@@ -113,6 +126,10 @@ h1 em{font-style:normal;color:#f0c977}
 .yrw{display:flex;flex-direction:column;align-items:center;margin:-6px 0 -10px}.em{color:#e5be6e;font-weight:800;letter-spacing:10px;font-size:52px;margin-bottom:-18px}
 .y27{position:relative;font-family:PF;font-weight:900;font-size:270px;line-height:1;letter-spacing:6px;background:linear-gradient(110deg,#e0a83e 0%,#ffd77a 28%,#fffdf2 46%,#fff1c4 54%,#ffd77a 72%,#e0a83e 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
 .spk{position:absolute;display:block;opacity:0;filter:drop-shadow(0 0 8px rgba(255,230,160,.95))}.spk svg{width:100%;height:auto;display:block}
+.opc{position:relative;width:940px}.card{width:940px;height:627px;border-radius:34px;overflow:hidden;border:6px solid #e5be6e;box-shadow:0 20px 50px rgba(0,0,0,.55),0 0 40px rgba(240,201,119,.35)}.kb{width:100%;height:100%;object-fit:cover;display:block;transform-origin:50% 50%}
+.num{position:absolute;left:-26px;top:-46px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2c4,#f0c977 45%,#b8842a);color:#0b1d4d;font-family:PF;font-weight:900;font-size:104px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 34px rgba(255,214,120,.8),0 10px 24px rgba(0,0,0,.5);border:5px solid #fff6dc}
+.loc{font-size:46px;white-space:nowrap;font-weight:700;color:#fff;background:rgba(8,22,60,.75);border:2px solid rgba(229,190,110,.7);border-radius:60px;padding:12px 34px}.av{font-size:40px;color:#c9d4ee;font-weight:500;margin-top:-14px}
+.nums{display:flex;gap:40px}.nums span{width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2c4,#f0c977 45%,#b8842a);color:#0b1d4d;font-family:PF;font-weight:900;font-size:140px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(255,214,120,.8);border:6px solid #fff6dc}
 .bolas{position:absolute;inset:0;pointer-events:none}.bb{position:absolute;top:236px;transform-origin:50% 0}.str{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:linear-gradient(#e5be6e,#b08a45)}.bl{position:absolute;left:0;right:0;bottom:0;transform:translateY(80%);filter:drop-shadow(0 10px 16px rgba(0,0,0,.5))}
 .slog{font-family:PF;font-style:italic;font-weight:700;font-size:76px;color:#f0c977;margin-top:-14px}
 .bf{font-size:58px;font-weight:500;line-height:1.3;color:#e6ecfa}.bf b{color:#f0c977;font-weight:800}
@@ -168,6 +185,9 @@ window.render=function(t){
    yr.style.transform=`scale(${(.6+.4*e)*(1+.14*pu)})`; yr.style.backgroundPosition=`${(100-((lt*45)%160)).toFixed(1)}% 0`;
    yr.style.filter=`drop-shadow(0 0 ${(18+34*pu).toFixed(1)}px rgba(255,220,130,${(.7+.3*pu).toFixed(2)})) drop-shadow(0 0 ${(40+40*pu).toFixed(1)}px rgba(240,180,60,${(.25+.3*pu).toFixed(2)}))`;
    yr.querySelectorAll('.spk').forEach(sp=>{const i=+sp.dataset.i; const v=Math.max(0,Math.sin(t*3.2+i*1.7)); sp.style.opacity=(lt>1?1:0)*v; sp.style.transform=`scale(${.4+.8*v}) rotate(${t*60+i*30}deg)`;});}
+  const kb=el.querySelector('.kb'); if(kb){kb.style.transform=`scale(${1+.06*ease(lt/4)})`;}
+  const nm=el.querySelector('.num'); if(nm){const e=ease((lt-.5)/.4); const ph=((t%(2*BT))/(2*BT)); nm.style.transform=`scale(${e*(1+.08*(.5+.5*Math.cos(ph*6.283)))}) rotate(${(1-e)*-120}deg)`;}
+  el.querySelectorAll('.nums span').forEach((sp,k)=>{const e=ease((lt-.5-k*.25)/.4); const ph=(((t+k*BT*.66)%(2*BT))/(2*BT)); sp.style.transform=`scale(${e*(1+.1*(.5+.5*Math.cos(ph*6.283)))})`;});
   const gl=el.querySelector('.glow'); if(gl) gl.style.opacity=ease((lt-1.6)/.5)*(.7+.3*Math.sin(t*5));
   const sl=el.querySelector('.script'); if(sl&&lt>1) sl.style.transform=`scale(${1+.015*Math.sin(lt*2.2)})`;
  });
@@ -178,7 +198,7 @@ async def main():
     sc = []; t = 0
     for n, _ in CENAS: sc.append([t, t + n * B]); t += n * B
     TOT = t
-    body = ''.join(f"<div class='scene'><div class='col'>{h.replace('{STAR}', STAR).replace('{HOUSE}', HOUSE).replace('{LOGO}', LOGO).replace('{WA}', WA).replace('{HAT}', HAT)}</div>{("<div class='bolas'>"+BOLAS+"</div>") if '{HAT}' in h else ''}</div>" for _, h in CENAS)
+    body = ''.join(f"<div class='scene'><div class='col'>{h.replace('{STAR}', STAR).replace('{HOUSE}', HOUSE).replace('{LOGO}', LOGO).replace('{WA}', WA).replace('{HAT}', HAT).replace('{SPK}', SPK)}</div>{("<div class='bolas'>"+BOLAS+"</div>") if '{HAT}' in h else ''}</div>" for _, h in CENAS)
     html = f"<html><head><meta charset='utf-8'><style>{FONTS}{CSS}</style></head><body><canvas id='bg'></canvas>{body}<div id='flash'></div><script>const BT={B};const SC={sc};const CT={json.dumps(CONT)};{JS}</script></body></html>"
     fr = pathlib.Path(OUT + '_frames'); shutil.rmtree(fr, ignore_errors=True); fr.mkdir()
     (fr / 'page.html').write_text(html)
