@@ -1,3 +1,8 @@
+# ⚠️ REEL DE TESTE EM TODO REEL DE IMÓVEL — CRISTIANO, 24/12/2026 ("vamos fazer nas demais para ver se dá resultado")
+- Todo Reel de IMÓVEL no Instagram (Guapimirim, Búzios e demais regiões) sai como Reel de teste: no `create_post`/`edit_post`, `metadata.instagram` = `{"type": "reel", "shouldShareToFeed": true, "trialReelGraduationStrategy": "automatic"}` (Instagram mostra primeiro a não seguidores e libera para os seguidores se for bem). Sem colaboradores nesses posts.
+- Não vale para vídeos institucionais/datas (Natal, sonho 2027, captação), salvo pedido dele.
+- Avaliar na segunda 28/12 e na seguinte: views de não seguidores, tempo assistido e comentários dos Reels de teste x Reels normais anteriores; propor manter ou voltar.
+
 # ⚠️⚠️ BÚZIOS NO ORGÂNICO — CRISTIANO, 24/12/2026 (Búzios é de extrema importância; SÓ orgânico, sem anúncio pago; vale sobre a 'Estratégia Búzios' de 14/12 no que conflitar)
 - Base (Windsor, 30 dias até 24/12): Reels de Búzios/Cabo Frio 105-372 de alcance e 4-6 s assistidos x Guapimirim à noite ~1.000-2.500. O público seguidor é local (Guapimirim/Rio/Magé); o comprador de Búzios não segue.
 - Ganchos (alternar, 1 por post): (1) mar/praia ou distância da praia no 1º quadro + preço acessível; (2) POV de fim de semana ('POV: sábado de manhã na sua casa em Búzios'); (3) comparação Búzios x Guapimirim, 'Comenta 1 ou 2'; (4) fato raro confirmado (piscina com vista pro mar, a X min da praia); (5) potencial de temporada, sem prometer valor. Preço alto (milhões) nunca no gancho.
