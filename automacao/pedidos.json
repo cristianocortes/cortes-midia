@@ -1,293 +1,294 @@
 {
- "2026-12-06": {
-  "status": "GRADE PRONTA E APROVADA pelo Cristiano em 05/12 (material enviado por ele). NAO montar Plano B nem criar posts novos para este dia.",
-  "imoveis": [
-   "174569 casa Centro",
-   "casa nova Parada Modelo (sem codigo no site ainda)",
-   "177032 loja Centro"
-  ],
-  "posts": "9 posts (3 imoveis x 3 redes) ja agendados no Buffer com a tag aprovado"
- },
- "2026-12-07": {
-  "status": "GRADE PRONTA E APROVADA pelo Cristiano em 06/12 (links enviados por ele). NAO montar Plano B nem criar posts novos para este dia.",
-  "imoveis": [
-   "168257 terrenos Limoeiro",
-   "171052 casa condominio Iconha"
-  ],
-  "posts": "6 posts (2 imoveis x 3 redes) agendados no Buffer com a tag aprovado"
- },
- "2026-12-08": {
-  "status": "GRADE PRONTA E APROVADA pelo Cristiano em 07/12 (material enviado por ele). NAO montar Plano B nem criar posts novos para este dia.",
-  "imoveis": [
-   "169467 casa Centro ALUGUEL (excecao do Cristiano)",
-   "49230 sitio 6 lagos (fotos/videos dele)",
-   "175672 Cotia (TT reaproveitado + FB rascunho aprovado)"
-  ],
-  "posts": "7 posts agendados no Buffer com a tag aprovado: IG 12h30 e 19h30, TT 13h30 (175672), 17h30 (49230) e 19h (171052 Iconha, trocado com o TT do aluguel que saiu em 07/12 19h30 a pedido do Cristiano), FB 18h e 20h30. Reel 10h do 178503 voltou para rascunho (pedido dele).",
-  "pendente": "IG 49230 19h30 saiu com a versao 1 (fotos); versao 2 (video panoramico) hospedada em midia/2026-12-08/49230/sitio_6lagos_49230_IG_v2_video.mp4 caso ele prefira"
- },
- "2026-12-09": {
-  "status": "MATERIAL DO CRISTIANO recebido em 08/12 ~19h (2 links do site). Montar grade de 09/12 com eles + campeao 179903 (TT 14h + IG 19h30). NAO montar Plano B.",
-  "imoveis": [
-   "169476 casa duplex Bananal",
-   "171047 sitio Cadetes Fabres",
-   "179903 campeao (plano aprovado)"
-  ],
-  "obs": "TT 19h de 09/12 ja ocupado pelo 49230 (remarcado no Buffer).",
-  "posts": "Rascunhos criados 08/12 (aguardando aprovacao): TT 12h 169476, IG 13h 171047, FB 14h30 169476, FB 18h30 171047; TT 10/12 12h 171047. 179903 (TT 14h + IG 19h30) PENDENTE: fotos com logo nova, remocao falhou; pedi ao Cristiano as fotos sem logo.",
-  "obs_2001": "Tarefa 20h01 (08/12): grade de 09/12 conferida no Buffer (5 rascunhos + TT 19h 49230 aprovado). Vagas TT 14h e IG 19h30 (179903) continuam sem foto limpa. Substituto testado: 49325 (casa nova Cotia R$ 459 mil) - logo nova NAO sai (remover_logo_nova e teste por variancia deixam mancha). Nenhum post criado. Aguardando fotos sem logo do 179903 (ou 49325) do Cristiano.",
-  "aprovacao": "Cristiano aprovou tudo em 08/12 ~20h50: TT 12h 169476, IG 13h 171047, FB 14h30 169476, FB 18h30 171047 e TT 10/12 12h 171047 agendados com tag aprovado. Vagas TT 14h e IG 19h30 (179903) seguem aguardando fotos sem logo.",
-  "ig_1930": "Cristiano aprovou 08/12 ~23h: IG 19h30 = 176046 riacho v3 (30 s, musica Uncanny), agendado com tag aprovado.",
-  "tt_1400": "Cristiano 08/12 ~23h: TikTok de 09/12 fica so com os 2 (12h 169476 e 19h 49230). Vaga das 14h NAO sera preenchida; 179903 fica para outro dia quando ele mandar fotos sem logo."
- },
- "2026-12-10": {
-  "status": "MATERIAL DO CRISTIANO recebido em 09/12 (2 links do site). Montar grade de 10/12 com eles. NAO montar Plano B.",
-  "imoveis": [
-   "169955 casa alto padrao Bananal (campeao)",
-   "177083 propriedade Cotia"
-  ],
-  "obs": "TT 14h de 10/12 ja ocupado pelo 171047 (aprovado). Horarios: IG 13h+19h30, FB 14h30+18h30, TT 14h+19h (2 por dia).",
-  "posts": "Rascunhos criados 09/12 ~20h (aguardando aprovacao): IG 13h 177083, FB 14h30 169955, FB 18h 177083, TT 19h 177083, IG 19h30 169955. TT 14h 171047 ja aprovado.",
-  "aprovacao": "Cristiano aprovou tudo em 09/12 ~20h25 (177083 versao investidor + 169955). Agendados com tag aprovado: IG 13h 177083, TT 14h 171047, FB 14h30 169955, FB 18h 177083, TT 19h 177083, IG 19h30 169955."
- },
- "2026-12-11": {
-  "captacao": {
-   "status": "Cristiano (10/12): tem 1 video pronto da campanha de CAPTACAO DE PROPRIETARIOS para postar em 11/12 nas 3 redes. Aguardando o arquivo dele.",
-   "vagas_reservadas": "Todas as vagas de 11/12 ocupadas pela captacao.",
-   "escopo": "SO PARA ESTE VIDEO de captacao (Cristiano 10/12). NAO e regra: nao muda a estrategia, as cidades, as cores, as legendas nem os horarios dos posts de imoveis. Volta a valer so quando ele falar de novo no 'prompt de divulgacao'.",
-   "regras_deste_video": "Captacao (nao e anuncio de comprador): Imobiliaria Cortes + CRECI/RJ 9433-J + Cristiano Cortes CRECI 78491; WhatsApp https://wa.me/5521976620027?text=Quero%20anunciar%20meu%20imovel%20com%20a%20Imobiliaria%20Cortes; regiao Guapimirim, Mage, Teresopolis e Armacao dos Buzios; nunca prometer venda, prazo ou resultado; hashtags IG/FB #guapimirim #mage #teresopolis #buzios #imobiliariacortes.",
-   "posts": "Rascunhos 10/12 (aguardando aprovacao). Pico (video V1, mais chance de viralizar): TT 19h, IG 19h30, FB 20h30. Pico menor (arte P2 'sozinho x com a Cortes'): IG 12h30 (foto feed), TT 14h (foto 9:16), FB 14h30 (foto)."
+  "2026-12-06": {
+    "status": "GRADE PRONTA E APROVADA pelo Cristiano em 05/12 (material enviado por ele). NAO montar Plano B nem criar posts novos para este dia.",
+    "imoveis": [
+      "174569 casa Centro",
+      "casa nova Parada Modelo (sem codigo no site ainda)",
+      "177032 loja Centro"
+    ],
+    "posts": "9 posts (3 imoveis x 3 redes) ja agendados no Buffer com a tag aprovado"
   },
-  "status": "MATERIAL DO CRISTIANO entregue em 10/12 (campanha de captacao: video V1 + arte P2). Grade de 11/12 COMPLETA com ele. NAO montar Plano B nem criar posts de imoveis para 11/12.",
-  "obs_2001": "Tarefa 20h01 (10/12): grade de 11/12 conferida no Buffer (6 posts da captacao, todos agendados com tag aprovado). Nenhum post criado. Checagem 48h: TikTok muito abaixo da referencia (169476 147 views/4,9 s; 49230 166/5,1 s; 171047 e 177083 ainda 0 no Buffer); 0 comentarios em todos os posts das ultimas 48h. IG 176046 riacho 816 views (3,7x ref, campeao confirmado); IG 171047 435 views (2x ref, candidato a campeao). Ajuste para a grade de 12/12: TikTok abrir com gancho de preco/fato raro escrito em 1 s e video de 12-15 s; reforcar pergunta de chute do preco na tela.",
-  "carrossel": "Cristiano 10/12 ~21h: carrossel de captacao (8 laminas 4:5, deslizar) SUBSTITUIU a arte P2 'sozinho' no IG 12h30 (type post) e FB 14h30 (type post), mesmos horarios, tag aprovado, legenda dele. Ele quer o CARROSSEL DE VERDADE (pessoa desliza), nao video. Musica em carrossel de imagens so pelo app (Buffer/API nao adiciona): ele coloca na hora. TT 14h tambem virou o carrossel de 8 laminas (photo mode), legenda TikTok propria (Cristiano 10/12 ~21h). Videos V1 das 19h/19h30/20h30 mantidos. Comentario fixado automatico exige plano pago no Buffer: fixar o link wa.me manualmente no IG. Video do carrossel (midia/2026-12-11/captacao/captacao_carrossel_meta.mp4) ficou guardado, sem uso."
- },
- "2026-12-12": {
-  "status": "MATERIAL DO CRISTIANO recebido em 11/12 ~18h (2 imoveis). Grade de 12/12 COMPLETA com eles (IG 2, FB 2, TT 2). NAO montar Plano B nem duplicar; so a 3a vaga do TikTok (19h-21h) fica livre.",
-  "imoveis": [
-   "630391187-14 casa alto padrao Marina, Armacao dos Buzios R$ 3.290.000 (fora do site; ID do portal)",
-   "Casa independente Jose Goncalves, Armacao dos Buzios R$ 195.000 (Cristiano 11/12), 1 quarto, 55 m2, reformada; fora do site"
-  ],
-  "posts": "Rascunhos 11/12 (aguardando aprovacao): IG 12h30 Jose Goncalves, TT 12h30 Marina, FB 14h30 Marina, TT 17h30 Jose Goncalves, FB 19h Jose Goncalves, IG 19h30 Marina. Livre: 3o TikTok 19h-21h.",
-  "obs": "Foto do quarto infantil + banheiro tem reflexo de pessoa no vidro do box: NAO usar. Metragem conflitante (descricao: terreno 890 m2 e ~450 m2 construidos; ficha: 894 m2 total e 500 m2 uteis): metragem fora da tela ate o Cristiano confirmar.",
-  "obs_jg": "Jose Goncalves: 2 fotos de quarto sao o mesmo comodo (usar 1 por video). Fotos aereas mostram a regiao, nao a casa: rotular 'Vista aerea da regiao', nunca abrir com elas.",
-  "obs_2001": "Tarefa 20h01 (11/12): grade de 12/12 conferida no Buffer (6 rascunhos aguardando aprovacao: IG 12h30/19h30, FB 14h30/19h, TT 12h30/17h30). 3a vaga do TikTok NAO preenchida: sabado = 2 TikToks (estrategia do TikTok aprovada 07/12 no README). Nenhum post criado. Checagem 48h: IG 169955 446 views (2x ref, candidato a campeao) e IG 177083 420; TT 177083 80 views e TT 171047 283 (abaixo da metade da ref); 0 comentarios em todos. Captacao de 11/12 ainda sem metricas.",
-  "aprovacao": "Cristiano aprovou os dois em 11/12 ~20h30. Pediu a casa de alto padrao (Marina, R$ 3,29 mi) no horario mais forte: IG 19h30 (Reel principal, pico 18-21h) e TT movido de 12h30 para 19h (pico TT); FB Marina fica 14h30 (regra de 4 h entre IG e FB). Agendados com tag aprovado: IG 12h30 JG, FB 14h30 Marina, TT 17h30 JG, TT 19h Marina, FB 19h JG, IG 19h30 Marina."
- },
- "captacao_venda_locacao": {
-  "criado": "12/12 (pedido do Cristiano): captacao de proprietarios VENDA + LOCACAO com aluguel garantido por seguradora, +6 anos de experiencia. Video META 19,5 s (I Live For That), video TT 16,7 s (Cold Vein Push), carrossel 7 laminas 4:5. midia/2026-12-12/captacao_venda_locacao. Recomendacao: anuncio pago Click-to-WhatsApp com o video (criativo A) x carrossel (B). Nota de rodape da seguradora em todas as pecas. Aguardando aprovacao e data.",
-  "v2": "12/12 Cristiano pediu mais chamativo e MAIS LENTO (dar tempo de ler). v2: automacao/captacao_anim.py (HTML animado quadro a quadro: textos entram em sequencia, fotos reais 176046/154218 ao fundo com pan lento, chicote/punch/flash na batida, contador +6). Conteudo novo do Cristiano: sempre atualizados/tudo digital (NAO falar de IA), assinatura digital com validade juridica, reconhecimento de firma on-line sem ir ao cartorio, avaliacao profissional (quanto realmente vale), burocracia do inicio a entrega das chaves + pos-venda, assessoria 100%, regularizacao, usucapiao, inventario judicial e extrajudicial, adjudicacao compulsoria, revisao contratual de locacao. Video META 41 s, TT 37 s, carrossel 8 laminas. midia/2026-12-12/captacao_venda_locacao/v2. Aguardando aprovacao.",
-  "v3": "12/12 Cristiano: TIRAR fotos de imoveis do fundo da captacao ('nao tem nada a ver'); usar o fundo AZUL ESCURO da marca, que destaca melhor. Se um dia usar imovel em peca de captacao, so alto padrao. v3 em midia/2026-12-12/captacao_venda_locacao/v3 (META 41 s, TT 37 s, carrossel 8). Aguardando aprovacao.",
-  "v4": "12/12 Cristiano: 7 ANOS de experiencia (nao 6); SEM asterisco/nota da seguradora; mais LENTO (pode aumentar o tempo); LETRAS MAIORES; imagens que dao vida (pessoas negociando, felizes, contrato, drone): ilustracoes unDraw (npm undraw-svg, licenca MIT) em cartao branco. Bancos de foto (Unsplash/Pexels) bloqueados na rede. v4: META 69 s, TT 62 s, carrossel 9. Aguardando aprovacao.",
-  "v5": "12/12 Cristiano: figuras/ilustracoes NAO ficaram boas: tirar (captacao SEM figuras, so azul escuro + texto). Letras maiores aprovadas como 'razoaveis' e aumentadas mais um pouco. v5: META 69 s, TT 62 s, carrossel 9. Aguardando aprovacao.",
-  "status": "12/12 Cristiano: campanha de captacao (v5) e para TRAFEGO PAGO; ele so vai BAIXAR os arquivos. NAO entra na grade do Buffer, NAO criar rascunhos nem agendar. Pediu para nao editar mais por enquanto (versao final = v5 em midia/2026-12-12/captacao_venda_locacao/v5)."
- },
- "2026-12-13": {
-  "status": "MATERIAL DO CRISTIANO recebido em 12/12: 102362 + 181559. Grade de 13/12 com os dois. NAO montar Plano B.",
-  "imoveis": [
-   "102362 casa com piscina Jardim Guapimirim (link do site)",
-   "181559 casa de condominio Sunset Villas II, Praia Rasa, Armacao dos Buzios (link do site, 12/12)"
-  ],
-  "obs": "Cristiano 12/12: retirar a CADEIRA AZUL e a TELHA que estao na frente da casa (foto pid=18 do site).",
-  "fotos_102362": "12/12: logo nova removida com LaMa em todas as 18 fotos (p102362/final); cadeira azul e caixote/telha laranja removidos das fotos 01 e 17; foto 02 (piscina, so 1280x720) limpa da logo grande, coluna reconstruida. Preco site R$ 170.000. Documentacao: POSSE (sem RGI individual, IPTU em nome do detentor, possibilidade de usucapiao) - NAO usar 'Documentacao OK'; NAO aceita financiamento.",
-  "obs_181559": "Cristiano 12/12: escolher so as fotos mais bonitas/de mais qualidade (a maioria das bonitas); videos VARIADOS entre si (tipo de zoom, movimento), sempre com o ambiente inteiro; transicoes em alta, estilo comercial de TV. Mandar o video para ele aprovar.",
-  "posts": "Rascunhos 12/12 ~11h40 (aguardando aprovacao): FB 12h30 102362, IG 13h 181559, TT 14h 102362, FB 18h30 181559, TT 19h 181559, IG 19h30 102362. Grade COMPLETA (domingo: TT 2).",
-  "obs_2001": "Tarefa 20h01 (12/12): grade de 13/12 conferida no Buffer (6 rascunhos aguardando aprovacao: FB 12h30 102362, IG 13h 181559, TT 14h 102362, FB 18h30 181559, TT 19h 181559, IG 19h30 102362). Domingo = 2 TikToks. Nenhum post criado nem alterado. Checagem 48h: captacao de 11/12 muito abaixo da referencia (IG 55 e 25 views, TT 63 e 67 views/~2 s medios, FB alcance 6-93), 0 comentarios; posts de 12/12 ainda sem metricas no Buffer. Leitura: peca institucional de captacao nao funciona no organico (ja vai para trafego pago); manter imoveis com gancho de preco/pergunta. Alerta: IG 13h 181559 tem 29,2 s (acima do limite de 25 s) - sugerido ao Cristiano usar versao mais curta.",
-  "obs_1850": "13/12 ~18h50: os 6 rascunhos de 13/12 (102362 + 181559) continuam em RASCUNHO, sem aprovacao; 4 horarios ja passaram (nao foram ao ar). Perguntado ao Cristiano se quer os 2 que ainda dao tempo (TT 19h 181559, IG 19h30 102362).",
-  "recuperacao_2111": "13/12 ~21h11: Cristiano reclamou que os videos de hoje nao foram ao ar e disse que tinha aprovado. Tag trocada para aprovado nos 6. Publicados: IG 102362 (agora, 21h12), TT 181559 (agora, 21h12), FB 181559 agendado 21h45. Ficaram em rascunho aprovado para encaixar em outro dia: FB 102362, IG 181559 (29 s, acima de 25 s), TT 102362. FB 181559 antecipado para 21h15 a pedido do Cristiano (1 post por rede hoje)."
- },
- "2026-12-14": {
-  "status": "Cristiano 13/12 (~18h): como as fotos do Cabo Frio nao chegaram, pediu 2 POSTS DE DIVULGACAO da imobiliaria + NOVA ESTRATEGIA DE CAPTACAO (venda e aluguel). Grade de 14/12 COMPLETA com eles (6 rascunhos). NAO montar Plano B nem duplicar.",
-  "regras": "Cristiano 13/12: NAO citar o nome da imobiliaria parceira nem da corretora parceira (nem nome do portal) em video, legenda ou comentario. Contato so do Cristiano: WhatsApp (21) 97662-0027, CRECI 78491. Bairro: usar so o que vier na descricao; endereco do link e Rua Monte Video (nao divulgar rua/numero).",
-  "plano": "Cabo Frio nas vagas fortes: TT 14h, FB 14h30 (ou 12h30), IG 19h30. Se as fotos nao chegarem ate a tarefa das 20h01 de 13/12, completar as outras vagas de 14/12 com Plano B e deixar essas 3 reservadas para Cabo Frio.",
-  "atualizacao": "Cristiano 13/12: vai enviar OUTRO imovel (fotos/descricao do Cabo Frio nao acessiveis: Drive e anuncio bloqueados na rede). Cabo Frio fica pendente ate ele anexar fotos e texto no chat. Se o outro imovel chegar, ele ocupa as vagas reservadas (TT 14h, FB 14h30, IG 19h30).",
-  "posts": "Rascunhos 13/12 ~18h35 (aguardando aprovacao): IG 13h VENDA, TT 14h VENDA, FB 14h30 ALUGUEL, FB 18h30 VENDA, TT 19h ALUGUEL, IG 19h30 ALUGUEL. Videos curtos 15-21 s (automacao/divulgacao_anim.py, configs em automacao/divulgacao_cfg/), midia/2026-12-14/divulgacao/. Cabo Frio continua pendente (se as fotos chegarem, vai para outro dia).",
-  "estrategia_captacao": "APROVADA pelo Cristiano em 13/12: organico = serie curta 'Proprietario' 2x/semana (seg e sex), alternando VENDA e ALUGUEL, 15-21 s, gancho de dor do proprietario no 1o quadro, 1 ideia por video, pergunta facil (SIM/NAO ou 1/2), visual azul aprovado com logo dourada; v5 longa so no trafego pago (Click-to-WhatsApp); medir contatos de proprietarios no WhatsApp por semana; prova real (imovel alto padrao divulgado por nos) so se ele aprovar.",
-  "aprovacao": "Cristiano aprovou tudo em 13/12 ~18h50 ('Todos aprovados'): 6 posts agendados com tag aprovado (IG 13h VENDA, TT 14h VENDA, FB 14h30 ALUGUEL, FB 18h30 VENDA, TT 19h ALUGUEL, IG 19h30 ALUGUEL).",
-  "obs_2001": "Tarefa 20h01 (13/12): grade de 14/12 conferida no Buffer: 6 posts agendados com tag aprovado (IG 13h/19h30, TT 14h/19h, FB 14h30/18h30). Nenhum material novo; nada criado nem alterado. Checagem 48h (posts de 12/12): IG Marina Buzios 306 views/6 s, IG Jose Goncalves 189 views/4 s; TT 92 e 84 views (~5 s) = abaixo da metade da referencia (1.300); FB alcance 203-269; 0 comentarios em todos. 13/12: nenhum post foi ao ar (6 rascunhos sem aprovacao). Ajuste sugerido para os proximos dias de imovel no TT: abrir com preco surpreendente na tela no 1o frame, video 12-15 s.",
-  "troca_cristiano_2115": "Cristiano 13/12 ~21h15: amanha 1 captacao + 1 sobra de 13/12 por rede. Grade final 14/12: IG 13h captacao VENDA, IG 19h30 181559 (29 s); TT 14h 102362, TT 19h captacao ALUGUEL; FB 14h30 captacao ALUGUEL, FB 18h30 102362. Voltaram para rascunho (aprovados, sem apagar): IG 19h30 ALUGUEL, TT 14h VENDA, FB 18h30 VENDA.",
-  "aprovacao_auto_0701": "Tarefa 07h01 (14/12): nada aprovado. Nenhum rascunho com tag 'aguardando aprovacao'; grade de 14/12 ja com 6 posts agendados (IG 13h/19h30, TT 14h/19h, FB 14h30/18h30). Os 3 rascunhos (TT 14h VENDA, FB 18h30 VENDA, IG 19h30 ALUGUEL) sao os que o Cristiano devolveu para rascunho em 13/12: nao mexidos."
- },
- "2026-12-15": {
-  "status": "MATERIAL DO CRISTIANO recebido em 14/12 ~13h50 (2 links do site, Cabo Frio). NAO montar Plano B.",
-  "imoveis": [
-   "181578 apto mobiliado Algodoal, Cabo Frio, R$ 550.000 (perto da Praia do Forte)",
-   "181582 casa 2 andares Parque Burle/Palmeiras, Cabo Frio, R$ 800.000"
-  ],
-  "pedido": "Cristiano 14/12: so as melhores fotos; efeitos zoom, 'como se a pessoa caminhasse dentro da casa', transicao 'piscar de olho' estilo TV; gatilho para SEGUIR a pagina (todo dia imovel novo).",
-  "obs": "181582: site traz bairro 'Parque Burle' no campo e 'Palmeiras' na descricao (selo usa Parque Burle; legenda cita os dois). imoveis.py so baixava 9 fotos (galeria em JSON com barras escapadas): corrigido.",
-  "posts": "Rascunhos 14/12 ~14h10 (aguardando aprovacao; se nao aprovar ate 7h, aprovacao automatica): IG 13h 181582 (Birth_Of_An_Era), TT 14h 181578 (Static_Eclipse), FB 14h30 181578 (Golden_Baile), FB 18h30 181582 (Rise), TT 19h 181582 (Mere_Wax), IG 19h30 181578 (El_mismo_ritmo). midia/2026-12-15/.",
-  "v4": "14/12 ~14h20: Cristiano reprovou a 1a versao (piscar de palpebra e imagens 'dancando'). Refeitos os 6 (v4): imagens firmes com zoom para frente, corte seco + entrada pela esquerda/direita. Assets trocados nos 6 rascunhos do Buffer. midia/2026-12-15/*/casa_*_v4.mp4.",
-  "obs_2001": "Tarefa 20h01 (14/12, segunda): grade de 15/12 conferida no Buffer: 6 rascunhos Cabo Frio (181578/181582) aguardando aprovacao (IG 13h/19h30, TT 14h/19h, FB 14h30/18h30); terca = 2 TikToks (estrategia 07/12). Nada criado nem alterado; se nao aprovar ate 7h, a tarefa das 7h01 aprova. Checagem 48h: IG 102362 1.108 views/8,6 s (candidato a campeao); IG Marina 406, IG JG 204; TT 181559 98 views/3,9 s, TT Buzios 148 e 225 (abaixo da metade da ref); captacao 14/12 IG 14 views; 0 comentarios em todos.",
-  "v8": "15/12 ~05h: Cristiano pediu para refazer os 6 videos com o NOVO PROMPT IG/FB (README topo). v8: preco + bairro grandes no 1o quadro (gancho_tams), 16-20 s, 4-6 cenas, sem contagem, pergunta de opiniao (barato ou caro / voce pagaria SIM ou NAO / sonho ou trabalho demais), faixa e final 'Segue a Cortes: toda semana tem imovel novo'. Legendas trocadas (sem 'chuta o preco'), IG movido para 12:32 (181582) e 19:31 (181578). Musicas: IG 181582 Sim_I_Say_Yes, IG 181578 Ritmo, FB 181578 Love_Me_Like_That, FB 181582 Skyline, TT 181578 Ill_Never_Let_You_Go, TT 181582 Sunrise. midia/2026-12-15/*/casa_*_v8.mp4. Continuam rascunho aguardando aprovacao (7h01 aprova se ele nao responder).",
-  "aprovacao_auto_0701": "15/12 07h02: sem resposta ate 7h, aprovados e agendados os 6 rascunhos: IG 12h32 181582, TT 14h 181578, FB 14h30 181578, FB 18h30 181582, TT 19h 181582, IG 19h31 181578.",
-  "troca_1703": "Cristiano 15/12 ~17h: anuncio da Marina 181557 ANTECIPADO para hoje IG 19:31 (agendado, tag aprovado; ele turbina depois que sair). O Reel do 181578 (Cabo Frio, v8, aprovado) saiu de hoje e ficou como RASCUNHO aprovado de RESERVA para 16/12 IG 19:31.",
-  "gringos": "Cristiano 15/12: legenda da Marina ganhou 1 linha em espanhol e 1 em ingles (turistas estrangeiros em Buzios).",
-  "marina_agora": "Cristiano 15/12 ~17h29: pediu para postar a Marina AGORA (ele turbina em seguida). Enviado com shareNow no IG."
- },
- "analise_semanal_2026-12-14": {
-  "semana_07_13_vs_01_06": "IG: 13 posts (antes 26), mediana 455 views (antes 233), media 724, tempo medio 7,5 s (antes 10,6), 7 comentarios, 51 compart. TT: 13 posts (antes 23), mediana 189 (antes 412), tempo medio 5,2 s, 1 comentario. FB: alcance mediano 266 (antes 230), 0 comentarios. Captacao organica foi o pior formato nas 3 redes.",
-  "leitura": "IG melhorou com 2 Reels/dia de Guapimirim (169467 3.436, 176046 1.182, 102362 1.108). TT caiu: imoveis de Buzios/Cabo Frio e captacao rendem pouco; o que funciona no TT e Guapimirim R$ 250-450 mil com preco no 1o quadro as 14h.",
-  "referencias_novas": "IG 420 views/post e 9 s (media 2 semanas); TT mediana 320 views (media 1.150 distorcida pelo viral) e 6 s.",
-  "ritmo": "Manter IG 2/dia, FB 2/dia, TT 2/dia (3 so qua/qui).",
-  "campeoes": "176046 (confirmado), 102362 e 169955/171047 candidatos; 179903 continua sem foto limpa."
- },
- "trafego_pago_buzios": {
-  "recebido": "Cristiano 15/12 ~manha: 2 links do site para o 1o anuncio pago (turbinar no Instagram) e escolha do imovel.",
-  "imoveis": [
-   "181596 casa com piscina PRIVATIVA, area gourmet, suite master, Baia Formosa, Armacao dos Buzios, R$ 421.000; 252 m2 construidos / 450 m2 terreno; 2 suites; 5 vagas; fotos 1280x720 (01-23 sao dele; 24-27 de outros imoveis); NAO usar 09/10/17 (TV ligada) nem 11 (dedo no canto)",
-   "181595 casa no Cond. Sunset Villas, Praia Rasa, Buzios, R$ 530.000, mobiliada (porteira fechada), ~200 m da praia (site), loft independente com suite, 191 m2, cond R$ 450, IPTU R$ 1.135; fotos 1536x1024 (01-17 dele). CONFLITO: descricao diz piscina de raia DO CONDOMINIO, comodidades marca 'piscina privativa' - confirmar antes de usar."
-  ],
-  "sugestao": "181596 para o anuncio (preco surpreendente + piscina privativa + terreno 450 m2); 181595 no organico do litoral. Aguardando resposta do Cristiano.",
-  "decisao": "Cristiano 15/12: anuncio pago = 181557 Marina (video novo, postar 19/12 19:31 e turbinar). 181596 vai para o organico do litoral; 181595 depois de confirmar a piscina. midia/2026-12-19/181557/casa_181557_META_anuncio.mp4 (20,2 s, musica Bloom)."
- },
- "2026-12-19": {
-  "obs": "Anuncio da Marina foi antecipado para 15/12 (nao reservar mais a vaga de 19/12).",
-  "status": "MATERIAL DO CRISTIANO recebido em 17/12 ~23h40: 152110 (LOCAL, a noite). NAO montar Plano B para a noite. A tarefa 20h01 de 18/12 completa SO o LITORAL de dia (IG 12:32, TT 14:00, FB 14:30), regra nova de horarios invertidos.",
-  "imoveis": [
-   "LOCAL (noite): 152110 casa nova Parada Modelo, Guapimirim, R$ 390.000; 112,73 m2 / terreno 364,26 m2; 2 quartos (1 suite); varanda gourmet com churrasqueira; documentacao OK e aceita financiamento (site). R$ 3,46 mil/m2 = abaixo da media da regiao. Ja saiu em 06/12 nas 3 redes (videos do Cristiano, sem codigo na epoca): NOVA RODADA."
-  ],
-  "posts_local": "Rascunhos aguardando aprovacao: FB 18:30 (6b24a13ffe56bf747ce3405f, Beautiful, gancho B estilo de vida), TT 19:00 (6b24a1409ad967ec1ee960b0, Quiet_Morning_Air), IG 19:31 (6b24a13fc0c7ba1de17153e5, Rise_Up, gancho A preco). midia/2026-12-19/152110/.",
-  "fotos": "Cristiano pediu ceu azul sem nuvens nas fotos externas: automacao/ceu_azul.py (so o ceu muda). Usadas 02,03,04,05,06 + quadro da fachada do video de 06/12 (V3 6,1 s; o texto antigo ficava no ceu). Os outros quadros dos videos antigos tem rotulo queimado no meio (limpeza deixou mancha): nao usados. NAO usar 01 (logo nova no meio, so 1 foto com logo), 11 (reflexo do fotografo no vidro), 08 (placa com logo de terceiro).",
-  "ig_v2": "Cristiano 18/12 ~0h05: ultima cena do IG mostrava so a ponta da casa. Trocada por 'volta pela casa' (fotos 06, 05, 03, 04 com ceu azul, pan no mesmo sentido + chicote) terminando com a casa inteira. casa_152110_IG_v2.mp4 (20,1 s) no rascunho IG 6b24a13fc0c7ba1de17153e5.",
-  "video_360": "Cristiano 18/12 ~0h30 achou HORRIVEL a 1a versao (telhado/beiral comidos pelo recorte do ceu). Refeito com ceu_video.py v2: ceu achado coluna por coluna ate a 1a borda forte (telhado fica inteiro); texto antigo apagado comparando com o quadro de 1,4 s (texto parado, casa se mexe). Trecho V3_pov 0,4-6,0 s. Arquivos *_360b.mp4 nos 3 rascunhos (IG vel 1,5; FB vel 1,6; TT vel 2,0). Licao: beiral branco + ceu nublado branco = recorte por cor falha; em video usar o metodo por coluna e conferir o telhado em zoom antes de enviar. | v3 (18/12 ~1h): Cristiano mostrou filete branco no contorno do telhado e restos de letra na cumeeira. ceu_video.py: ceu desce ate 5 px por pixel claro (tira o filete), mascara das letras do quadro de referencia, mediana de 3 quadros na borda. A ponta da cumeeira ficava coberta pelo texto no video original por ~0,7 s: esse pedaco passa acelerado com borrao (speed ramp). Arquivos *_360c.mp4 nos 3 rascunhos.",
-  "v5": "Cristiano 18/12 madrugada: (1) ainda via degrau no beiral (2a agua branca x ceu branco): ceu_video.py prolonga a borda reta do telhado ate encostar na empena; (2) trocar o quarto pela sala completa: Cristiano mandou video DJI_20261205_115009 (sala do 152110, sem texto), usado ACELERADO (time-lapse ~4-5x) nos 3 no lugar do quarto (IG tirou 09 e 15, FB tirou 17 e 15, TT tirou 09). Obs: ele mandou antes por engano VIDEO-2026-12-05-09-34-04 de OUTRA casa (bancada preta, portao preto): NAO usar no 152110. Arquivos *_v5.mp4 nos 3 rascunhos.",
-  "v6": "Cristiano 18/12 ~7h: (1) beiral consertado 'piscando': borda suavizada no tempo (janela de 7 quadros, percentil 35) e fim do trecho cortado em 5,3 s (falha nos ultimos 0,3 s); (2) sala: ESTABILIZAR e depois acelerar (pedido antigo dele): vidstab smoothing 60 + hyperlapse 4x com borrao leve (tmix). Arquivos *_v6.mp4 nos 3 rascunhos. Regra: video andando = sempre estabilizar antes de acelerar.",
-  "v7": "Cristiano 18/12 ~7h20: grama 'ora tem, ora nao tem' e alturas diferentes: pediu tudo com grama, baixinha e igual. Video da volta: automacao/grama_baixa.py troca a grama alta por grama baixa da foto 05 (so onde ja e gramado, rastreada no chao; faixas de concreto ficam). Foto 02: terra/entulho na frente coberta com a mesma grama baixa (ceu/02g.jpg); o video de 06/12 mostra que esse trecho ja e gramado. Arquivos *_v7.mp4 nos 3 rascunhos.",
-  "v8": "Cristiano 18/12 ~8h: grama com textura/tamanho diferentes entre as cenas; pediu todas iguais. PADRAO UNICO DE GRAMA (vale daqui pra frente): matiz 36, saturacao ~98, textura da foto 05 (grama recem-plantada). grama_baixa.py usa esse padrao no video; foto 02 refeita (frente toda com a mesma grama, brilho como as outras fotos); foto 05 sem o buraco de terra perto da torneira (05g). Arquivos *_v8.mp4 nos 3 rascunhos.",
-  "aprovacao": "Cristiano aprovou 18/12 ~8h40: 152110 agendado com tag aprovado: FB 18:30, TT 19:00, IG 19:31 (v8). Falta so o LITORAL de dia (IG 12:32, TT 14:00, FB 14:30) - tarefa 20h01 de 18/12.",
-  "litoral": "MATERIAL DO CRISTIANO 18/12 ~9h: link 181710 casa 3 quartos em condominio, Caravelas, Armacao dos Buzios = LITORAL de dia (IG 12:32, TT 14:00, FB 14:30). Tarefa 20h01 de 18/12: NAO montar Plano B, so conferir. | Feito 18/12: so fotos da casa VAZIA/verde (Cristiano: 'pode ser a vazia'; fotos brancas mobiliadas e as que parecem do condominio - raia, tenis, academia, rua - NAO usadas; condominio sem confirmar). Rascunhos aguardando aprovacao: IG 12:32 (6b25acbd56327681b0c6a716, Better), TT 14:00 (6b25acbd025ce1998cbc39e0, Storms_Crest), FB 14:30 (6b25acbe54df89886e663d1c, New_Year). PT + espanhol. midia/2026-12-19/181710/.",
-  "litoral_v3": "Cristiano 18/12 ~19h: foto aerea (11) nao ficou legal: removida. Pediu as piscinas: entrou a privativa redonda (foto 08, ceu azul) e a de raia (foto 01, ceu azul) rotulada 'Piscina do condominio' (ele mostrou a foto 1/30; nao e a da casa, que e circular). TT abre com a piscina de raia ('Condominio com piscina em Buzios'), IG abre com a privativa, FB tem as duas no fim. Arquivos *_v3.mp4 nos 3 rascunhos.",
-  "obs_2001": "Tarefa 20h01 (18/12): grade de 19/12 completa no Buffer (material do Cristiano, sem Plano B): 181710 Caravelas/Buzios IG 12:32, TT 14:00, FB 14:30 em rascunho 'aguardando aprovacao' (v3); 152110 FB 18:30, TT 19:00, IG 19:31 agendados 'aprovado'. Nada criado nem alterado.",
-  "checagem_48h": "181657 Caravelas/Buzios (17/12 noite): IG 120 views, 5,9 s, 0 coment (abaixo da metade da ref 420); TT 113, 5,2 s, 1 coment; FB 212 impr. 169549 Cotia (17/12 dia): IG 502, 5,9 s, 3 compart, 2 salvos, 0 coment; TT 217, 1 compart. 181651 Geriba (18/12, ~3h de dados): IG 23, TT 46. Litoral segue fraco no IG; Reels do IG continuam sendo compartilhados sozinhos no FB (via network).",
-  "aprovacao_auto_0701": "07h01 19/12: sem aprovacao do Cristiano ate 7h, aprovei (tag aprovado) e agendei 3 rascunhos do LITORAL 181710 Caravelas/Buzios nos horarios planejados: IG 12:32 (6b25acbd56327681b0c6a716), TT 14:00 (6b25acbd025ce1998cbc39e0), FB 14:30 (6b25acbe54df89886e663d1c). Nenhum outro rascunho de hoje com tag 'aguardando aprovacao'. Push enviado."
- },
- "2026-12-16": {
-  "status": "MATERIAL DO CRISTIANO recebido em 15/12 ~17h. NAO montar Plano B. Grade nova (README topo): 1 LOCAL + 1 LITORAL por rede.",
-  "imoveis": [
-   "LOCAL: 180138 sitio 3.650 m2 Parada Modelo, Guapimirim, R$ 650.000 (link do Cristiano 15/12); 3 quartos (1 suite), piscina, churrasqueira, ducha, vista para as montanhas, IPTU R$ 700/ano. E o sitio da FOTO CAMPEA do Facebook (03/12: 13.080 views no relatorio do Cristiano): no FB repetir o formato foto unica forte (outra foto, preco e bairro na 1a linha, WhatsApp e link logo no comeco). Ultimo uso: FB 03/12; nunca saiu no IG/TT.",
-   "LITORAL: 181596 casa com piscina privativa, Baia Formosa, Armacao dos Buzios, R$ 421.000 (escolhido 15/12 para o organico do litoral; dados e fotos proibidas em trafego_pago_buzios). Serie 'CORTES BUZIOS' (param serie no video_efeitos)."
-  ],
-  "horarios": "IG 12:32 LOCAL 180138 / 19:31 LITORAL = 181578 (RESERVA ja pronta: rascunho aprovado 6b2022623a214aa96fd4c5f2, Cristiano 15/12 ~17h); FB 14:30 LOCAL 180138 (foto unica) / 18:30 LITORAL 181596; TT 14h LOCAL 180138 / 19h LITORAL 181596. 181596 no IG fica para outro dia. Cristiano vai mandar uma FOTO (15/12 ~17h) para escolher a melhor - aguardar e usar a que ele preferir.",
-  "regras": "Novo prompt IG/FB de 15/12 (preco+bairro no 1o quadro, 15-20 s, pergunta de opiniao, comentario fixado, story do dia). NUNCA citar o nome da corretora parceira que aparece no site (contato so do Cristiano).",
-  "posts_local": "Criados 15/12 ~17h20 (rascunhos aguardando aprovacao): IG 12:32 180138 (sitio_180138_IG.mp4, 18 s, Slow_Burn_Instrumental), TT 14h 180138 (sitio_180138_TT.mp4, 13,8 s, Thunderfront), FB 14:30 180138 FOTO UNICA (foto 17, formato da foto campea). Fotos 15 e 23 tem geladeira com marca de cerveja: nao usar. midia/2026-12-16/180138/. A tarefa 20h01 completa SO o litoral (FB 18:30 e TT 19h com 181596; IG 19:31 ja e a reserva 181578).",
-  "aprovacao": "Cristiano 15/12 ~17h29 aprovou: IG 12:32, TT 14h e FB 14:30 do 180138 agendados com tag aprovado; IG 19:31 181578 (reserva) agendado com tag aprovado. Falta so o litoral do FB 18:30 e TT 19h (181596) - tarefa 20h01 cria como rascunho.",
-  "aprovacao_auto_0701": "16/12 07h01: sem resposta ate 7h, aprovados e agendados 2 rascunhos: FB 18h30 181596 e TT 19h 181596. Os outros 4 do dia ja estavam agendados.",
-  "posts_litoral": "Tarefa 20h01 (15/12): criados como RASCUNHO aguardando aprovacao FB 18:30 181596 (6b21c8bbfd8f7c921cd5a6cb, Flex) e TT 19h 181596 (6b21c8bcfd8f7c921cd5a6cd, Natural_Emotions). Legenda PT + espanhol argentino. Grade completa: IG 2, FB 2, TT 2; se nao aprovar ate 7h, a tarefa das 7h01 aprova.",
-  "checagem_48h": "102362 Jd Guapimirim R$ 170 mil: TT 14/12 1.449 views, 8,5 s, 4 coment, 15 compart (4,5x a mediana); IG 13/12 1.291 views, 9 s: CAMPEAO confirmado nas 2 redes. Fracos: captacao TT 96 / IG 22; Cabo Frio TT 90 (3 s) ainda com <24 h.",
-  "mudanca_manha": "Cristiano 16/12 de manha (versao final): nao deixar 2 posts a noite na mesma rede. Dia: IG 12:32 181578 Cabo Frio, TT 14:00 e FB 14:30 181596 Buzios. Noite: sitio 180138 (R$ 650 mil) sozinho: FB 18:30 (foto), TT 19:00, IG 19:31. Reel IG do 181596 (18,4 s, Steady) foi gerado mas NAO usado nem enviado.",
-  "troca_0914": "Cristiano 16/12 09h14: Buzios no IG e Cabo Frio no FB. IG 12:32 = 181596 (video FB, Flex); FB 14:30 = 181578 (video IG v8, Ritmo; ja tinha saido no FB em 15/12, excecao pedida por ele). Motivo dele: Instagram tem mais potencial de venda.",
-  "capa_ig": "Cristiano 16/12 escolheu a foto da casa + coqueiro + piscina (foto 02 do site) e pediu melhoria: melhorar_foto.py (clareia a sombra, so luz/cor, nada gerado). Video final casa_181596_IG_v4.mp4: abre com a piscina (03), termina com a foto dele; capa em 12,8 s."
- },
- "2026-12-17": {
-  "status": "GRADE PRONTA E APROVADA pelo Cristiano em 16/12 ~16h54: 6 posts agendados no Buffer com a tag aprovado. NAO montar Plano B nem criar posts novos.",
-  "imoveis": [
-   "LITORAL: 181657 casa Caravelas, Armacao dos Buzios",
-   "LOCAL: 169549 casa duplex Cotia, Guapimirim"
-  ],
-  "posts": "LOCAL de dia: IG 12:32 169549 (6b22df61b08f9431c3f3dfe0, Break_It), TT 14:00 169549 (6b22df6295cc2090e9e16da7, Countless), FB 14:30 169549 (6b22df6295cc2090e9e16da9, 7_Belo). LITORAL a noite: FB 18:30 181657 (6b22df63b08f9431c3f3e06a, Steady), TT 19:00 181657 (6b22df6495cc2090e9e16dc9, Canyons), IG 19:31 181657 (6b22df64e64d65e1b9ad4f86, Driftwood_Hymn). midia/2026-12-17/.",
-  "confirmar": "169549: site diz 'a partir de R$ 650.000' no topo e R$ 649.000 sem piscina / R$ 679.000 com piscina na descricao; status 'Em Obras' com fotos de casa pronta. Posts usam 'a partir de R$ 650 mil'. Fotos 74-99 sao projeto 3D/plantas: NAO usar.",
-  "troca_videos": "Cristiano: o video com a melhor edicao vai sempre para o Instagram. 181657: o video casa_181657_FB (Steady, abre com a piscina) foi para o IG 19:31 e o casa_181657_IG (Driftwood_Hymn) para o FB 18:30. 169549 ficou como estava.",
-  "obs_2001": "Tarefa 20h01 (16/12): grade de 17/12 conferida no Buffer: 6 posts agendados com tag aprovado (IG 12:32/19:31, TT 14h/19h, FB 14:30/18:30). Precos de 169549 e 181657 conferidos no site. Nada criado nem alterado.",
-  "checagem_48h": "Litoral fraco no IG: 15/12 Cabo Frio 82 views e Marina 76 (ref 420, abaixo da metade); TT Cabo Frio 178 e 170; 0 comentarios. Desde 08/12 no IG (venda): Guapimirim mediana ~640 views (6 posts), litoral ~181 (5 posts ate 15/12). 102362 R$ 170 mil: TT 2.148, IG 1.312 (campeao). Sugerido ao Cristiano (aguardando resposta): imovel LOCAL no IG 19:31 e litoral 12:32 a partir de 18/12.",
-  "alerta_fb_duplicado": "Os Reels do IG estao sendo compartilhados sozinhos no Facebook (posts via 'network' no Buffer desde 11/12): o FB recebe ate 4 posts/dia e o mesmo imovel 2x no dia. Avisado ao Cristiano em 16/12 para decidir: desligar o compartilhamento automatico no app do Instagram ou parar de criar posts proprios do FB."
- },
- "2026-12-18": {
-  "status": "GRADE PRONTA E APROVADA pelo Cristiano em 17/12 ~21h35: 6 posts agendados no Buffer com a tag aprovado. NAO montar Plano B nem criar posts novos.",
-  "imoveis": [
-   "LOCAL (de dia, pedido dele): 181648 sitio Marapora, Cachoeiras de Macacu, R$ 650.000",
-   "LITORAL (a noite, pedido dele): 181651 casa Geriba, Armacao dos Buzios, R$ 2.850.000"
-  ],
-  "posts": "LOCAL de dia: IG 12:32 181648 (6b23dbbc1e8362c51a424b20, Cotton_Sky), TT 14:00 (6b23dbbce9982472682275d2, Suns), FB 14:30 (6b23dbbd1628344e26791bef, Gentle_The_Road). LITORAL a noite (v2, 5 suites): FB 18:30 181651 (6b23d86e1628344e26782b93, Better_With_You), TT 19:00 (6b23d86e3d798ec344de2584, Tailgate_Riff), IG 19:31 (6b23d86d1628344e26782b92, You_For_The_Summer). midia/2026-12-18/.",
-  "confirmar": "181651: Cristiano confirmou 5 SUITES (site ainda diz 4 no titulo/descricao); falta documentacao/financiamento e se permite temporada. 181648: Cristiano 17/12: citar so 'escritura publica' e NAO citar financiamento; falta a distancia do Rio.",
-  "obs_2001": "Tarefa 20h01 (17/12): grade de 18/12 conferida no Buffer: 6 rascunhos com tag 'aguardando aprovacao' (IG 12:32/19:31, TT 14h/19h, FB 14:30/18:30). Precos e dados de 181648 e 181651 batem com o site (181651: ficha diz 5 suites, titulo e descricao ainda dizem 4). Quadros dos 6 videos hospedados revisados por amostragem. Nada criado nem alterado no Buffer.",
-  "checagem_48h": "180138 sitio Parada Modelo R$ 650 mil (16/12): IG 19:31 1.706 views, 9,1 s, 2 coment, 15 compart, 6 salvos (4x a ref); TT 19h 2.117 views, 9,8 s, 4 coment, 27 compart (6,6x a mediana): CANDIDATO A CAMPEAO. 181596 Buzios: IG 286 (4,8 s, 0 coment), TT 210 (4,7 s, 2 coment). 169549 Cotia (17/12, so ~3h30 de dados): IG 237, TT 106. FB, medido so poucas horas apos o post: proprios 54 e 22 impressoes; Reels compartilhados pelo IG 282 e 124.",
-  "aprovacao": "Cristiano aprovou tudo em 17/12 ~21h35 (resposta a tarefa 20h01). Agendados com tag aprovado: IG 12:32, TT 14:00 e FB 14:30 do 181648; FB 18:30, TT 19:00 e IG 19:31 do 181651.",
-  "inversao_horarios": "Cristiano 17/12 ~23h30: inverter (litoral de dia, local a noite), ja valendo em 18/12. Remarcados: 181651 Geriba IG 12:32, TT 14:00, FB 14:30; 181648 sitio FB 18:30, TT 19:00, IG 19:31. Mesmos ids, tag aprovado.",
-  "aprovacao_auto_0701": "07h01 18/12: nenhum rascunho de hoje com tag 'aguardando aprovacao' no Buffer (Cristiano ja aprovou e agendou os 6 em 17/12 ~21h35). Nada aprovado nem alterado."
- },
- "2026-12-20": {
-  "status": "PEDIDO DO CRISTIANO 19/12 ~21h40: SO a campea 179903 (casa com piscina R$ 260 mil, Parada Ideal), 1 post por rede SO NESTE DIA (ele: 'nao e regra'), com a estrategia nova (bairro+preco nos 2 primeiros s, pergunta de opiniao com preco aberto, sem chute do preco, 15-20 s, selo, acervo). Horarios: FB 18:30, TT 19:00, IG 19:31. 181577 e 177730 (Plano B) cancelados.",
-  "bloqueio": "CDN de fotos cdn.vivalisto.com.br em 503 desde 19/12 20h04; retentativas de hora em hora. Fallback as 07h: trechos limpos dos videos midia/2026-12-02/179903 e 2026-12-04/179903. | Resolvido 19/12 ~22h: Cristiano pediu 'usa as fotos que ja tem'. Videos montados com trechos sem texto do video de 02/12 (rotulos antigos cobertos por tarja azul com rotulo novo), script w/c179903/montar.py (nao versionado).",
-  "dados_site": "R$ 260.000; terreno de esquina 906 m2; 180 m2 privativa; 1 quarto; piscina privativa; mobiliada; aceita pet; vista para a montanha; poco artesiano; varanda; cozinha gourmet; cessao de direitos, SEM RGI (posse, pode usucapir), NAO aceita financiamento.",
-  "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b272bdc8853afb10bfae43f (B estilo de vida, 1 ou 2, Rise), TT 19:00 6b272bdc425e7504c470d928 (preco no 1o quadro, SIM/NAO, Mere_Wax), IG 19:31 6b272bdbba690c34a10fe192 (A preco, barato ou caro, Golden_Baile). midia/2026-12-20/179903/.",
-  "aprovacao": "Cristiano aprovou 19/12 ~22h15: FB 18:30, TT 19:00, IG 19:31 agendados com tag aprovado. Nada a fazer na aprovacao automatica das 07h01.",
-  "aprovacao_auto_0701": "07h01: nada aprovado pela rotina; nenhum rascunho pendente. Os 3 posts do 179903 já estavam aprovados e agendados (FB 18:30, TT 19:00, IG 19:31)."
- },
- "2026-12-21": {
-  "status": "PLANO B 20h01 (sem material do Cristiano). Teste 1 post/dia, dia de GUAPIMIRIM.",
-  "escolhido": "177730 (cond. Limoeiro, 4q, 204 m2, R$ 348.000 no anuncio x R$ 360.000 na descricao: confirmar) - NAO feito: CDN de fotos cdn.vivalisto.com.br em 503 desde 20/12 20h05 (retentativas ate 21h20).",
-  "feito": "175672 casa ja alugada Cotia R$ 325.000 (NOVA RODADA, campeao de referencia), video com as filmagens de 05/12. Rascunhos aguardando aprovacao: FB 18:30 6b28705b544619e1604aa3ea, TT 19:00 6b28705c69ca630ae25f0e66, IG 19:31 6b28705c1ade8fa540d341e9. midia/2026-12-21/175672/.",
-  "aprovacao_auto_0701": "21/12 07h01: sem resposta ate 7h, aprovados e agendados 3 rascunhos do 175672: FB 18h30, TT 19h, IG 19h31.",
-  "checagem_48h": "Busios 181710 de dia (19/12) IG 188 views/3,6 s e TT 186, 0 coment.; Guapimirim a noite 152110 IG 986 / TT 532 e 181648 IG 1.086 / TT 611: noite de Guapimirim segue forte.",
-  "troca_cristiano": "21/12 ~11h45: Cristiano pediu TROCAR o post de hoje (175672, ja agendado FB 18:30/TT 19:00/IG 19:31) pelo sitio 105466 (chacara Limoeiro, R$ 1.499.000, 21.962 m2, 2 trilhas p/ cachoeira, piscina) e INCLUIR uma cena do Rio Soberbo ('grande potencial'). Bloqueio: CDN de fotos ainda 503 (0/59 fotos) e site nao cita o Rio Soberbo; pedi a ele fotos/videos do sitio e do rio + confirmar a relacao do rio com o sitio. 175672 continua agendado ate a troca ficar pronta.",
-  "troca_feita": "21/12 ~12h30: material do Cristiano (4 videos + prints do site) -> sitio 105466 com Rio Soberbo. Os 3 posts (mesmos IDs: FB 6b28705b544619e1604aa3ea 18:30, TT 6b28705c69ca630ae25f0e66 19:00, IG 6b28705c1ade8fa540d341e9 19:31) agora tem o video/legenda do 105466, voltaram a RASCUNHO com tag aguardando aprovacao. midia/2026-12-21/105466/. Se aprovar: tag aprovado + agendar no mesmo horario.",
-  "aprovacao": "Cristiano 21/12 ~12h45: \"agora sim, e assim que eu gosto\", APROVOU o sitio 105466: FB 18:30, TT 19:00, IG 19:31 agendados com tag aprovado. Estilo registrado no topo do README."
- },
- "2026-12-22": {
-  "status": "PLANO B 20h01 (sem material do Cristiano). Teste 1 post/dia, dia de BUZIOS/LAGOS (a noite).",
-  "imovel": "181593 casa vista mar, Ferradura, Armacao dos Buzios, R$ 2.090.000 (NOVO). CDN de fotos voltou a funcionar em 21/12 20h.",
-  "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b29b28c14f5e292b150f6ba, TT 19:00 6b29b28d0c4260396de286bb, IG 19:31 6b29b28d0c4260396de286bd. midia/2026-12-22/181593/.",
-  "checagem_48h": "179903 (20/12) IG 1.954 views/7,7 s/11 salvos (4,6x a ref), FB 404 impr./12 cliques, TT 260 views/5,4 s; 0 comentarios no IG e TT apos 24 h. 105466 (21/12) ainda sem dados.",
-  "analise_semanal_2026-12-21": "14-20/12: Guapimirim/serra a noite segue muito acima (180138 TT 11.255 / IG 2.129; 179903 IG 1.954; 152110 IG 1.477; 181648 IG 1.111) x Buzios/Cabo Frio de dia IG 118-319 views, 3,7-6 s. Comentarios caem: 0 no 179903. 22/12 e o 1o Buzios a noite do teste: comparar na segunda 28/12.",
-  "aprovacao_auto_0701": "07h01: sem aprovacao do Cristiano ate 7h; aprovei e agendei 3 posts do 181593 (Ferradura, Buzios): FB 18:30 6b29b28c14f5e292b150f6ba, TT 19:00 6b29b28d0c4260396de286bb, IG 19:31 6b29b28d0c4260396de286bd (tag aprovado). Push enviado."
- },
- "2026-12-23": {
-  "status": "GRADE PRONTA E APROVADA (material do Cristiano 22/12). NAO montar Plano B nem criar posts novos para 23/12.",
-  "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b2a7ddbcc1f5b7f8251e422, TT 19:00 6b2a7ddb38914ac607b12f76, IG 19:31 6b2a7ddc38914ac607b12f86. midia/2026-12-23/174569/. Configs em automacao/estilo_2312_174569/.",
-  "estabilizacao": "DJI com gimbal ja estavel: estabilizar.py medido em v3/v6 nao melhorou de forma clara (v6 piorou no eixo y); usados os originais em 60 fps (camera lenta mais suave). estabilizar.py agora mantem o fps original.",
-  "obs": "Cristiano abriu outra conversa para o mesmo video; pediu para fazer aqui. Conferir se a outra nao criou posts duplicados para 23/12.",
-  "v2": "Cristiano 22/12 ~10h50: faltou a cena ENTRANDO NA CASA (importante): nova cena 'Entrando na casa' = caminhada ate a porta de vidro (video 1) ACELERADA com lento na porta, e 'atravessar a porta' (zoom) para dentro da sala. Resto aprovado por ele. v2 nos 3 rascunhos (mesmos IDs): IG 20,9 s, FB 22 s, TT 15,9 s. midia/2026-12-23/174569/*_v2.mp4.",
-  "v3": "Cristiano 22/12 ~11h30 mandou o video real de ENTRADA pela porta da frente (DJI_20261222_092722). Ordem pedida: frente > entrando (rapido, lento ao ver a sala) > take dentro da sala > indo pra cozinha (rapido, lento) > resto igual. Estabilizacao total: estabilizar.py (sigma 70, zoom 1.08) usado onde melhorou (fachada, entrada, cozinha, torneira, serra); sala/banheiro/quartos ficaram com o original do gimbal (estabilizar.py e vidstab pioraram, paredes lisas sem ponto para rastrear). v3 nos 3 rascunhos (mesmos IDs): IG 22,9 s, FB 22 s, TT 15,9 s.",
-  "v4_v5": "Cristiano 22/12 13h06: pedaco de janela 'fantasma' na borda (borda espelhada da estabilizacao). estabilizar.py corrigido: zoom automatico (0 = auto, ate 1.20) e correcao reduzida no quadro que deixaria borda; nunca mais BORDER_REFLECT. Depois pediu o take da TORNEIRA GOURMET tambem no FB e TT. Final nos rascunhos (mesmos IDs): IG v4 22,9 s, FB v5 24,3 s, TT v5 17,3 s.",
-  "aprovacao": "Cristiano APROVOU em 22/12 ~13h40: FB 18:30, TT 19:00, IG 19:31 agendados com tag aprovado (IG v4, FB v5, TT v5). Nada a fazer na aprovacao automatica das 07h01.",
-  "obs_2001": "Tarefa 20h01 (22/12): grade de 23/12 conferida no Buffer: so os 3 posts aprovados do 174569 (FB 18:30, TT 19:00, IG 19:31), sem duplicata da outra conversa. Nada criado nem alterado.",
-  "checagem_48h": "179903 (20/12, campeao): IG 2.259 views, 8,1 s, 16 compart, 13 salvos (5x a ref 420); TT 342 views, 6 s, 3 compart. 105466 sitio Limoeiro (21/12): IG 509 views, 6,7 s; TT 291 views, 7,5 s; FB 321/278 alcance. 0 comentarios nos 6 posts com mais de 24 h -> na proxima grade usar pergunta de chute do preco com contagem (tipo do Reel vencedor). 181593 Buzios (22/12) ainda sem metricas.",
-  "facebook": "Cristiano 22/12 ~20h15: Instagram ja posta automatico no Facebook; nao fazer video/post separado no FB. FB 18:30 do 174569 (6b2a7ddbcc1f5b7f8251e422) voltou para rascunho SEM tag (nao agendar). O FB do 181593 de 22/12 18:30 ja tinha saido.",
-  "v6": "Cristiano 22/12 ~22h: incrementar com ULTIMA UNIDADE DISPONIVEL (dado dele), 'pode ser sua oportunidade deste ano', 'realize o sonho / pode ser sua ja' e musica mais chamativa. IG v6 19,3 s (Encendio 152 bpm, gancho 'ULTIMA UNIDADE no Centro'), TT v6 18,3 s (Countless 161 bpm). Legendas IG/TT atualizadas. Continuam agendados com tag aprovado (IG 19:31, TT 19:00).",
-  "v7": "Cristiano 22/12 ~22h20: trocar SO a musica do video 2 (TikTok). TT v7 = mesmo video com Black_Fang (152 bpm). Countless fora.",
-  "v7_ig": "Cristiano 22/12 ~22h25: IG so troca de musica, 'parecida' com a do TT (Black Fang). Comparacao de audio no acervo meta: mais parecidas Encendio (ja usada) e Birth_Of_An_Era -> IG v7 com Birth_Of_An_Era. Agendado 19:31 com tag aprovado.",
-  "fb_retirado": "Cristiano 23/12 manha: FB 18:30 (6b2a7ddbcc1f5b7f8251e422) voltou para RASCUNHO a pedido dele (IG ja compartilha no FB). Ficam so TT 19:00 e IG 19:31.",
-  "aprovacao_auto_0701": "07h01 23/12: nada aprovado. Unico rascunho de hoje (FB 18:30 6b2a7ddbcc1f5b7f8251e422) esta sem a tag 'aguardando aprovacao' (retirado pelo Cristiano), ignorado. TT 19:00 e IG 19:31 ja agendados, nao mexidos."
- },
- "2026-12-24": {
-  "status": "TROCA DO CRISTIANO 23/12 ~20h20: em 24/12 sai o VIDEO DE NATAL da Imobiliaria Cortes (TT 19:00 6b2c58f519ced2050a7b522a, IG 19:31 6b2c58f6f4651c6202c02082, tag aguardando aprovacao). O 181599 fica GUARDADO para outro dia ('deixa esse video ai que a gente pode usar futuramente'): rascunhos 6b2c56becf4001168b3dc1ae (TT) e 6b2c56bf19ced2050a7a92fe (IG) SEM TAG, NAO aprovar nem agendar na 07h01; quando for usar, reagendar e voltar a tag.",
-  "imovel": "181599 casa com piscina, Alto da Rasa, Armacao dos Buzios, R$ 679.000 (NOVO).",
-  "posts": "Rascunhos 'aguardando aprovacao': TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe. midia/2026-12-24/181599/.",
-  "confirmar": "Quartos: ficha 6 dorm (2 suites) x descricao 6 no terreo + 2 no 2o andar. Bairro: ficha 'Alto da Rasa' x titulo 'Alto da Boa Vista'.",
-  "checagem_48h": "181593 Buzios (22/12): IG 204 views/4,2 s/0 coment (abaixo da metade da ref 420), TT 180/4,8 s/1 coment. 105466 (21/12): IG 649/6,7 s, TT 380/7,0 s, 0 coment IG. 174569 (23/12) sem dados ainda. Ajuste: Buzios de faixa media (R$ 679 mil) com preco + bairro no 1o quadro sobre a piscina, em vez de alto padrao com vista.",
-  "natal": "automacao/natal_anim.py (HTML animado: fundo azul da marca, neve, cordao de luzes, estrela, casa, logo dourada). IG 25,8 s New_Year (meta, 144 bpm); TT 27,3 s Unglitched_Now (tiktok, 136 bpm). Pediu 'musica de Natal': nao ha musica de Natal no acervo e a busca de audio do Instagram pelo Buffer exige reconectar o canal pelo Facebook Login; avisado. midia/2026-12-24/natal/.",
-  "natal_v2": "Cristiano 23/12 ~20h40: gostou, pediu LETRAS MAIORES e uma CASINHA mais bonita/chamativa, mesma musica. v2: letras ~30% maiores, casinha de Natal ilustrada (telhado vermelho com neve, chamine com fumaca, janelas acesas, guirlanda, pisca-pisca, pinheiro e presentes). Mesmos rascunhos (TT 6b2c58f519ced2050a7b522a, IG 6b2c58f6f4651c6202c02082) com *_v2.mp4.",
-  "natal_v3": "Cristiano 23/12 ~20h55: pediu gorro de Papai Noel na logo e bolinhas de Natal no finalzinho, 'pra ver se fica no estilo'. v3 (*_v3.mp4) nos mesmos rascunhos; v2 continua hospedada se ele preferir.",
-  "natal_v4": "Cristiano 23/12 ~22h50: gorro ao contrario (espelhado) para encaixar na logo + neve caindo e grudando na logo e no gorro. v4 (*_v4.mp4) nos mesmos rascunhos (TT 6b2c58f519ced2050a7b522a, IG 6b2c58f6f4651c6202c02082).",
-  "natal_v5": "Cristiano 23/12 ~23h: '2027' em destaque, maior, brilhando e aumentando/diminuindo. v5 (*_v5.mp4): 2027 em 270 px, dourado com brilho passando, glow e pulso na batida, estrelinhas cintilando. Mesmos rascunhos.",
-  "aprovacao": "Cristiano APROVOU a v5 do Natal em 23/12 ~23h: TT 19:00 (6b2c58f519ced2050a7b522a) e IG 19:31 (6b2c58f6f4651c6202c02082) agendados com tag aprovado. Nada a fazer na aprovacao automatica das 07h01. 181599 segue guardado (rascunhos sem tag).",
-  "aprovacao_auto_0701": "07:01 nada aprovado: posts de Natal (TT 19:00 6b2c58f5..., IG 19:31 6b2c58f6...) ja estavam agendados; rascunhos 181599 sem tag ficaram como estao, conforme pedido do Cristiano.",
-  "natal_clientes_amigos": "Cristiano 24/12 ~00h: video de Natal SO para clientes e amigos, sem anuncio de imovel, mesmo ritmo, mesmas musicas (New_Year IG / Unglitched_Now TT). MODO=proprietarios natal_anim.py. midia/2026-12-24/natal_clientes_amigos/. Nao agendado: aguardando ele dizer onde e quando usar."
- },
- "2026-12-25": {
-  "status": "PEDIDO DO CRISTIANO 23/12 ~23h10: em 25/12 NADA de video de imovel; video de interacao 'Qual e o seu sonho para 2027? Comenta 1, 2 ou 3' no visual de Natal. Ele aprova no dia 25. NAO montar Plano B para 25/12.",
-  "posts": "Rascunhos 'aguardando aprovacao': TT 19:00 6b2c7ec03bd26f9f1311f9fd, IG 19:31 6b2c7ec1f4651c6202cb7d49. midia/2026-12-25/sonho2027/. Gerado com MODO=sonho automacao/natal_anim.py (fotos reais: 181596/01 casa com piscina Baia Formosa, 180138/01 sitio Parada Modelo, 181593/05 vista mar Ferradura). Musicas iguais as do Natal (ele gostou): New_Year (IG), Unglitched_Now (TT).",
-  "comentario_fixar": "Feliz Natal! 🎄 Qual e o seu sonho para 2027: 1, 2, 3 ou 4? Todos estao a venda: detalhes no WhatsApp (21) 97662-0027",
-  "v2": "Cristiano 23/12 ~23h30: 4 opcoes, todos no MESMO tamanho de quadro: 1 casa com piscina (181596, Baia Formosa), 2 sitio na natureza (180138, Parada Modelo), 3 SITIO COM CACHOEIRA DENTRO em Guapimirim (foto dele; recortada so na cachoeira para tirar 2 pessoas da foto; bairro/codigo nao informados), 4 CASA COM VISTA PRA PRAIA (foto dele; cidade/bairro nao informados -> selo 'Regiao dos Lagos-RJ'). *_v2.mp4 nos mesmos rascunhos. Fotos dele nao versionadas (natal/f2b.jpg, f3b.jpg). Gerar: MODO=sonho OPS='[[num,titulo,local,foto],...]' natal_anim.py.",
-  "obs_2001": "Tarefa 20h01 (24/12): grade de 25/12 conferida no Buffer: so os 2 rascunhos do sonho 2027 v2 (TT 19:00 6b2c7ec03bd26f9f1311f9fd, IG 19:31 6b2c7ec1f4651c6202cb7d49, tag aguardando aprovacao), sem duplicata. Pedido do Cristiano: sem Plano B em 25/12. Nada criado nem alterado.",
-  "aprovacao": "Cristiano 24/12 ~21h40 ('pode aprovar'): sonho 2027 v2 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2c7ec03bd26f9f1311f9fd, IG 19:31 6b2c7ec1f4651c6202cb7d49 (Reel normal, nao e de imovel). Nada a fazer na 07h01.",
-  "aprovacao_auto_0701": "07h01 25/12: nenhum rascunho do dia com tag 'aguardando aprovacao' no Buffer (os 2 do sonho 2027 ja tinham sido aprovados/agendados pelo Cristiano em 24/12 ~21h40). Nada aprovado nem alterado."
- },
- "2026-12-26": {
-  "status": "MATERIAL DO CRISTIANO 24/12. Cristiano 24/12 ~20h50: o DUPLEX DE R$ 249 MIL vai no SABADO 26/12 (TT 19:00 / IG 19:31, mesmos IDs). NAO montar Plano B para 26/12.",
-  "imovel": "Casa duplex em Guapimirim, R$ 249.000, ULTIMA UNIDADE, 2 quartos, a 2 min do rio/cachoeira (Cristiano: 'ver qual dos dois fica melhor' -> IG 'cachoeira', TT 'rio', teste A/B). Sem codigo/bairro informados: selo so 'Guapimirim-RJ'.",
-  "posts": "Rascunhos 'aguardando aprovacao': TT 19:00 6b2daeaf9b795f9a8dd2edae (14,1 s, Storms_Crest), IG 19:31 6b2daeb03b7750b7ea54d428 (16,5 s, Rise_Up). midia/2026-12-27/duplex249/. Configs automacao/estilo_2712_duplex249/.",
-  "confirmar": "Bairro, codigo do site, se aceita financiamento; ha um objeto vermelho na pia da cozinha (aparece 1,9 s).",
-  "aprovacao": "Cristiano 24/12 ~21h30 ('vc consegue fazer o reel de teste' + 'ja deixa aprovado' + 'e o de sabado 249 mil'): duplex 249 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2daeaf9b795f9a8dd2edae, IG 19:31 6b2daeb03b7750b7ea54d428 agora como REEL DE TESTE (trialReelGraduationStrategy automatic). Nada a fazer na 07h01.",
-  "obs_2001": "Tarefa 20h01 (25/12): grade de 26/12 conferida no Buffer: so os 2 posts aprovados/agendados do duplex 249 (TT 19:00 6b2daeaf9b795f9a8dd2edae, IG 19:31 6b2daeb03b7750b7ea54d428), sem duplicata. Pedido do Cristiano: sem Plano B em 26/12. Nada criado nem alterado.",
-  "checagem_48h": "174569 (23/12): IG 1.797 views/6,3 s/12 compart/2 salvos (4,3x a ref 420 -> candidato a campeao), 0 comentarios no IG apos 24 h; TT 388 views/7,2 s/2 coment; FB 176 alcance/4 cliques. Natal (24/12): TT 84 views/1,9 s (abaixo da metade da ref 320), IG ainda sem dados consolidados (4 views). Sonho 2027 (25/12) sem dados. Grade de 26/12 ja aprovada pelo Cristiano: sem ajuste."
- },
- "2026-12-27": {
-  "status": "Cristiano 24/12 ~20h50: BUZIOS (181599 v2) vai no DOMINGO 27/12 (TT 19:00 6b2c56becf4001168b3dc1ae / IG 19:31 6b2c56bf19ced2050a7a92fe, Reel de teste). NAO montar Plano B para 27/12.",
-  "reaproveitar": "Rascunhos prontos do 181599 (casa com piscina Alto da Rasa, Buzios, R$ 679 mil), guardados de 24/12, SEM TAG: TT 6b2c56becf4001168b3dc1ae, IG 6b2c56bf19ced2050a7a92fe. Usar primeiro (regra 'reaproveitar o que ja esta pronto'): mover para 26/12 TT 19:00 / IG 19:31, tag aguardando aprovacao. Confirmar com o Cristiano os dados de quartos (ficha 6 x descricao 6+2) e bairro (Alto da Rasa x Alto da Boa Vista).",
-  "feito": "Cristiano 24/12 ~20h30 (apos relatorio Windsor 30 dias: Buzios 105-372 de alcance x Guapimirim noite ~1.000+): BUZIOS E PRIORIDADE, SO ORGANICO. Novos ganchos aprovados ('vamos fazer isso'): mar/praia ou distancia da praia no 1o quadro, preco acessivel, POV fim de semana, comparacao Buzios x Guapimirim (1 ou 2), fato raro, potencial de temporada; Reel de TESTE (trialReelGraduationStrategy automatic) em todo Reel de Buzios; 1a linha da legenda com busca 'Casa a venda em Buzios RJ' + bairro; 12-15 s. 181599 refeito (v2): IG 14,6 s gancho 'A 5 min da Praia da Marina' + trial reel, 19:31; TT 14,1 s 'POV: sabado de manha na sua casa em Buzios', 19:00. Mesmos IDs (IG 6b2c56bf19ced2050a7a92fe, TT 6b2c56becf4001168b3dc1ae), tag aguardando aprovacao. Configs automacao/estilo_2612_181599_*.json. Quartos (6 x 6+2) e bairro (Alto da Rasa x Alto da Boa Vista) ainda sem confirmacao.",
-  "obs_aprovacao": "24/12 ~21h30: 181599 tinha sido agendado por engano em 26/12; voltou para RASCUNHO em 27/12 (TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe, trial reel) com tag aguardando aprovacao. Cristiano ainda nao aprovou.",
-  "aprovacao": "Cristiano 24/12 ~21h35 ('parece uma boa ideia'): 181599 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe (reel de teste). Nada a fazer na 07h01. Quartos/bairro seguem sem confirmacao."
- }
+  "2026-12-07": {
+    "status": "GRADE PRONTA E APROVADA pelo Cristiano em 06/12 (links enviados por ele). NAO montar Plano B nem criar posts novos para este dia.",
+    "imoveis": [
+      "168257 terrenos Limoeiro",
+      "171052 casa condominio Iconha"
+    ],
+    "posts": "6 posts (2 imoveis x 3 redes) agendados no Buffer com a tag aprovado"
+  },
+  "2026-12-08": {
+    "status": "GRADE PRONTA E APROVADA pelo Cristiano em 07/12 (material enviado por ele). NAO montar Plano B nem criar posts novos para este dia.",
+    "imoveis": [
+      "169467 casa Centro ALUGUEL (excecao do Cristiano)",
+      "49230 sitio 6 lagos (fotos/videos dele)",
+      "175672 Cotia (TT reaproveitado + FB rascunho aprovado)"
+    ],
+    "posts": "7 posts agendados no Buffer com a tag aprovado: IG 12h30 e 19h30, TT 13h30 (175672), 17h30 (49230) e 19h (171052 Iconha, trocado com o TT do aluguel que saiu em 07/12 19h30 a pedido do Cristiano), FB 18h e 20h30. Reel 10h do 178503 voltou para rascunho (pedido dele).",
+    "pendente": "IG 49230 19h30 saiu com a versao 1 (fotos); versao 2 (video panoramico) hospedada em midia/2026-12-08/49230/sitio_6lagos_49230_IG_v2_video.mp4 caso ele prefira"
+  },
+  "2026-12-09": {
+    "status": "MATERIAL DO CRISTIANO recebido em 08/12 ~19h (2 links do site). Montar grade de 09/12 com eles + campeao 179903 (TT 14h + IG 19h30). NAO montar Plano B.",
+    "imoveis": [
+      "169476 casa duplex Bananal",
+      "171047 sitio Cadetes Fabres",
+      "179903 campeao (plano aprovado)"
+    ],
+    "obs": "TT 19h de 09/12 ja ocupado pelo 49230 (remarcado no Buffer).",
+    "posts": "Rascunhos criados 08/12 (aguardando aprovacao): TT 12h 169476, IG 13h 171047, FB 14h30 169476, FB 18h30 171047; TT 10/12 12h 171047. 179903 (TT 14h + IG 19h30) PENDENTE: fotos com logo nova, remocao falhou; pedi ao Cristiano as fotos sem logo.",
+    "obs_2001": "Tarefa 20h01 (08/12): grade de 09/12 conferida no Buffer (5 rascunhos + TT 19h 49230 aprovado). Vagas TT 14h e IG 19h30 (179903) continuam sem foto limpa. Substituto testado: 49325 (casa nova Cotia R$ 459 mil) - logo nova NAO sai (remover_logo_nova e teste por variancia deixam mancha). Nenhum post criado. Aguardando fotos sem logo do 179903 (ou 49325) do Cristiano.",
+    "aprovacao": "Cristiano aprovou tudo em 08/12 ~20h50: TT 12h 169476, IG 13h 171047, FB 14h30 169476, FB 18h30 171047 e TT 10/12 12h 171047 agendados com tag aprovado. Vagas TT 14h e IG 19h30 (179903) seguem aguardando fotos sem logo.",
+    "ig_1930": "Cristiano aprovou 08/12 ~23h: IG 19h30 = 176046 riacho v3 (30 s, musica Uncanny), agendado com tag aprovado.",
+    "tt_1400": "Cristiano 08/12 ~23h: TikTok de 09/12 fica so com os 2 (12h 169476 e 19h 49230). Vaga das 14h NAO sera preenchida; 179903 fica para outro dia quando ele mandar fotos sem logo."
+  },
+  "2026-12-10": {
+    "status": "MATERIAL DO CRISTIANO recebido em 09/12 (2 links do site). Montar grade de 10/12 com eles. NAO montar Plano B.",
+    "imoveis": [
+      "169955 casa alto padrao Bananal (campeao)",
+      "177083 propriedade Cotia"
+    ],
+    "obs": "TT 14h de 10/12 ja ocupado pelo 171047 (aprovado). Horarios: IG 13h+19h30, FB 14h30+18h30, TT 14h+19h (2 por dia).",
+    "posts": "Rascunhos criados 09/12 ~20h (aguardando aprovacao): IG 13h 177083, FB 14h30 169955, FB 18h 177083, TT 19h 177083, IG 19h30 169955. TT 14h 171047 ja aprovado.",
+    "aprovacao": "Cristiano aprovou tudo em 09/12 ~20h25 (177083 versao investidor + 169955). Agendados com tag aprovado: IG 13h 177083, TT 14h 171047, FB 14h30 169955, FB 18h 177083, TT 19h 177083, IG 19h30 169955."
+  },
+  "2026-12-11": {
+    "captacao": {
+      "status": "Cristiano (10/12): tem 1 video pronto da campanha de CAPTACAO DE PROPRIETARIOS para postar em 11/12 nas 3 redes. Aguardando o arquivo dele.",
+      "vagas_reservadas": "Todas as vagas de 11/12 ocupadas pela captacao.",
+      "escopo": "SO PARA ESTE VIDEO de captacao (Cristiano 10/12). NAO e regra: nao muda a estrategia, as cidades, as cores, as legendas nem os horarios dos posts de imoveis. Volta a valer so quando ele falar de novo no 'prompt de divulgacao'.",
+      "regras_deste_video": "Captacao (nao e anuncio de comprador): Imobiliaria Cortes + CRECI/RJ 9433-J + Cristiano Cortes CRECI 78491; WhatsApp https://wa.me/5521976620027?text=Quero%20anunciar%20meu%20imovel%20com%20a%20Imobiliaria%20Cortes; regiao Guapimirim, Mage, Teresopolis e Armacao dos Buzios; nunca prometer venda, prazo ou resultado; hashtags IG/FB #guapimirim #mage #teresopolis #buzios #imobiliariacortes.",
+      "posts": "Rascunhos 10/12 (aguardando aprovacao). Pico (video V1, mais chance de viralizar): TT 19h, IG 19h30, FB 20h30. Pico menor (arte P2 'sozinho x com a Cortes'): IG 12h30 (foto feed), TT 14h (foto 9:16), FB 14h30 (foto)."
+    },
+    "status": "MATERIAL DO CRISTIANO entregue em 10/12 (campanha de captacao: video V1 + arte P2). Grade de 11/12 COMPLETA com ele. NAO montar Plano B nem criar posts de imoveis para 11/12.",
+    "obs_2001": "Tarefa 20h01 (10/12): grade de 11/12 conferida no Buffer (6 posts da captacao, todos agendados com tag aprovado). Nenhum post criado. Checagem 48h: TikTok muito abaixo da referencia (169476 147 views/4,9 s; 49230 166/5,1 s; 171047 e 177083 ainda 0 no Buffer); 0 comentarios em todos os posts das ultimas 48h. IG 176046 riacho 816 views (3,7x ref, campeao confirmado); IG 171047 435 views (2x ref, candidato a campeao). Ajuste para a grade de 12/12: TikTok abrir com gancho de preco/fato raro escrito em 1 s e video de 12-15 s; reforcar pergunta de chute do preco na tela.",
+    "carrossel": "Cristiano 10/12 ~21h: carrossel de captacao (8 laminas 4:5, deslizar) SUBSTITUIU a arte P2 'sozinho' no IG 12h30 (type post) e FB 14h30 (type post), mesmos horarios, tag aprovado, legenda dele. Ele quer o CARROSSEL DE VERDADE (pessoa desliza), nao video. Musica em carrossel de imagens so pelo app (Buffer/API nao adiciona): ele coloca na hora. TT 14h tambem virou o carrossel de 8 laminas (photo mode), legenda TikTok propria (Cristiano 10/12 ~21h). Videos V1 das 19h/19h30/20h30 mantidos. Comentario fixado automatico exige plano pago no Buffer: fixar o link wa.me manualmente no IG. Video do carrossel (midia/2026-12-11/captacao/captacao_carrossel_meta.mp4) ficou guardado, sem uso."
+  },
+  "2026-12-12": {
+    "status": "MATERIAL DO CRISTIANO recebido em 11/12 ~18h (2 imoveis). Grade de 12/12 COMPLETA com eles (IG 2, FB 2, TT 2). NAO montar Plano B nem duplicar; so a 3a vaga do TikTok (19h-21h) fica livre.",
+    "imoveis": [
+      "630391187-14 casa alto padrao Marina, Armacao dos Buzios R$ 3.290.000 (fora do site; ID do portal)",
+      "Casa independente Jose Goncalves, Armacao dos Buzios R$ 195.000 (Cristiano 11/12), 1 quarto, 55 m2, reformada; fora do site"
+    ],
+    "posts": "Rascunhos 11/12 (aguardando aprovacao): IG 12h30 Jose Goncalves, TT 12h30 Marina, FB 14h30 Marina, TT 17h30 Jose Goncalves, FB 19h Jose Goncalves, IG 19h30 Marina. Livre: 3o TikTok 19h-21h.",
+    "obs": "Foto do quarto infantil + banheiro tem reflexo de pessoa no vidro do box: NAO usar. Metragem conflitante (descricao: terreno 890 m2 e ~450 m2 construidos; ficha: 894 m2 total e 500 m2 uteis): metragem fora da tela ate o Cristiano confirmar.",
+    "obs_jg": "Jose Goncalves: 2 fotos de quarto sao o mesmo comodo (usar 1 por video). Fotos aereas mostram a regiao, nao a casa: rotular 'Vista aerea da regiao', nunca abrir com elas.",
+    "obs_2001": "Tarefa 20h01 (11/12): grade de 12/12 conferida no Buffer (6 rascunhos aguardando aprovacao: IG 12h30/19h30, FB 14h30/19h, TT 12h30/17h30). 3a vaga do TikTok NAO preenchida: sabado = 2 TikToks (estrategia do TikTok aprovada 07/12 no README). Nenhum post criado. Checagem 48h: IG 169955 446 views (2x ref, candidato a campeao) e IG 177083 420; TT 177083 80 views e TT 171047 283 (abaixo da metade da ref); 0 comentarios em todos. Captacao de 11/12 ainda sem metricas.",
+    "aprovacao": "Cristiano aprovou os dois em 11/12 ~20h30. Pediu a casa de alto padrao (Marina, R$ 3,29 mi) no horario mais forte: IG 19h30 (Reel principal, pico 18-21h) e TT movido de 12h30 para 19h (pico TT); FB Marina fica 14h30 (regra de 4 h entre IG e FB). Agendados com tag aprovado: IG 12h30 JG, FB 14h30 Marina, TT 17h30 JG, TT 19h Marina, FB 19h JG, IG 19h30 Marina."
+  },
+  "captacao_venda_locacao": {
+    "criado": "12/12 (pedido do Cristiano): captacao de proprietarios VENDA + LOCACAO com aluguel garantido por seguradora, +6 anos de experiencia. Video META 19,5 s (I Live For That), video TT 16,7 s (Cold Vein Push), carrossel 7 laminas 4:5. midia/2026-12-12/captacao_venda_locacao. Recomendacao: anuncio pago Click-to-WhatsApp com o video (criativo A) x carrossel (B). Nota de rodape da seguradora em todas as pecas. Aguardando aprovacao e data.",
+    "v2": "12/12 Cristiano pediu mais chamativo e MAIS LENTO (dar tempo de ler). v2: automacao/captacao_anim.py (HTML animado quadro a quadro: textos entram em sequencia, fotos reais 176046/154218 ao fundo com pan lento, chicote/punch/flash na batida, contador +6). Conteudo novo do Cristiano: sempre atualizados/tudo digital (NAO falar de IA), assinatura digital com validade juridica, reconhecimento de firma on-line sem ir ao cartorio, avaliacao profissional (quanto realmente vale), burocracia do inicio a entrega das chaves + pos-venda, assessoria 100%, regularizacao, usucapiao, inventario judicial e extrajudicial, adjudicacao compulsoria, revisao contratual de locacao. Video META 41 s, TT 37 s, carrossel 8 laminas. midia/2026-12-12/captacao_venda_locacao/v2. Aguardando aprovacao.",
+    "v3": "12/12 Cristiano: TIRAR fotos de imoveis do fundo da captacao ('nao tem nada a ver'); usar o fundo AZUL ESCURO da marca, que destaca melhor. Se um dia usar imovel em peca de captacao, so alto padrao. v3 em midia/2026-12-12/captacao_venda_locacao/v3 (META 41 s, TT 37 s, carrossel 8). Aguardando aprovacao.",
+    "v4": "12/12 Cristiano: 7 ANOS de experiencia (nao 6); SEM asterisco/nota da seguradora; mais LENTO (pode aumentar o tempo); LETRAS MAIORES; imagens que dao vida (pessoas negociando, felizes, contrato, drone): ilustracoes unDraw (npm undraw-svg, licenca MIT) em cartao branco. Bancos de foto (Unsplash/Pexels) bloqueados na rede. v4: META 69 s, TT 62 s, carrossel 9. Aguardando aprovacao.",
+    "v5": "12/12 Cristiano: figuras/ilustracoes NAO ficaram boas: tirar (captacao SEM figuras, so azul escuro + texto). Letras maiores aprovadas como 'razoaveis' e aumentadas mais um pouco. v5: META 69 s, TT 62 s, carrossel 9. Aguardando aprovacao.",
+    "status": "12/12 Cristiano: campanha de captacao (v5) e para TRAFEGO PAGO; ele so vai BAIXAR os arquivos. NAO entra na grade do Buffer, NAO criar rascunhos nem agendar. Pediu para nao editar mais por enquanto (versao final = v5 em midia/2026-12-12/captacao_venda_locacao/v5)."
+  },
+  "2026-12-13": {
+    "status": "MATERIAL DO CRISTIANO recebido em 12/12: 102362 + 181559. Grade de 13/12 com os dois. NAO montar Plano B.",
+    "imoveis": [
+      "102362 casa com piscina Jardim Guapimirim (link do site)",
+      "181559 casa de condominio Sunset Villas II, Praia Rasa, Armacao dos Buzios (link do site, 12/12)"
+    ],
+    "obs": "Cristiano 12/12: retirar a CADEIRA AZUL e a TELHA que estao na frente da casa (foto pid=18 do site).",
+    "fotos_102362": "12/12: logo nova removida com LaMa em todas as 18 fotos (p102362/final); cadeira azul e caixote/telha laranja removidos das fotos 01 e 17; foto 02 (piscina, so 1280x720) limpa da logo grande, coluna reconstruida. Preco site R$ 170.000. Documentacao: POSSE (sem RGI individual, IPTU em nome do detentor, possibilidade de usucapiao) - NAO usar 'Documentacao OK'; NAO aceita financiamento.",
+    "obs_181559": "Cristiano 12/12: escolher so as fotos mais bonitas/de mais qualidade (a maioria das bonitas); videos VARIADOS entre si (tipo de zoom, movimento), sempre com o ambiente inteiro; transicoes em alta, estilo comercial de TV. Mandar o video para ele aprovar.",
+    "posts": "Rascunhos 12/12 ~11h40 (aguardando aprovacao): FB 12h30 102362, IG 13h 181559, TT 14h 102362, FB 18h30 181559, TT 19h 181559, IG 19h30 102362. Grade COMPLETA (domingo: TT 2).",
+    "obs_2001": "Tarefa 20h01 (12/12): grade de 13/12 conferida no Buffer (6 rascunhos aguardando aprovacao: FB 12h30 102362, IG 13h 181559, TT 14h 102362, FB 18h30 181559, TT 19h 181559, IG 19h30 102362). Domingo = 2 TikToks. Nenhum post criado nem alterado. Checagem 48h: captacao de 11/12 muito abaixo da referencia (IG 55 e 25 views, TT 63 e 67 views/~2 s medios, FB alcance 6-93), 0 comentarios; posts de 12/12 ainda sem metricas no Buffer. Leitura: peca institucional de captacao nao funciona no organico (ja vai para trafego pago); manter imoveis com gancho de preco/pergunta. Alerta: IG 13h 181559 tem 29,2 s (acima do limite de 25 s) - sugerido ao Cristiano usar versao mais curta.",
+    "obs_1850": "13/12 ~18h50: os 6 rascunhos de 13/12 (102362 + 181559) continuam em RASCUNHO, sem aprovacao; 4 horarios ja passaram (nao foram ao ar). Perguntado ao Cristiano se quer os 2 que ainda dao tempo (TT 19h 181559, IG 19h30 102362).",
+    "recuperacao_2111": "13/12 ~21h11: Cristiano reclamou que os videos de hoje nao foram ao ar e disse que tinha aprovado. Tag trocada para aprovado nos 6. Publicados: IG 102362 (agora, 21h12), TT 181559 (agora, 21h12), FB 181559 agendado 21h45. Ficaram em rascunho aprovado para encaixar em outro dia: FB 102362, IG 181559 (29 s, acima de 25 s), TT 102362. FB 181559 antecipado para 21h15 a pedido do Cristiano (1 post por rede hoje)."
+  },
+  "2026-12-14": {
+    "status": "Cristiano 13/12 (~18h): como as fotos do Cabo Frio nao chegaram, pediu 2 POSTS DE DIVULGACAO da imobiliaria + NOVA ESTRATEGIA DE CAPTACAO (venda e aluguel). Grade de 14/12 COMPLETA com eles (6 rascunhos). NAO montar Plano B nem duplicar.",
+    "regras": "Cristiano 13/12: NAO citar o nome da imobiliaria parceira nem da corretora parceira (nem nome do portal) em video, legenda ou comentario. Contato so do Cristiano: WhatsApp (21) 97662-0027, CRECI 78491. Bairro: usar so o que vier na descricao; endereco do link e Rua Monte Video (nao divulgar rua/numero).",
+    "plano": "Cabo Frio nas vagas fortes: TT 14h, FB 14h30 (ou 12h30), IG 19h30. Se as fotos nao chegarem ate a tarefa das 20h01 de 13/12, completar as outras vagas de 14/12 com Plano B e deixar essas 3 reservadas para Cabo Frio.",
+    "atualizacao": "Cristiano 13/12: vai enviar OUTRO imovel (fotos/descricao do Cabo Frio nao acessiveis: Drive e anuncio bloqueados na rede). Cabo Frio fica pendente ate ele anexar fotos e texto no chat. Se o outro imovel chegar, ele ocupa as vagas reservadas (TT 14h, FB 14h30, IG 19h30).",
+    "posts": "Rascunhos 13/12 ~18h35 (aguardando aprovacao): IG 13h VENDA, TT 14h VENDA, FB 14h30 ALUGUEL, FB 18h30 VENDA, TT 19h ALUGUEL, IG 19h30 ALUGUEL. Videos curtos 15-21 s (automacao/divulgacao_anim.py, configs em automacao/divulgacao_cfg/), midia/2026-12-14/divulgacao/. Cabo Frio continua pendente (se as fotos chegarem, vai para outro dia).",
+    "estrategia_captacao": "APROVADA pelo Cristiano em 13/12: organico = serie curta 'Proprietario' 2x/semana (seg e sex), alternando VENDA e ALUGUEL, 15-21 s, gancho de dor do proprietario no 1o quadro, 1 ideia por video, pergunta facil (SIM/NAO ou 1/2), visual azul aprovado com logo dourada; v5 longa so no trafego pago (Click-to-WhatsApp); medir contatos de proprietarios no WhatsApp por semana; prova real (imovel alto padrao divulgado por nos) so se ele aprovar.",
+    "aprovacao": "Cristiano aprovou tudo em 13/12 ~18h50 ('Todos aprovados'): 6 posts agendados com tag aprovado (IG 13h VENDA, TT 14h VENDA, FB 14h30 ALUGUEL, FB 18h30 VENDA, TT 19h ALUGUEL, IG 19h30 ALUGUEL).",
+    "obs_2001": "Tarefa 20h01 (13/12): grade de 14/12 conferida no Buffer: 6 posts agendados com tag aprovado (IG 13h/19h30, TT 14h/19h, FB 14h30/18h30). Nenhum material novo; nada criado nem alterado. Checagem 48h (posts de 12/12): IG Marina Buzios 306 views/6 s, IG Jose Goncalves 189 views/4 s; TT 92 e 84 views (~5 s) = abaixo da metade da referencia (1.300); FB alcance 203-269; 0 comentarios em todos. 13/12: nenhum post foi ao ar (6 rascunhos sem aprovacao). Ajuste sugerido para os proximos dias de imovel no TT: abrir com preco surpreendente na tela no 1o frame, video 12-15 s.",
+    "troca_cristiano_2115": "Cristiano 13/12 ~21h15: amanha 1 captacao + 1 sobra de 13/12 por rede. Grade final 14/12: IG 13h captacao VENDA, IG 19h30 181559 (29 s); TT 14h 102362, TT 19h captacao ALUGUEL; FB 14h30 captacao ALUGUEL, FB 18h30 102362. Voltaram para rascunho (aprovados, sem apagar): IG 19h30 ALUGUEL, TT 14h VENDA, FB 18h30 VENDA.",
+    "aprovacao_auto_0701": "Tarefa 07h01 (14/12): nada aprovado. Nenhum rascunho com tag 'aguardando aprovacao'; grade de 14/12 ja com 6 posts agendados (IG 13h/19h30, TT 14h/19h, FB 14h30/18h30). Os 3 rascunhos (TT 14h VENDA, FB 18h30 VENDA, IG 19h30 ALUGUEL) sao os que o Cristiano devolveu para rascunho em 13/12: nao mexidos."
+  },
+  "2026-12-15": {
+    "status": "MATERIAL DO CRISTIANO recebido em 14/12 ~13h50 (2 links do site, Cabo Frio). NAO montar Plano B.",
+    "imoveis": [
+      "181578 apto mobiliado Algodoal, Cabo Frio, R$ 550.000 (perto da Praia do Forte)",
+      "181582 casa 2 andares Parque Burle/Palmeiras, Cabo Frio, R$ 800.000"
+    ],
+    "pedido": "Cristiano 14/12: so as melhores fotos; efeitos zoom, 'como se a pessoa caminhasse dentro da casa', transicao 'piscar de olho' estilo TV; gatilho para SEGUIR a pagina (todo dia imovel novo).",
+    "obs": "181582: site traz bairro 'Parque Burle' no campo e 'Palmeiras' na descricao (selo usa Parque Burle; legenda cita os dois). imoveis.py so baixava 9 fotos (galeria em JSON com barras escapadas): corrigido.",
+    "posts": "Rascunhos 14/12 ~14h10 (aguardando aprovacao; se nao aprovar ate 7h, aprovacao automatica): IG 13h 181582 (Birth_Of_An_Era), TT 14h 181578 (Static_Eclipse), FB 14h30 181578 (Golden_Baile), FB 18h30 181582 (Rise), TT 19h 181582 (Mere_Wax), IG 19h30 181578 (El_mismo_ritmo). midia/2026-12-15/.",
+    "v4": "14/12 ~14h20: Cristiano reprovou a 1a versao (piscar de palpebra e imagens 'dancando'). Refeitos os 6 (v4): imagens firmes com zoom para frente, corte seco + entrada pela esquerda/direita. Assets trocados nos 6 rascunhos do Buffer. midia/2026-12-15/*/casa_*_v4.mp4.",
+    "obs_2001": "Tarefa 20h01 (14/12, segunda): grade de 15/12 conferida no Buffer: 6 rascunhos Cabo Frio (181578/181582) aguardando aprovacao (IG 13h/19h30, TT 14h/19h, FB 14h30/18h30); terca = 2 TikToks (estrategia 07/12). Nada criado nem alterado; se nao aprovar ate 7h, a tarefa das 7h01 aprova. Checagem 48h: IG 102362 1.108 views/8,6 s (candidato a campeao); IG Marina 406, IG JG 204; TT 181559 98 views/3,9 s, TT Buzios 148 e 225 (abaixo da metade da ref); captacao 14/12 IG 14 views; 0 comentarios em todos.",
+    "v8": "15/12 ~05h: Cristiano pediu para refazer os 6 videos com o NOVO PROMPT IG/FB (README topo). v8: preco + bairro grandes no 1o quadro (gancho_tams), 16-20 s, 4-6 cenas, sem contagem, pergunta de opiniao (barato ou caro / voce pagaria SIM ou NAO / sonho ou trabalho demais), faixa e final 'Segue a Cortes: toda semana tem imovel novo'. Legendas trocadas (sem 'chuta o preco'), IG movido para 12:32 (181582) e 19:31 (181578). Musicas: IG 181582 Sim_I_Say_Yes, IG 181578 Ritmo, FB 181578 Love_Me_Like_That, FB 181582 Skyline, TT 181578 Ill_Never_Let_You_Go, TT 181582 Sunrise. midia/2026-12-15/*/casa_*_v8.mp4. Continuam rascunho aguardando aprovacao (7h01 aprova se ele nao responder).",
+    "aprovacao_auto_0701": "15/12 07h02: sem resposta ate 7h, aprovados e agendados os 6 rascunhos: IG 12h32 181582, TT 14h 181578, FB 14h30 181578, FB 18h30 181582, TT 19h 181582, IG 19h31 181578.",
+    "troca_1703": "Cristiano 15/12 ~17h: anuncio da Marina 181557 ANTECIPADO para hoje IG 19:31 (agendado, tag aprovado; ele turbina depois que sair). O Reel do 181578 (Cabo Frio, v8, aprovado) saiu de hoje e ficou como RASCUNHO aprovado de RESERVA para 16/12 IG 19:31.",
+    "gringos": "Cristiano 15/12: legenda da Marina ganhou 1 linha em espanhol e 1 em ingles (turistas estrangeiros em Buzios).",
+    "marina_agora": "Cristiano 15/12 ~17h29: pediu para postar a Marina AGORA (ele turbina em seguida). Enviado com shareNow no IG."
+  },
+  "analise_semanal_2026-12-14": {
+    "semana_07_13_vs_01_06": "IG: 13 posts (antes 26), mediana 455 views (antes 233), media 724, tempo medio 7,5 s (antes 10,6), 7 comentarios, 51 compart. TT: 13 posts (antes 23), mediana 189 (antes 412), tempo medio 5,2 s, 1 comentario. FB: alcance mediano 266 (antes 230), 0 comentarios. Captacao organica foi o pior formato nas 3 redes.",
+    "leitura": "IG melhorou com 2 Reels/dia de Guapimirim (169467 3.436, 176046 1.182, 102362 1.108). TT caiu: imoveis de Buzios/Cabo Frio e captacao rendem pouco; o que funciona no TT e Guapimirim R$ 250-450 mil com preco no 1o quadro as 14h.",
+    "referencias_novas": "IG 420 views/post e 9 s (media 2 semanas); TT mediana 320 views (media 1.150 distorcida pelo viral) e 6 s.",
+    "ritmo": "Manter IG 2/dia, FB 2/dia, TT 2/dia (3 so qua/qui).",
+    "campeoes": "176046 (confirmado), 102362 e 169955/171047 candidatos; 179903 continua sem foto limpa."
+  },
+  "trafego_pago_buzios": {
+    "recebido": "Cristiano 15/12 ~manha: 2 links do site para o 1o anuncio pago (turbinar no Instagram) e escolha do imovel.",
+    "imoveis": [
+      "181596 casa com piscina PRIVATIVA, area gourmet, suite master, Baia Formosa, Armacao dos Buzios, R$ 421.000; 252 m2 construidos / 450 m2 terreno; 2 suites; 5 vagas; fotos 1280x720 (01-23 sao dele; 24-27 de outros imoveis); NAO usar 09/10/17 (TV ligada) nem 11 (dedo no canto)",
+      "181595 casa no Cond. Sunset Villas, Praia Rasa, Buzios, R$ 530.000, mobiliada (porteira fechada), ~200 m da praia (site), loft independente com suite, 191 m2, cond R$ 450, IPTU R$ 1.135; fotos 1536x1024 (01-17 dele). CONFLITO: descricao diz piscina de raia DO CONDOMINIO, comodidades marca 'piscina privativa' - confirmar antes de usar."
+    ],
+    "sugestao": "181596 para o anuncio (preco surpreendente + piscina privativa + terreno 450 m2); 181595 no organico do litoral. Aguardando resposta do Cristiano.",
+    "decisao": "Cristiano 15/12: anuncio pago = 181557 Marina (video novo, postar 19/12 19:31 e turbinar). 181596 vai para o organico do litoral; 181595 depois de confirmar a piscina. midia/2026-12-19/181557/casa_181557_META_anuncio.mp4 (20,2 s, musica Bloom)."
+  },
+  "2026-12-19": {
+    "obs": "Anuncio da Marina foi antecipado para 15/12 (nao reservar mais a vaga de 19/12).",
+    "status": "MATERIAL DO CRISTIANO recebido em 17/12 ~23h40: 152110 (LOCAL, a noite). NAO montar Plano B para a noite. A tarefa 20h01 de 18/12 completa SO o LITORAL de dia (IG 12:32, TT 14:00, FB 14:30), regra nova de horarios invertidos.",
+    "imoveis": [
+      "LOCAL (noite): 152110 casa nova Parada Modelo, Guapimirim, R$ 390.000; 112,73 m2 / terreno 364,26 m2; 2 quartos (1 suite); varanda gourmet com churrasqueira; documentacao OK e aceita financiamento (site). R$ 3,46 mil/m2 = abaixo da media da regiao. Ja saiu em 06/12 nas 3 redes (videos do Cristiano, sem codigo na epoca): NOVA RODADA."
+    ],
+    "posts_local": "Rascunhos aguardando aprovacao: FB 18:30 (6b24a13ffe56bf747ce3405f, Beautiful, gancho B estilo de vida), TT 19:00 (6b24a1409ad967ec1ee960b0, Quiet_Morning_Air), IG 19:31 (6b24a13fc0c7ba1de17153e5, Rise_Up, gancho A preco). midia/2026-12-19/152110/.",
+    "fotos": "Cristiano pediu ceu azul sem nuvens nas fotos externas: automacao/ceu_azul.py (so o ceu muda). Usadas 02,03,04,05,06 + quadro da fachada do video de 06/12 (V3 6,1 s; o texto antigo ficava no ceu). Os outros quadros dos videos antigos tem rotulo queimado no meio (limpeza deixou mancha): nao usados. NAO usar 01 (logo nova no meio, so 1 foto com logo), 11 (reflexo do fotografo no vidro), 08 (placa com logo de terceiro).",
+    "ig_v2": "Cristiano 18/12 ~0h05: ultima cena do IG mostrava so a ponta da casa. Trocada por 'volta pela casa' (fotos 06, 05, 03, 04 com ceu azul, pan no mesmo sentido + chicote) terminando com a casa inteira. casa_152110_IG_v2.mp4 (20,1 s) no rascunho IG 6b24a13fc0c7ba1de17153e5.",
+    "video_360": "Cristiano 18/12 ~0h30 achou HORRIVEL a 1a versao (telhado/beiral comidos pelo recorte do ceu). Refeito com ceu_video.py v2: ceu achado coluna por coluna ate a 1a borda forte (telhado fica inteiro); texto antigo apagado comparando com o quadro de 1,4 s (texto parado, casa se mexe). Trecho V3_pov 0,4-6,0 s. Arquivos *_360b.mp4 nos 3 rascunhos (IG vel 1,5; FB vel 1,6; TT vel 2,0). Licao: beiral branco + ceu nublado branco = recorte por cor falha; em video usar o metodo por coluna e conferir o telhado em zoom antes de enviar. | v3 (18/12 ~1h): Cristiano mostrou filete branco no contorno do telhado e restos de letra na cumeeira. ceu_video.py: ceu desce ate 5 px por pixel claro (tira o filete), mascara das letras do quadro de referencia, mediana de 3 quadros na borda. A ponta da cumeeira ficava coberta pelo texto no video original por ~0,7 s: esse pedaco passa acelerado com borrao (speed ramp). Arquivos *_360c.mp4 nos 3 rascunhos.",
+    "v5": "Cristiano 18/12 madrugada: (1) ainda via degrau no beiral (2a agua branca x ceu branco): ceu_video.py prolonga a borda reta do telhado ate encostar na empena; (2) trocar o quarto pela sala completa: Cristiano mandou video DJI_20261205_115009 (sala do 152110, sem texto), usado ACELERADO (time-lapse ~4-5x) nos 3 no lugar do quarto (IG tirou 09 e 15, FB tirou 17 e 15, TT tirou 09). Obs: ele mandou antes por engano VIDEO-2026-12-05-09-34-04 de OUTRA casa (bancada preta, portao preto): NAO usar no 152110. Arquivos *_v5.mp4 nos 3 rascunhos.",
+    "v6": "Cristiano 18/12 ~7h: (1) beiral consertado 'piscando': borda suavizada no tempo (janela de 7 quadros, percentil 35) e fim do trecho cortado em 5,3 s (falha nos ultimos 0,3 s); (2) sala: ESTABILIZAR e depois acelerar (pedido antigo dele): vidstab smoothing 60 + hyperlapse 4x com borrao leve (tmix). Arquivos *_v6.mp4 nos 3 rascunhos. Regra: video andando = sempre estabilizar antes de acelerar.",
+    "v7": "Cristiano 18/12 ~7h20: grama 'ora tem, ora nao tem' e alturas diferentes: pediu tudo com grama, baixinha e igual. Video da volta: automacao/grama_baixa.py troca a grama alta por grama baixa da foto 05 (so onde ja e gramado, rastreada no chao; faixas de concreto ficam). Foto 02: terra/entulho na frente coberta com a mesma grama baixa (ceu/02g.jpg); o video de 06/12 mostra que esse trecho ja e gramado. Arquivos *_v7.mp4 nos 3 rascunhos.",
+    "v8": "Cristiano 18/12 ~8h: grama com textura/tamanho diferentes entre as cenas; pediu todas iguais. PADRAO UNICO DE GRAMA (vale daqui pra frente): matiz 36, saturacao ~98, textura da foto 05 (grama recem-plantada). grama_baixa.py usa esse padrao no video; foto 02 refeita (frente toda com a mesma grama, brilho como as outras fotos); foto 05 sem o buraco de terra perto da torneira (05g). Arquivos *_v8.mp4 nos 3 rascunhos.",
+    "aprovacao": "Cristiano aprovou 18/12 ~8h40: 152110 agendado com tag aprovado: FB 18:30, TT 19:00, IG 19:31 (v8). Falta so o LITORAL de dia (IG 12:32, TT 14:00, FB 14:30) - tarefa 20h01 de 18/12.",
+    "litoral": "MATERIAL DO CRISTIANO 18/12 ~9h: link 181710 casa 3 quartos em condominio, Caravelas, Armacao dos Buzios = LITORAL de dia (IG 12:32, TT 14:00, FB 14:30). Tarefa 20h01 de 18/12: NAO montar Plano B, so conferir. | Feito 18/12: so fotos da casa VAZIA/verde (Cristiano: 'pode ser a vazia'; fotos brancas mobiliadas e as que parecem do condominio - raia, tenis, academia, rua - NAO usadas; condominio sem confirmar). Rascunhos aguardando aprovacao: IG 12:32 (6b25acbd56327681b0c6a716, Better), TT 14:00 (6b25acbd025ce1998cbc39e0, Storms_Crest), FB 14:30 (6b25acbe54df89886e663d1c, New_Year). PT + espanhol. midia/2026-12-19/181710/.",
+    "litoral_v3": "Cristiano 18/12 ~19h: foto aerea (11) nao ficou legal: removida. Pediu as piscinas: entrou a privativa redonda (foto 08, ceu azul) e a de raia (foto 01, ceu azul) rotulada 'Piscina do condominio' (ele mostrou a foto 1/30; nao e a da casa, que e circular). TT abre com a piscina de raia ('Condominio com piscina em Buzios'), IG abre com a privativa, FB tem as duas no fim. Arquivos *_v3.mp4 nos 3 rascunhos.",
+    "obs_2001": "Tarefa 20h01 (18/12): grade de 19/12 completa no Buffer (material do Cristiano, sem Plano B): 181710 Caravelas/Buzios IG 12:32, TT 14:00, FB 14:30 em rascunho 'aguardando aprovacao' (v3); 152110 FB 18:30, TT 19:00, IG 19:31 agendados 'aprovado'. Nada criado nem alterado.",
+    "checagem_48h": "181657 Caravelas/Buzios (17/12 noite): IG 120 views, 5,9 s, 0 coment (abaixo da metade da ref 420); TT 113, 5,2 s, 1 coment; FB 212 impr. 169549 Cotia (17/12 dia): IG 502, 5,9 s, 3 compart, 2 salvos, 0 coment; TT 217, 1 compart. 181651 Geriba (18/12, ~3h de dados): IG 23, TT 46. Litoral segue fraco no IG; Reels do IG continuam sendo compartilhados sozinhos no FB (via network).",
+    "aprovacao_auto_0701": "07h01 19/12: sem aprovacao do Cristiano ate 7h, aprovei (tag aprovado) e agendei 3 rascunhos do LITORAL 181710 Caravelas/Buzios nos horarios planejados: IG 12:32 (6b25acbd56327681b0c6a716), TT 14:00 (6b25acbd025ce1998cbc39e0), FB 14:30 (6b25acbe54df89886e663d1c). Nenhum outro rascunho de hoje com tag 'aguardando aprovacao'. Push enviado."
+  },
+  "2026-12-16": {
+    "status": "MATERIAL DO CRISTIANO recebido em 15/12 ~17h. NAO montar Plano B. Grade nova (README topo): 1 LOCAL + 1 LITORAL por rede.",
+    "imoveis": [
+      "LOCAL: 180138 sitio 3.650 m2 Parada Modelo, Guapimirim, R$ 650.000 (link do Cristiano 15/12); 3 quartos (1 suite), piscina, churrasqueira, ducha, vista para as montanhas, IPTU R$ 700/ano. E o sitio da FOTO CAMPEA do Facebook (03/12: 13.080 views no relatorio do Cristiano): no FB repetir o formato foto unica forte (outra foto, preco e bairro na 1a linha, WhatsApp e link logo no comeco). Ultimo uso: FB 03/12; nunca saiu no IG/TT.",
+      "LITORAL: 181596 casa com piscina privativa, Baia Formosa, Armacao dos Buzios, R$ 421.000 (escolhido 15/12 para o organico do litoral; dados e fotos proibidas em trafego_pago_buzios). Serie 'CORTES BUZIOS' (param serie no video_efeitos)."
+    ],
+    "horarios": "IG 12:32 LOCAL 180138 / 19:31 LITORAL = 181578 (RESERVA ja pronta: rascunho aprovado 6b2022623a214aa96fd4c5f2, Cristiano 15/12 ~17h); FB 14:30 LOCAL 180138 (foto unica) / 18:30 LITORAL 181596; TT 14h LOCAL 180138 / 19h LITORAL 181596. 181596 no IG fica para outro dia. Cristiano vai mandar uma FOTO (15/12 ~17h) para escolher a melhor - aguardar e usar a que ele preferir.",
+    "regras": "Novo prompt IG/FB de 15/12 (preco+bairro no 1o quadro, 15-20 s, pergunta de opiniao, comentario fixado, story do dia). NUNCA citar o nome da corretora parceira que aparece no site (contato so do Cristiano).",
+    "posts_local": "Criados 15/12 ~17h20 (rascunhos aguardando aprovacao): IG 12:32 180138 (sitio_180138_IG.mp4, 18 s, Slow_Burn_Instrumental), TT 14h 180138 (sitio_180138_TT.mp4, 13,8 s, Thunderfront), FB 14:30 180138 FOTO UNICA (foto 17, formato da foto campea). Fotos 15 e 23 tem geladeira com marca de cerveja: nao usar. midia/2026-12-16/180138/. A tarefa 20h01 completa SO o litoral (FB 18:30 e TT 19h com 181596; IG 19:31 ja e a reserva 181578).",
+    "aprovacao": "Cristiano 15/12 ~17h29 aprovou: IG 12:32, TT 14h e FB 14:30 do 180138 agendados com tag aprovado; IG 19:31 181578 (reserva) agendado com tag aprovado. Falta so o litoral do FB 18:30 e TT 19h (181596) - tarefa 20h01 cria como rascunho.",
+    "aprovacao_auto_0701": "16/12 07h01: sem resposta ate 7h, aprovados e agendados 2 rascunhos: FB 18h30 181596 e TT 19h 181596. Os outros 4 do dia ja estavam agendados.",
+    "posts_litoral": "Tarefa 20h01 (15/12): criados como RASCUNHO aguardando aprovacao FB 18:30 181596 (6b21c8bbfd8f7c921cd5a6cb, Flex) e TT 19h 181596 (6b21c8bcfd8f7c921cd5a6cd, Natural_Emotions). Legenda PT + espanhol argentino. Grade completa: IG 2, FB 2, TT 2; se nao aprovar ate 7h, a tarefa das 7h01 aprova.",
+    "checagem_48h": "102362 Jd Guapimirim R$ 170 mil: TT 14/12 1.449 views, 8,5 s, 4 coment, 15 compart (4,5x a mediana); IG 13/12 1.291 views, 9 s: CAMPEAO confirmado nas 2 redes. Fracos: captacao TT 96 / IG 22; Cabo Frio TT 90 (3 s) ainda com <24 h.",
+    "mudanca_manha": "Cristiano 16/12 de manha (versao final): nao deixar 2 posts a noite na mesma rede. Dia: IG 12:32 181578 Cabo Frio, TT 14:00 e FB 14:30 181596 Buzios. Noite: sitio 180138 (R$ 650 mil) sozinho: FB 18:30 (foto), TT 19:00, IG 19:31. Reel IG do 181596 (18,4 s, Steady) foi gerado mas NAO usado nem enviado.",
+    "troca_0914": "Cristiano 16/12 09h14: Buzios no IG e Cabo Frio no FB. IG 12:32 = 181596 (video FB, Flex); FB 14:30 = 181578 (video IG v8, Ritmo; ja tinha saido no FB em 15/12, excecao pedida por ele). Motivo dele: Instagram tem mais potencial de venda.",
+    "capa_ig": "Cristiano 16/12 escolheu a foto da casa + coqueiro + piscina (foto 02 do site) e pediu melhoria: melhorar_foto.py (clareia a sombra, so luz/cor, nada gerado). Video final casa_181596_IG_v4.mp4: abre com a piscina (03), termina com a foto dele; capa em 12,8 s."
+  },
+  "2026-12-17": {
+    "status": "GRADE PRONTA E APROVADA pelo Cristiano em 16/12 ~16h54: 6 posts agendados no Buffer com a tag aprovado. NAO montar Plano B nem criar posts novos.",
+    "imoveis": [
+      "LITORAL: 181657 casa Caravelas, Armacao dos Buzios",
+      "LOCAL: 169549 casa duplex Cotia, Guapimirim"
+    ],
+    "posts": "LOCAL de dia: IG 12:32 169549 (6b22df61b08f9431c3f3dfe0, Break_It), TT 14:00 169549 (6b22df6295cc2090e9e16da7, Countless), FB 14:30 169549 (6b22df6295cc2090e9e16da9, 7_Belo). LITORAL a noite: FB 18:30 181657 (6b22df63b08f9431c3f3e06a, Steady), TT 19:00 181657 (6b22df6495cc2090e9e16dc9, Canyons), IG 19:31 181657 (6b22df64e64d65e1b9ad4f86, Driftwood_Hymn). midia/2026-12-17/.",
+    "confirmar": "169549: site diz 'a partir de R$ 650.000' no topo e R$ 649.000 sem piscina / R$ 679.000 com piscina na descricao; status 'Em Obras' com fotos de casa pronta. Posts usam 'a partir de R$ 650 mil'. Fotos 74-99 sao projeto 3D/plantas: NAO usar.",
+    "troca_videos": "Cristiano: o video com a melhor edicao vai sempre para o Instagram. 181657: o video casa_181657_FB (Steady, abre com a piscina) foi para o IG 19:31 e o casa_181657_IG (Driftwood_Hymn) para o FB 18:30. 169549 ficou como estava.",
+    "obs_2001": "Tarefa 20h01 (16/12): grade de 17/12 conferida no Buffer: 6 posts agendados com tag aprovado (IG 12:32/19:31, TT 14h/19h, FB 14:30/18:30). Precos de 169549 e 181657 conferidos no site. Nada criado nem alterado.",
+    "checagem_48h": "Litoral fraco no IG: 15/12 Cabo Frio 82 views e Marina 76 (ref 420, abaixo da metade); TT Cabo Frio 178 e 170; 0 comentarios. Desde 08/12 no IG (venda): Guapimirim mediana ~640 views (6 posts), litoral ~181 (5 posts ate 15/12). 102362 R$ 170 mil: TT 2.148, IG 1.312 (campeao). Sugerido ao Cristiano (aguardando resposta): imovel LOCAL no IG 19:31 e litoral 12:32 a partir de 18/12.",
+    "alerta_fb_duplicado": "Os Reels do IG estao sendo compartilhados sozinhos no Facebook (posts via 'network' no Buffer desde 11/12): o FB recebe ate 4 posts/dia e o mesmo imovel 2x no dia. Avisado ao Cristiano em 16/12 para decidir: desligar o compartilhamento automatico no app do Instagram ou parar de criar posts proprios do FB."
+  },
+  "2026-12-18": {
+    "status": "GRADE PRONTA E APROVADA pelo Cristiano em 17/12 ~21h35: 6 posts agendados no Buffer com a tag aprovado. NAO montar Plano B nem criar posts novos.",
+    "imoveis": [
+      "LOCAL (de dia, pedido dele): 181648 sitio Marapora, Cachoeiras de Macacu, R$ 650.000",
+      "LITORAL (a noite, pedido dele): 181651 casa Geriba, Armacao dos Buzios, R$ 2.850.000"
+    ],
+    "posts": "LOCAL de dia: IG 12:32 181648 (6b23dbbc1e8362c51a424b20, Cotton_Sky), TT 14:00 (6b23dbbce9982472682275d2, Suns), FB 14:30 (6b23dbbd1628344e26791bef, Gentle_The_Road). LITORAL a noite (v2, 5 suites): FB 18:30 181651 (6b23d86e1628344e26782b93, Better_With_You), TT 19:00 (6b23d86e3d798ec344de2584, Tailgate_Riff), IG 19:31 (6b23d86d1628344e26782b92, You_For_The_Summer). midia/2026-12-18/.",
+    "confirmar": "181651: Cristiano confirmou 5 SUITES (site ainda diz 4 no titulo/descricao); falta documentacao/financiamento e se permite temporada. 181648: Cristiano 17/12: citar so 'escritura publica' e NAO citar financiamento; falta a distancia do Rio.",
+    "obs_2001": "Tarefa 20h01 (17/12): grade de 18/12 conferida no Buffer: 6 rascunhos com tag 'aguardando aprovacao' (IG 12:32/19:31, TT 14h/19h, FB 14:30/18:30). Precos e dados de 181648 e 181651 batem com o site (181651: ficha diz 5 suites, titulo e descricao ainda dizem 4). Quadros dos 6 videos hospedados revisados por amostragem. Nada criado nem alterado no Buffer.",
+    "checagem_48h": "180138 sitio Parada Modelo R$ 650 mil (16/12): IG 19:31 1.706 views, 9,1 s, 2 coment, 15 compart, 6 salvos (4x a ref); TT 19h 2.117 views, 9,8 s, 4 coment, 27 compart (6,6x a mediana): CANDIDATO A CAMPEAO. 181596 Buzios: IG 286 (4,8 s, 0 coment), TT 210 (4,7 s, 2 coment). 169549 Cotia (17/12, so ~3h30 de dados): IG 237, TT 106. FB, medido so poucas horas apos o post: proprios 54 e 22 impressoes; Reels compartilhados pelo IG 282 e 124.",
+    "aprovacao": "Cristiano aprovou tudo em 17/12 ~21h35 (resposta a tarefa 20h01). Agendados com tag aprovado: IG 12:32, TT 14:00 e FB 14:30 do 181648; FB 18:30, TT 19:00 e IG 19:31 do 181651.",
+    "inversao_horarios": "Cristiano 17/12 ~23h30: inverter (litoral de dia, local a noite), ja valendo em 18/12. Remarcados: 181651 Geriba IG 12:32, TT 14:00, FB 14:30; 181648 sitio FB 18:30, TT 19:00, IG 19:31. Mesmos ids, tag aprovado.",
+    "aprovacao_auto_0701": "07h01 18/12: nenhum rascunho de hoje com tag 'aguardando aprovacao' no Buffer (Cristiano ja aprovou e agendou os 6 em 17/12 ~21h35). Nada aprovado nem alterado."
+  },
+  "2026-12-20": {
+    "status": "PEDIDO DO CRISTIANO 19/12 ~21h40: SO a campea 179903 (casa com piscina R$ 260 mil, Parada Ideal), 1 post por rede SO NESTE DIA (ele: 'nao e regra'), com a estrategia nova (bairro+preco nos 2 primeiros s, pergunta de opiniao com preco aberto, sem chute do preco, 15-20 s, selo, acervo). Horarios: FB 18:30, TT 19:00, IG 19:31. 181577 e 177730 (Plano B) cancelados.",
+    "bloqueio": "CDN de fotos cdn.vivalisto.com.br em 503 desde 19/12 20h04; retentativas de hora em hora. Fallback as 07h: trechos limpos dos videos midia/2026-12-02/179903 e 2026-12-04/179903. | Resolvido 19/12 ~22h: Cristiano pediu 'usa as fotos que ja tem'. Videos montados com trechos sem texto do video de 02/12 (rotulos antigos cobertos por tarja azul com rotulo novo), script w/c179903/montar.py (nao versionado).",
+    "dados_site": "R$ 260.000; terreno de esquina 906 m2; 180 m2 privativa; 1 quarto; piscina privativa; mobiliada; aceita pet; vista para a montanha; poco artesiano; varanda; cozinha gourmet; cessao de direitos, SEM RGI (posse, pode usucapir), NAO aceita financiamento.",
+    "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b272bdc8853afb10bfae43f (B estilo de vida, 1 ou 2, Rise), TT 19:00 6b272bdc425e7504c470d928 (preco no 1o quadro, SIM/NAO, Mere_Wax), IG 19:31 6b272bdbba690c34a10fe192 (A preco, barato ou caro, Golden_Baile). midia/2026-12-20/179903/.",
+    "aprovacao": "Cristiano aprovou 19/12 ~22h15: FB 18:30, TT 19:00, IG 19:31 agendados com tag aprovado. Nada a fazer na aprovacao automatica das 07h01.",
+    "aprovacao_auto_0701": "07h01: nada aprovado pela rotina; nenhum rascunho pendente. Os 3 posts do 179903 já estavam aprovados e agendados (FB 18:30, TT 19:00, IG 19:31)."
+  },
+  "2026-12-21": {
+    "status": "PLANO B 20h01 (sem material do Cristiano). Teste 1 post/dia, dia de GUAPIMIRIM.",
+    "escolhido": "177730 (cond. Limoeiro, 4q, 204 m2, R$ 348.000 no anuncio x R$ 360.000 na descricao: confirmar) - NAO feito: CDN de fotos cdn.vivalisto.com.br em 503 desde 20/12 20h05 (retentativas ate 21h20).",
+    "feito": "175672 casa ja alugada Cotia R$ 325.000 (NOVA RODADA, campeao de referencia), video com as filmagens de 05/12. Rascunhos aguardando aprovacao: FB 18:30 6b28705b544619e1604aa3ea, TT 19:00 6b28705c69ca630ae25f0e66, IG 19:31 6b28705c1ade8fa540d341e9. midia/2026-12-21/175672/.",
+    "aprovacao_auto_0701": "21/12 07h01: sem resposta ate 7h, aprovados e agendados 3 rascunhos do 175672: FB 18h30, TT 19h, IG 19h31.",
+    "checagem_48h": "Busios 181710 de dia (19/12) IG 188 views/3,6 s e TT 186, 0 coment.; Guapimirim a noite 152110 IG 986 / TT 532 e 181648 IG 1.086 / TT 611: noite de Guapimirim segue forte.",
+    "troca_cristiano": "21/12 ~11h45: Cristiano pediu TROCAR o post de hoje (175672, ja agendado FB 18:30/TT 19:00/IG 19:31) pelo sitio 105466 (chacara Limoeiro, R$ 1.499.000, 21.962 m2, 2 trilhas p/ cachoeira, piscina) e INCLUIR uma cena do Rio Soberbo ('grande potencial'). Bloqueio: CDN de fotos ainda 503 (0/59 fotos) e site nao cita o Rio Soberbo; pedi a ele fotos/videos do sitio e do rio + confirmar a relacao do rio com o sitio. 175672 continua agendado ate a troca ficar pronta.",
+    "troca_feita": "21/12 ~12h30: material do Cristiano (4 videos + prints do site) -> sitio 105466 com Rio Soberbo. Os 3 posts (mesmos IDs: FB 6b28705b544619e1604aa3ea 18:30, TT 6b28705c69ca630ae25f0e66 19:00, IG 6b28705c1ade8fa540d341e9 19:31) agora tem o video/legenda do 105466, voltaram a RASCUNHO com tag aguardando aprovacao. midia/2026-12-21/105466/. Se aprovar: tag aprovado + agendar no mesmo horario.",
+    "aprovacao": "Cristiano 21/12 ~12h45: \"agora sim, e assim que eu gosto\", APROVOU o sitio 105466: FB 18:30, TT 19:00, IG 19:31 agendados com tag aprovado. Estilo registrado no topo do README."
+  },
+  "2026-12-22": {
+    "status": "PLANO B 20h01 (sem material do Cristiano). Teste 1 post/dia, dia de BUZIOS/LAGOS (a noite).",
+    "imovel": "181593 casa vista mar, Ferradura, Armacao dos Buzios, R$ 2.090.000 (NOVO). CDN de fotos voltou a funcionar em 21/12 20h.",
+    "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b29b28c14f5e292b150f6ba, TT 19:00 6b29b28d0c4260396de286bb, IG 19:31 6b29b28d0c4260396de286bd. midia/2026-12-22/181593/.",
+    "checagem_48h": "179903 (20/12) IG 1.954 views/7,7 s/11 salvos (4,6x a ref), FB 404 impr./12 cliques, TT 260 views/5,4 s; 0 comentarios no IG e TT apos 24 h. 105466 (21/12) ainda sem dados.",
+    "analise_semanal_2026-12-21": "14-20/12: Guapimirim/serra a noite segue muito acima (180138 TT 11.255 / IG 2.129; 179903 IG 1.954; 152110 IG 1.477; 181648 IG 1.111) x Buzios/Cabo Frio de dia IG 118-319 views, 3,7-6 s. Comentarios caem: 0 no 179903. 22/12 e o 1o Buzios a noite do teste: comparar na segunda 28/12.",
+    "aprovacao_auto_0701": "07h01: sem aprovacao do Cristiano ate 7h; aprovei e agendei 3 posts do 181593 (Ferradura, Buzios): FB 18:30 6b29b28c14f5e292b150f6ba, TT 19:00 6b29b28d0c4260396de286bb, IG 19:31 6b29b28d0c4260396de286bd (tag aprovado). Push enviado."
+  },
+  "2026-12-23": {
+    "status": "GRADE PRONTA E APROVADA (material do Cristiano 22/12). NAO montar Plano B nem criar posts novos para 23/12.",
+    "posts": "Rascunhos 'aguardando aprovacao': FB 18:30 6b2a7ddbcc1f5b7f8251e422, TT 19:00 6b2a7ddb38914ac607b12f76, IG 19:31 6b2a7ddc38914ac607b12f86. midia/2026-12-23/174569/. Configs em automacao/estilo_2312_174569/.",
+    "estabilizacao": "DJI com gimbal ja estavel: estabilizar.py medido em v3/v6 nao melhorou de forma clara (v6 piorou no eixo y); usados os originais em 60 fps (camera lenta mais suave). estabilizar.py agora mantem o fps original.",
+    "obs": "Cristiano abriu outra conversa para o mesmo video; pediu para fazer aqui. Conferir se a outra nao criou posts duplicados para 23/12.",
+    "v2": "Cristiano 22/12 ~10h50: faltou a cena ENTRANDO NA CASA (importante): nova cena 'Entrando na casa' = caminhada ate a porta de vidro (video 1) ACELERADA com lento na porta, e 'atravessar a porta' (zoom) para dentro da sala. Resto aprovado por ele. v2 nos 3 rascunhos (mesmos IDs): IG 20,9 s, FB 22 s, TT 15,9 s. midia/2026-12-23/174569/*_v2.mp4.",
+    "v3": "Cristiano 22/12 ~11h30 mandou o video real de ENTRADA pela porta da frente (DJI_20261222_092722). Ordem pedida: frente > entrando (rapido, lento ao ver a sala) > take dentro da sala > indo pra cozinha (rapido, lento) > resto igual. Estabilizacao total: estabilizar.py (sigma 70, zoom 1.08) usado onde melhorou (fachada, entrada, cozinha, torneira, serra); sala/banheiro/quartos ficaram com o original do gimbal (estabilizar.py e vidstab pioraram, paredes lisas sem ponto para rastrear). v3 nos 3 rascunhos (mesmos IDs): IG 22,9 s, FB 22 s, TT 15,9 s.",
+    "v4_v5": "Cristiano 22/12 13h06: pedaco de janela 'fantasma' na borda (borda espelhada da estabilizacao). estabilizar.py corrigido: zoom automatico (0 = auto, ate 1.20) e correcao reduzida no quadro que deixaria borda; nunca mais BORDER_REFLECT. Depois pediu o take da TORNEIRA GOURMET tambem no FB e TT. Final nos rascunhos (mesmos IDs): IG v4 22,9 s, FB v5 24,3 s, TT v5 17,3 s.",
+    "aprovacao": "Cristiano APROVOU em 22/12 ~13h40: FB 18:30, TT 19:00, IG 19:31 agendados com tag aprovado (IG v4, FB v5, TT v5). Nada a fazer na aprovacao automatica das 07h01.",
+    "obs_2001": "Tarefa 20h01 (22/12): grade de 23/12 conferida no Buffer: so os 3 posts aprovados do 174569 (FB 18:30, TT 19:00, IG 19:31), sem duplicata da outra conversa. Nada criado nem alterado.",
+    "checagem_48h": "179903 (20/12, campeao): IG 2.259 views, 8,1 s, 16 compart, 13 salvos (5x a ref 420); TT 342 views, 6 s, 3 compart. 105466 sitio Limoeiro (21/12): IG 509 views, 6,7 s; TT 291 views, 7,5 s; FB 321/278 alcance. 0 comentarios nos 6 posts com mais de 24 h -> na proxima grade usar pergunta de chute do preco com contagem (tipo do Reel vencedor). 181593 Buzios (22/12) ainda sem metricas.",
+    "facebook": "Cristiano 22/12 ~20h15: Instagram ja posta automatico no Facebook; nao fazer video/post separado no FB. FB 18:30 do 174569 (6b2a7ddbcc1f5b7f8251e422) voltou para rascunho SEM tag (nao agendar). O FB do 181593 de 22/12 18:30 ja tinha saido.",
+    "v6": "Cristiano 22/12 ~22h: incrementar com ULTIMA UNIDADE DISPONIVEL (dado dele), 'pode ser sua oportunidade deste ano', 'realize o sonho / pode ser sua ja' e musica mais chamativa. IG v6 19,3 s (Encendio 152 bpm, gancho 'ULTIMA UNIDADE no Centro'), TT v6 18,3 s (Countless 161 bpm). Legendas IG/TT atualizadas. Continuam agendados com tag aprovado (IG 19:31, TT 19:00).",
+    "v7": "Cristiano 22/12 ~22h20: trocar SO a musica do video 2 (TikTok). TT v7 = mesmo video com Black_Fang (152 bpm). Countless fora.",
+    "v7_ig": "Cristiano 22/12 ~22h25: IG so troca de musica, 'parecida' com a do TT (Black Fang). Comparacao de audio no acervo meta: mais parecidas Encendio (ja usada) e Birth_Of_An_Era -> IG v7 com Birth_Of_An_Era. Agendado 19:31 com tag aprovado.",
+    "fb_retirado": "Cristiano 23/12 manha: FB 18:30 (6b2a7ddbcc1f5b7f8251e422) voltou para RASCUNHO a pedido dele (IG ja compartilha no FB). Ficam so TT 19:00 e IG 19:31.",
+    "aprovacao_auto_0701": "07h01 23/12: nada aprovado. Unico rascunho de hoje (FB 18:30 6b2a7ddbcc1f5b7f8251e422) esta sem a tag 'aguardando aprovacao' (retirado pelo Cristiano), ignorado. TT 19:00 e IG 19:31 ja agendados, nao mexidos."
+  },
+  "2026-12-24": {
+    "status": "TROCA DO CRISTIANO 23/12 ~20h20: em 24/12 sai o VIDEO DE NATAL da Imobiliaria Cortes (TT 19:00 6b2c58f519ced2050a7b522a, IG 19:31 6b2c58f6f4651c6202c02082, tag aguardando aprovacao). O 181599 fica GUARDADO para outro dia ('deixa esse video ai que a gente pode usar futuramente'): rascunhos 6b2c56becf4001168b3dc1ae (TT) e 6b2c56bf19ced2050a7a92fe (IG) SEM TAG, NAO aprovar nem agendar na 07h01; quando for usar, reagendar e voltar a tag.",
+    "imovel": "181599 casa com piscina, Alto da Rasa, Armacao dos Buzios, R$ 679.000 (NOVO).",
+    "posts": "Rascunhos 'aguardando aprovacao': TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe. midia/2026-12-24/181599/.",
+    "confirmar": "Quartos: ficha 6 dorm (2 suites) x descricao 6 no terreo + 2 no 2o andar. Bairro: ficha 'Alto da Rasa' x titulo 'Alto da Boa Vista'.",
+    "checagem_48h": "181593 Buzios (22/12): IG 204 views/4,2 s/0 coment (abaixo da metade da ref 420), TT 180/4,8 s/1 coment. 105466 (21/12): IG 649/6,7 s, TT 380/7,0 s, 0 coment IG. 174569 (23/12) sem dados ainda. Ajuste: Buzios de faixa media (R$ 679 mil) com preco + bairro no 1o quadro sobre a piscina, em vez de alto padrao com vista.",
+    "natal": "automacao/natal_anim.py (HTML animado: fundo azul da marca, neve, cordao de luzes, estrela, casa, logo dourada). IG 25,8 s New_Year (meta, 144 bpm); TT 27,3 s Unglitched_Now (tiktok, 136 bpm). Pediu 'musica de Natal': nao ha musica de Natal no acervo e a busca de audio do Instagram pelo Buffer exige reconectar o canal pelo Facebook Login; avisado. midia/2026-12-24/natal/.",
+    "natal_v2": "Cristiano 23/12 ~20h40: gostou, pediu LETRAS MAIORES e uma CASINHA mais bonita/chamativa, mesma musica. v2: letras ~30% maiores, casinha de Natal ilustrada (telhado vermelho com neve, chamine com fumaca, janelas acesas, guirlanda, pisca-pisca, pinheiro e presentes). Mesmos rascunhos (TT 6b2c58f519ced2050a7b522a, IG 6b2c58f6f4651c6202c02082) com *_v2.mp4.",
+    "natal_v3": "Cristiano 23/12 ~20h55: pediu gorro de Papai Noel na logo e bolinhas de Natal no finalzinho, 'pra ver se fica no estilo'. v3 (*_v3.mp4) nos mesmos rascunhos; v2 continua hospedada se ele preferir.",
+    "natal_v4": "Cristiano 23/12 ~22h50: gorro ao contrario (espelhado) para encaixar na logo + neve caindo e grudando na logo e no gorro. v4 (*_v4.mp4) nos mesmos rascunhos (TT 6b2c58f519ced2050a7b522a, IG 6b2c58f6f4651c6202c02082).",
+    "natal_v5": "Cristiano 23/12 ~23h: '2027' em destaque, maior, brilhando e aumentando/diminuindo. v5 (*_v5.mp4): 2027 em 270 px, dourado com brilho passando, glow e pulso na batida, estrelinhas cintilando. Mesmos rascunhos.",
+    "aprovacao": "Cristiano APROVOU a v5 do Natal em 23/12 ~23h: TT 19:00 (6b2c58f519ced2050a7b522a) e IG 19:31 (6b2c58f6f4651c6202c02082) agendados com tag aprovado. Nada a fazer na aprovacao automatica das 07h01. 181599 segue guardado (rascunhos sem tag).",
+    "aprovacao_auto_0701": "07:01 nada aprovado: posts de Natal (TT 19:00 6b2c58f5..., IG 19:31 6b2c58f6...) ja estavam agendados; rascunhos 181599 sem tag ficaram como estao, conforme pedido do Cristiano.",
+    "natal_clientes_amigos": "Cristiano 24/12 ~00h: video de Natal SO para clientes e amigos, sem anuncio de imovel, mesmo ritmo, mesmas musicas (New_Year IG / Unglitched_Now TT). MODO=proprietarios natal_anim.py. midia/2026-12-24/natal_clientes_amigos/. Nao agendado: aguardando ele dizer onde e quando usar."
+  },
+  "2026-12-25": {
+    "status": "PEDIDO DO CRISTIANO 23/12 ~23h10: em 25/12 NADA de video de imovel; video de interacao 'Qual e o seu sonho para 2027? Comenta 1, 2 ou 3' no visual de Natal. Ele aprova no dia 25. NAO montar Plano B para 25/12.",
+    "posts": "Rascunhos 'aguardando aprovacao': TT 19:00 6b2c7ec03bd26f9f1311f9fd, IG 19:31 6b2c7ec1f4651c6202cb7d49. midia/2026-12-25/sonho2027/. Gerado com MODO=sonho automacao/natal_anim.py (fotos reais: 181596/01 casa com piscina Baia Formosa, 180138/01 sitio Parada Modelo, 181593/05 vista mar Ferradura). Musicas iguais as do Natal (ele gostou): New_Year (IG), Unglitched_Now (TT).",
+    "comentario_fixar": "Feliz Natal! 🎄 Qual e o seu sonho para 2027: 1, 2, 3 ou 4? Todos estao a venda: detalhes no WhatsApp (21) 97662-0027",
+    "v2": "Cristiano 23/12 ~23h30: 4 opcoes, todos no MESMO tamanho de quadro: 1 casa com piscina (181596, Baia Formosa), 2 sitio na natureza (180138, Parada Modelo), 3 SITIO COM CACHOEIRA DENTRO em Guapimirim (foto dele; recortada so na cachoeira para tirar 2 pessoas da foto; bairro/codigo nao informados), 4 CASA COM VISTA PRA PRAIA (foto dele; cidade/bairro nao informados -> selo 'Regiao dos Lagos-RJ'). *_v2.mp4 nos mesmos rascunhos. Fotos dele nao versionadas (natal/f2b.jpg, f3b.jpg). Gerar: MODO=sonho OPS='[[num,titulo,local,foto],...]' natal_anim.py.",
+    "obs_2001": "Tarefa 20h01 (24/12): grade de 25/12 conferida no Buffer: so os 2 rascunhos do sonho 2027 v2 (TT 19:00 6b2c7ec03bd26f9f1311f9fd, IG 19:31 6b2c7ec1f4651c6202cb7d49, tag aguardando aprovacao), sem duplicata. Pedido do Cristiano: sem Plano B em 25/12. Nada criado nem alterado.",
+    "aprovacao": "Cristiano 24/12 ~21h40 ('pode aprovar'): sonho 2027 v2 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2c7ec03bd26f9f1311f9fd, IG 19:31 6b2c7ec1f4651c6202cb7d49 (Reel normal, nao e de imovel). Nada a fazer na 07h01.",
+    "aprovacao_auto_0701": "07h01 25/12: nenhum rascunho do dia com tag 'aguardando aprovacao' no Buffer (os 2 do sonho 2027 ja tinham sido aprovados/agendados pelo Cristiano em 24/12 ~21h40). Nada aprovado nem alterado."
+  },
+  "2026-12-26": {
+    "status": "MATERIAL DO CRISTIANO 24/12. Cristiano 24/12 ~20h50: o DUPLEX DE R$ 249 MIL vai no SABADO 26/12 (TT 19:00 / IG 19:31, mesmos IDs). NAO montar Plano B para 26/12.",
+    "imovel": "Casa duplex em Guapimirim, R$ 249.000, ULTIMA UNIDADE, 2 quartos, a 2 min do rio/cachoeira (Cristiano: 'ver qual dos dois fica melhor' -> IG 'cachoeira', TT 'rio', teste A/B). Sem codigo/bairro informados: selo so 'Guapimirim-RJ'.",
+    "posts": "Rascunhos 'aguardando aprovacao': TT 19:00 6b2daeaf9b795f9a8dd2edae (14,1 s, Storms_Crest), IG 19:31 6b2daeb03b7750b7ea54d428 (16,5 s, Rise_Up). midia/2026-12-27/duplex249/. Configs automacao/estilo_2712_duplex249/.",
+    "confirmar": "Bairro, codigo do site, se aceita financiamento; ha um objeto vermelho na pia da cozinha (aparece 1,9 s).",
+    "aprovacao": "Cristiano 24/12 ~21h30 ('vc consegue fazer o reel de teste' + 'ja deixa aprovado' + 'e o de sabado 249 mil'): duplex 249 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2daeaf9b795f9a8dd2edae, IG 19:31 6b2daeb03b7750b7ea54d428 agora como REEL DE TESTE (trialReelGraduationStrategy automatic). Nada a fazer na 07h01.",
+    "obs_2001": "Tarefa 20h01 (25/12): grade de 26/12 conferida no Buffer: so os 2 posts aprovados/agendados do duplex 249 (TT 19:00 6b2daeaf9b795f9a8dd2edae, IG 19:31 6b2daeb03b7750b7ea54d428), sem duplicata. Pedido do Cristiano: sem Plano B em 26/12. Nada criado nem alterado.",
+    "checagem_48h": "174569 (23/12): IG 1.797 views/6,3 s/12 compart/2 salvos (4,3x a ref 420 -> candidato a campeao), 0 comentarios no IG apos 24 h; TT 388 views/7,2 s/2 coment; FB 176 alcance/4 cliques. Natal (24/12): TT 84 views/1,9 s (abaixo da metade da ref 320), IG ainda sem dados consolidados (4 views). Sonho 2027 (25/12) sem dados. Grade de 26/12 ja aprovada pelo Cristiano: sem ajuste.",
+    "aprovacao_auto_0701": "07h01 26/12: nenhum rascunho de hoje pendente no Buffer (grade ja aprovada/agendada); nada aprovado automaticamente."
+  },
+  "2026-12-27": {
+    "status": "Cristiano 24/12 ~20h50: BUZIOS (181599 v2) vai no DOMINGO 27/12 (TT 19:00 6b2c56becf4001168b3dc1ae / IG 19:31 6b2c56bf19ced2050a7a92fe, Reel de teste). NAO montar Plano B para 27/12.",
+    "reaproveitar": "Rascunhos prontos do 181599 (casa com piscina Alto da Rasa, Buzios, R$ 679 mil), guardados de 24/12, SEM TAG: TT 6b2c56becf4001168b3dc1ae, IG 6b2c56bf19ced2050a7a92fe. Usar primeiro (regra 'reaproveitar o que ja esta pronto'): mover para 26/12 TT 19:00 / IG 19:31, tag aguardando aprovacao. Confirmar com o Cristiano os dados de quartos (ficha 6 x descricao 6+2) e bairro (Alto da Rasa x Alto da Boa Vista).",
+    "feito": "Cristiano 24/12 ~20h30 (apos relatorio Windsor 30 dias: Buzios 105-372 de alcance x Guapimirim noite ~1.000+): BUZIOS E PRIORIDADE, SO ORGANICO. Novos ganchos aprovados ('vamos fazer isso'): mar/praia ou distancia da praia no 1o quadro, preco acessivel, POV fim de semana, comparacao Buzios x Guapimirim (1 ou 2), fato raro, potencial de temporada; Reel de TESTE (trialReelGraduationStrategy automatic) em todo Reel de Buzios; 1a linha da legenda com busca 'Casa a venda em Buzios RJ' + bairro; 12-15 s. 181599 refeito (v2): IG 14,6 s gancho 'A 5 min da Praia da Marina' + trial reel, 19:31; TT 14,1 s 'POV: sabado de manha na sua casa em Buzios', 19:00. Mesmos IDs (IG 6b2c56bf19ced2050a7a92fe, TT 6b2c56becf4001168b3dc1ae), tag aguardando aprovacao. Configs automacao/estilo_2612_181599_*.json. Quartos (6 x 6+2) e bairro (Alto da Rasa x Alto da Boa Vista) ainda sem confirmacao.",
+    "obs_aprovacao": "24/12 ~21h30: 181599 tinha sido agendado por engano em 26/12; voltou para RASCUNHO em 27/12 (TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe, trial reel) com tag aguardando aprovacao. Cristiano ainda nao aprovou.",
+    "aprovacao": "Cristiano 24/12 ~21h35 ('parece uma boa ideia'): 181599 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe (reel de teste). Nada a fazer na 07h01. Quartos/bairro seguem sem confirmacao."
+  }
 }
