@@ -1,3 +1,7 @@
+# ⚠️ REEL NORMAL + REEL DE TESTE — CRISTIANO, 26/12/2026 (substitui o 'só teste' de 24/12 abaixo)
+- Cristiano esperava DOIS posts no Instagram por imóvel: um Reel NORMAL (aparece na grade/seguidores) e um Reel de TESTE (não seguidores). Daqui para frente, cada imóvel no Instagram sai nos dois formatos, com VERSÕES DIFERENTES (gancho/ordem/música do acervo meta/ diferentes, para não ser vídeo repetido) e em horários diferentes dentro das janelas (ex.: normal 19:31 e teste 12h30-13h30, ou vice-versa). Normal: `{"type":"reel","shouldShareToFeed":true}`; teste: + `"trialReelGraduationStrategy":"automatic"`.
+- Conta como 2 Reels no dia (nunca 3). O Facebook pode repostar o Reel sozinho (via network): não duplicar o mesmo vídeo no FB.
+
 # ⚠️ REEL DE TESTE EM TODO REEL DE IMÓVEL — CRISTIANO, 24/12/2026 ("vamos fazer nas demais para ver se dá resultado")
 - Todo Reel de IMÓVEL no Instagram (Guapimirim, Búzios e demais regiões) sai como Reel de teste: no `create_post`/`edit_post`, `metadata.instagram` = `{"type": "reel", "shouldShareToFeed": true, "trialReelGraduationStrategy": "automatic"}` (Instagram mostra primeiro a não seguidores e libera para os seguidores se for bem). Sem colaboradores nesses posts.
 - Não vale para vídeos institucionais/datas (Natal, sonho 2027, captação), salvo pedido dele.
