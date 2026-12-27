@@ -297,6 +297,7 @@
  },
  "2026-12-30": {
   "avatar_retirado": "Cristiano 27/12: retirar o video do avatar (financiamento, entrada x parcela) de 30/12 porque ele fez outra versao. IG 19:31 6b2ef7f2b240e18b87b304b6 e TT 19:00 6b2ef7f273b72b98a4df8429 voltaram para RASCUNHO (nao excluidos). Aguardando a nova versao.",
-  "avatar_sem_selo_ia": "Cristiano 27/12: na NOVA versao do avatar, publicar SEM marcar 'feito com IA' (isAiGenerated false no IG e no TT). Foi avisado do risco (regras do IG/TT, possivel selo automatico pela plataforma) e decidiu manter. Aguardando o arquivo da nova versao."
+  "avatar_sem_selo_ia": "Cristiano 27/12: na NOVA versao do avatar, publicar SEM marcar 'feito com IA' (isAiGenerated false no IG e no TT). Foi avisado do risco (regras do IG/TT, possivel selo automatico pela plataforma) e decidiu manter. Aguardando o arquivo da nova versao.",
+  "avatar_manual": "Cristiano 27/12: vai enviar a nova versao do avatar para melhorias (gancho e estrategia); depois ELE baixa e posta MANUALMENTE. Nao agendar o avatar no Buffer. Rascunhos antigos 6b2ef7f2b240e18b87b304b6 (IG) e 6b2ef7f273b72b98a4df8429 (TT) ficam como estao."
  }
 }
