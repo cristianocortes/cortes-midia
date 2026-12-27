@@ -7,7 +7,9 @@ DUR = 47.496
 FONT = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
 SPEED = 1.08
 KEEP_PAUSE = 0.12
-DESTAQUES = False  # Cristiano 27/12: sem faixas, o video ja tem as legendas originais  # segundos de pausa mantidos
+DESTAQUES = False
+MUS_VOZ = 0.30    # musica ~10 dB abaixo da voz (Cristiano 27/12: estava inaudivel)
+MUS_FINAL = 0.85  # musica sobe na tela final  # Cristiano 27/12: sem faixas, o video ja tem as legendas originais  # segundos de pausa mantidos
 
 # pausas detectadas (silencedetect -35 dB / 0,25 s)
 PAUSES = [(3.32,3.85),(5.79,6.25),(8.60,8.93),(11.22,11.50),(13.84,14.20),(16.23,16.59),
@@ -81,7 +83,8 @@ def build(out, music, handle, short, card):
     total_v = total + CARD - XF
     fo = max(total + CARD - XF - 2.5, 0)
     af = (f"[ac]atempo={SPEED},loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur={CARD}[voz];"
-          f"[1:a]atrim=0:{total+CARD+0.5:.2f},asetpts=PTS-STARTPTS,volume=0.10,"
+          f"[1:a]atrim=0:{total+CARD+0.5:.2f},asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5:LRA=11,"
+          f"volume='if(lt(t,{total:.2f}),{MUS_VOZ},{MUS_FINAL})':eval=frame,"
           f"afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=2[mus];"
           f"[voz][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[ao]")
     fc = "".join(parts) + cat + vf + af
