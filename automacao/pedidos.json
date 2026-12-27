@@ -293,5 +293,8 @@
   "aprovacao": "Cristiano 24/12 ~21h35 ('parece uma boa ideia'): 181599 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe (reel de teste). Nada a fazer na 07h01. Quartos/bairro seguem sem confirmacao.",
   "obs_2001": "Tarefa 20h01 (26/12): grade de 27/12 conferida no Buffer: so os 2 posts aprovados/agendados do 181599 Buzios (TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe), sem duplicata. Pedido do Cristiano: sem Plano B em 27/12. Nada criado nem alterado.",
   "checagem_48h": "Sonho 2027 (25/12): IG 31 views/3,8 s/0 coment; TT 80 views/2,8 s/0 coment; FB 179 alcance/2 reacoes/0 coment -> IG e TT abaixo da metade da ref (formato multi-imovel de 26-28 s nao segurou; voltar a 1 imovel por video, 12-20 s). Duplex 249 (26/12, 19h) ainda sem dados. Grade de 27/12 ja aprovada: sem ajuste; levar para a analise de segunda 28/12."
+ },
+ "2026-12-30": {
+  "avatar_retirado": "Cristiano 27/12: retirar o video do avatar (financiamento, entrada x parcela) de 30/12 porque ele fez outra versao. IG 19:31 6b2ef7f2b240e18b87b304b6 e TT 19:00 6b2ef7f273b72b98a4df8429 voltaram para RASCUNHO (nao excluidos). Aguardando a nova versao."
  }
 }
