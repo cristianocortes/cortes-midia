@@ -712,6 +712,19 @@
     "IG": "preco+bairro no 1o quadro sobre a piscina (25), 'Casa com piscina em Buzios', opiniao 'barato ou caro?', 19,3 s, mov rodar zoom 0, Quantum_Heartbeat, capa 0,1 s",
     "TT": "'2 casas + piscina por R$ 679 mil' sobre a varanda (15), escolha 1/2 morar ou temporada, 14,1 s, rodar zoom 0.08, Sunrise, capa piscina 11,2 s"
    }
+  },
+  "181577": {
+   "ultimo": {
+    "IG": "2026-12-28",
+    "TT": "2026-12-28"
+   },
+   "desempenho": {},
+   "obs": "Casa linear Unamar, Cabo Frio R$ 410.000; 3q; 2 banh; 2 vagas; 200 m da praia; RGI; aceita financiamento; fora de condominio. Metragem 168 x 160 m2 (nao usar). Fotos sem logo. Aereas 06/07/19 (19 mostra a casa + mar).",
+   "formatos_2812": {
+    "IG_teste": "12:32 gancho preco+praia sobre varanda 08, pergunta escolha 1/2, Break_It",
+    "IG_normal": "19:31 'A 200 m da praia' sobre varanda 03, opiniao barato ou caro, Better",
+    "TT": "19:00 'R$ 410 mil a 200 m da praia' sobre area gourmet 02, SIM/NAO, Thunderfront"
+   }
   }
  },
  "campeoes": {

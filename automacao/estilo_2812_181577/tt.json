@@ -1,0 +1,76 @@
+{
+ "selo": "Unamar • Cabo Frio-RJ",
+ "serie": "CÔRTES CABO FRIO",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho_tams": [
+  96,
+  96
+ ],
+ "gancho_sub_tam": 46,
+ "saida": "out/tt_mudo.mp4",
+ "musica_wav": "out/tt.wav",
+ "bpm": 117,
+ "gancho": "R$ 410 mil\na 200 m da praia",
+ "gancho_sub": "Casa linear • Unamar, Cabo Frio",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/home/claude/w28/181577/orig/02.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/16.jpg",
+   "seg": 2.05,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Cozinha planejada"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/13.jpg",
+   "seg": 2.05,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "3 quartos"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/09.jpg",
+   "seg": 2.05,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_esq",
+   "texto": "Quintal",
+   "sub": "aceita financiamento"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/08.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Varanda",
+   "sub": "a 200 m da praia"
+  }
+ ],
+ "final": {
+  "titulo": "Casa linear",
+  "local": "Unamar • Cabo Frio-RJ",
+  "preco": "R$ 410.000",
+  "pergunta": "Moraria aqui? SIM ou NÃO",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Cabo Frio pra vender?\nFale com a Côrtes"
+ }
+}

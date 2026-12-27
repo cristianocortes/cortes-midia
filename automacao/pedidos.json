@@ -293,11 +293,18 @@
   "aprovacao": "Cristiano 24/12 ~21h35 ('parece uma boa ideia'): 181599 APROVADO e AGENDADO com tag aprovado: TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe (reel de teste). Nada a fazer na 07h01. Quartos/bairro seguem sem confirmacao.",
   "obs_2001": "Tarefa 20h01 (26/12): grade de 27/12 conferida no Buffer: so os 2 posts aprovados/agendados do 181599 Buzios (TT 19:00 6b2c56becf4001168b3dc1ae, IG 19:31 6b2c56bf19ced2050a7a92fe), sem duplicata. Pedido do Cristiano: sem Plano B em 27/12. Nada criado nem alterado.",
   "checagem_48h": "Sonho 2027 (25/12): IG 31 views/3,8 s/0 coment; TT 80 views/2,8 s/0 coment; FB 179 alcance/2 reacoes/0 coment -> IG e TT abaixo da metade da ref (formato multi-imovel de 26-28 s nao segurou; voltar a 1 imovel por video, 12-20 s). Duplex 249 (26/12, 19h) ainda sem dados. Grade de 27/12 ja aprovada: sem ajuste; levar para a analise de segunda 28/12.",
-  "aprovacao_auto_0701": "27/12 07:01: nenhum rascunho de hoje com tag 'aguardando aprovacao' no Buffer; nada aprovado nem alterado."
+  "aprovacao_auto_0701": "27/12 07:01: nenhum rascunho de hoje com tag 'aguardando aprovacao' no Buffer; nada aprovado nem alterado.",
+  "reel_normal_faltou": "Cristiano 27/12 ~20h: reclamou que no IG so saiu o Reel de TESTE do 181599 (regra de 26/12: Reel NORMAL + Reel de TESTE por imovel). Criado Reel normal com a versao v1 (midia/2026-12-24/181599/casa_181599_IG.mp4, Quantum_Heartbeat, 'barato ou caro?'), rascunho IG 6b3199d17b4f623d92a739d4 para 27/12 20:40, tag aguardando aprovacao; pedido o ok dele."
  },
  "2026-12-30": {
   "avatar_retirado": "Cristiano 27/12: retirar o video do avatar (financiamento, entrada x parcela) de 30/12 porque ele fez outra versao. IG 19:31 6b2ef7f2b240e18b87b304b6 e TT 19:00 6b2ef7f273b72b98a4df8429 voltaram para RASCUNHO (nao excluidos). Aguardando a nova versao.",
   "avatar_sem_selo_ia": "Cristiano 27/12: na NOVA versao do avatar, publicar SEM marcar 'feito com IA' (isAiGenerated false no IG e no TT). Foi avisado do risco (regras do IG/TT, possivel selo automatico pela plataforma) e decidiu manter. Aguardando o arquivo da nova versao.",
   "avatar_manual": "Cristiano 27/12: vai enviar a nova versao do avatar para melhorias (gancho e estrategia); depois ELE baixa e posta MANUALMENTE. Nao agendar o avatar no Buffer. Rascunhos antigos 6b2ef7f2b240e18b87b304b6 (IG) e 6b2ef7f273b72b98a4df8429 (TT) ficam como estao."
+ },
+ "2026-12-28": {
+  "status": "Plano B 20h01 (27/12). Teste '1 post por dia' acabou em 27/12; perguntado ao Cristiano se prorroga (28 = Lagos) ou volta ao ritmo anterior. Sem resposta ate a criacao: montado 1 imovel da Regiao dos Lagos (compativel com a prorrogacao e com a regra Reel normal + teste = 2 Reels/dia).",
+  "imovel": "181577 casa linear Unamar, Cabo Frio, R$ 410.000, 3 quartos, 200 m da praia (site), RGI, aceita financiamento, fora de condominio. NOVO. Metragem conflitante no site (168 m2 ficha x 160 m2 descricao): fora da tela.",
+  "posts": "Rascunhos 'aguardando aprovacao': IG TESTE 12:32 6b319b4dff2c8162da9882ec (17,1 s, Break_It, gancho 'Casa a 200 m da praia por R$ 410 mil', pergunta 1 ou 2), TT 19:00 6b319b4dd04507edc8a8e1ed (15,8 s, Thunderfront, SIM/NAO), IG NORMAL 19:31 6b319b4e65381f754b6a97f9 (19,1 s, Better, 'barato ou caro?'). midia/2026-12-28/181577/. Configs em automacao/estilo_2812_181577/. Sem post separado no FB (regra 22/12).",
+  "checagem_48h": "Duplex 249 (26/12): IG teste cachoeira 165 views/3,6 s (abaixo da metade da ref 420), IG normal rio 603 views/6,2 s/3 compart, TT 205 views/5,8 s; 0 comentarios em tudo. Sonho 2027 (25/12): IG 40, TT 98. Ajuste: IG teste de 28/12 abre com o preco + praia escrito no 1o quadro e pergunta 1 ou 2."
  }
 }

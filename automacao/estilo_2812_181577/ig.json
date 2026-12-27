@@ -1,0 +1,96 @@
+{
+ "selo": "Unamar • Cabo Frio-RJ",
+ "serie": "CÔRTES CABO FRIO",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho_tams": [
+  96,
+  96
+ ],
+ "gancho_sub_tam": 46,
+ "saida": "out/ig_mudo.mp4",
+ "musica_wav": "out/ig.wav",
+ "bpm": 123,
+ "gancho": "A 200 m\nda praia",
+ "gancho_sub": "Casa linear em Unamar • R$ 410 mil",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "arquivo": "/home/claude/w28/181577/orig/03.jpg",
+   "seg": 2.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/15.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Sala integrada"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/16.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Cozinha planejada",
+   "sub": "Salva pra comparar depois"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/11.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "entra_esq",
+   "texto": "3 quartos"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/05.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Garagem coberta",
+   "sub": "2 vagas"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/09.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Quintal com jardim",
+   "sub": "Manda pra quem sonha com casa de praia"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/02.jpg",
+   "seg": 2.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Área gourmet",
+   "sub": "sem taxa de condomínio"
+  }
+ ],
+ "final": {
+  "titulo": "Casa linear",
+  "local": "Unamar • Cabo Frio-RJ",
+  "preco": "R$ 410.000",
+  "pergunta": "R$ 410 mil: barato ou caro?",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Cabo Frio pra vender?\nFale com a Côrtes"
+ }
+}

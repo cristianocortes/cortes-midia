@@ -1,0 +1,87 @@
+{
+ "selo": "Unamar • Cabo Frio-RJ",
+ "serie": "CÔRTES CABO FRIO",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho_tams": [
+  90,
+  90,
+  90
+ ],
+ "gancho_sub_tam": 46,
+ "saida": "out/igt_mudo.mp4",
+ "musica_wav": "out/igt.wav",
+ "bpm": 123,
+ "gancho": "Casa a 200 m\nda praia por\nR$ 410 mil",
+ "gancho_sub": "Unamar • Cabo Frio • aceita financiamento",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/home/claude/w28/181577/orig/08.jpg",
+   "seg": 2.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/17.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Cozinha planejada"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/12.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "3 quartos",
+   "sub": "com marcenaria planejada"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/15.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Sala de estar e jantar"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/09.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Quintal",
+   "sub": "casa independente, fora de condomínio"
+  },
+  {
+   "arquivo": "/home/claude/w28/181577/orig/03.jpg",
+   "seg": 2.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Varanda gourmet",
+   "sub": "Manda pra quem quer casa na praia"
+  }
+ ],
+ "final": {
+  "titulo": "Casa linear",
+  "local": "Unamar • Cabo Frio-RJ",
+  "preco": "R$ 410.000",
+  "pergunta": "Morar ou praia? Comenta 1 ou 2",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Cabo Frio pra vender?\nFale com a Côrtes"
+ }
+}
