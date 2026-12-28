@@ -307,5 +307,11 @@
   "posts": "Rascunhos 'aguardando aprovacao': IG TESTE 12:32 6b319b4dff2c8162da9882ec (17,1 s, Break_It, gancho 'Casa a 200 m da praia por R$ 410 mil', pergunta 1 ou 2), TT 19:00 6b319b4dd04507edc8a8e1ed (15,8 s, Thunderfront, SIM/NAO), IG NORMAL 19:31 6b319b4e65381f754b6a97f9 (19,1 s, Better, 'barato ou caro?'). midia/2026-12-28/181577/. Configs em automacao/estilo_2812_181577/. Sem post separado no FB (regra 22/12).",
   "checagem_48h": "Duplex 249 (26/12): IG teste cachoeira 165 views/3,6 s (abaixo da metade da ref 420), IG normal rio 603 views/6,2 s/3 compart, TT 205 views/5,8 s; 0 comentarios em tudo. Sonho 2027 (25/12): IG 40, TT 98. Ajuste: IG teste de 28/12 abre com o preco + praia escrito no 1o quadro e pergunta 1 ou 2.",
   "aprovacao_auto_0701": "07h01: sem aprovacao do Cristiano ate 7h; aprovados e agendados 3 posts (tag aprovado), cod. 181577 Unamar: IG 12:32 6b319b4dff2c8162da9882ec, TT 19:00 6b319b4dd04507edc8a8e1ed, IG 19:31 6b319b4e65381f754b6a97f9. Horarios planejados mantidos."
+ },
+ "2026-12-29": {
+  "status": "MATERIAL DO CRISTIANO 28/12 ~10h52 (9 videos WhatsApp 576x1024). NAO montar Plano B para 29/12 (dia de Guapimirim).",
+  "imovel": "Casa Caneca Fina, Guapimirim R$ 280.000 (Cristiano): 2 quartos, sala, cozinha, banheiro, quintal amplo, perto do rio da Caneca Fina (agua cristalina). Sem codigo do site; rio NAO aparece nos videos (so citado no texto).",
+  "posts": "Rascunhos 'aguardando aprovacao': IG TESTE 12:32 6b326d4609c2a581b2c398d4 (17,9 s, Rise, 'Quintal amplo perto do rio', 1 ou 2), TT 19:00 6b326d49bef58d560bc64704 (15,8 s, Canyons, SIM/NAO), IG NORMAL 19:31 6b326d4c11e05e9632dc54ea (19,2 s, Golden_Baile, barato ou caro?). midia/2026-12-29/canecafina/. Configs automacao/estilo_2912_canecafina/.",
+  "confirmar": "Rotulos 'Sala' (v7) e '2 quartos' (v9) deduzidos dos videos; codigo do site; se aceita financiamento."
  }
 }

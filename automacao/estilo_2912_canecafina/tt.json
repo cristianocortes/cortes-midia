@@ -1,0 +1,81 @@
+{
+ "selo": "Caneca Fina • Guapimirim-RJ",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho_tams": [
+  88,
+  88
+ ],
+ "gancho_sub_tam": 46,
+ "saida": "out/tt_mudo.mp4",
+ "musica_wav": "out/tt.wav",
+ "bpm": 117,
+ "gancho": "Casa por R$ 280 mil\nperto do rio",
+ "gancho_sub": "Caneca Fina • Guapimirim",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "video": "/home/claude/w29/src/v1.mp4",
+   "ss": 0.2,
+   "seg": 2.6,
+   "vel": 0.8
+  },
+  {
+   "video": "/home/claude/w29/src/v4.mp4",
+   "ss": 0.5,
+   "seg": 2.05,
+   "texto": "Cozinha",
+   "trans": "whip",
+   "rampa": [
+    2.4,
+    0.45
+   ]
+  },
+  {
+   "video": "/home/claude/w29/src/v9.mp4",
+   "ss": 0.3,
+   "seg": 2.05,
+   "texto": "2 quartos",
+   "trans": "corte",
+   "rampa": [
+    2.2,
+    0.5
+   ]
+  },
+  {
+   "video": "/home/claude/w29/src/v7.mp4",
+   "ss": 0.3,
+   "seg": 2.05,
+   "texto": "Sala",
+   "trans": "entra_dir",
+   "rampa": [
+    2.4,
+    0.45
+   ]
+  },
+  {
+   "video": "/home/claude/w29/src/v5.mp4",
+   "ss": 0.5,
+   "seg": 3.1,
+   "texto": "Quintal amplo",
+   "sub": "perto do rio, água cristalina",
+   "trans": "zoom",
+   "rampa": [
+    2.0,
+    0.5
+   ]
+  }
+ ],
+ "final": {
+  "titulo": "Casa com quintal amplo",
+  "local": "Caneca Fina • Guapimirim-RJ",
+  "preco": "R$ 280.000",
+  "pergunta": "Você moraria aqui? SIM ou NÃO",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}
