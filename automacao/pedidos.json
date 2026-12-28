@@ -312,6 +312,16 @@
   "status": "MATERIAL DO CRISTIANO 28/12 ~10h52 (9 videos WhatsApp 576x1024). NAO montar Plano B para 29/12 (dia de Guapimirim).",
   "imovel": "Casa Caneca Fina, Guapimirim R$ 280.000 (Cristiano): 2 quartos, sala, cozinha, banheiro, quintal amplo, perto do rio da Caneca Fina (agua cristalina). Sem codigo do site; rio NAO aparece nos videos (so citado no texto).",
   "posts": "Rascunhos 'aguardando aprovacao': IG TESTE 12:32 6b326d4609c2a581b2c398d4 (17,9 s, Rise, 'Quintal amplo perto do rio', 1 ou 2), TT 19:00 6b326d49bef58d560bc64704 (15,8 s, Canyons, SIM/NAO), IG NORMAL 19:31 6b326d4c11e05e9632dc54ea (19,2 s, Golden_Baile, barato ou caro?). midia/2026-12-29/canecafina/. Configs automacao/estilo_2912_canecafina/.",
-  "confirmar": "Rotulos 'Sala' (v7) e '2 quartos' (v9) deduzidos dos videos; codigo do site; se aceita financiamento."
+  "confirmar": "Rotulos 'Sala' (v7) e '2 quartos' (v9) deduzidos dos videos; codigo do site; se aceita financiamento.",
+  "obs_2001": "Tarefa 20h01 (28/12): grade de 29/12 conferida no Buffer: 3 rascunhos 'aguardando aprovacao' da Caneca Fina (IG teste 12:32 6b326d4609c2a581b2c398d4, TT 19:00 6b326d49bef58d560bc64704, IG normal 19:31 6b326d4c11e05e9632dc54ea), sem duplicata. Material do Cristiano: sem Plano B. Nada criado nem alterado.",
+  "checagem_48h": "181599 Buzios (27/12): IG teste 284 views/4,8 s, TT 155 views/3,9 s (abaixo da metade da ref), FB 346 alcance; 0 comentarios. Duplex 249 (26/12): IG normal 747/6 s/3 compart x IG teste 190/3,3 s. 181577 (28/12) ainda sem dados."
+ },
+ "analise_semanal_2026-12-28": {
+  "teste_1_post_dia_21_27": "IG imoveis: 691 (sitio Limoeiro), 256 (Buzios noite), 1.883 (174569 Centro), 190 teste + 747 normal (duplex 249), 284 (Buzios noite, teste). TT: 477, 301, 687, 295, 155. Semana 14-20 (2/dia): IG Guapimirim noite 1.193-2.504; TT 2 virais (25.434 e 5.671) + 1.333-1.606. 1 post/dia NAO aumentou o alcance por post e derrubou o total da semana.",
+  "buzios_noite_x_dia": "Buzios a noite 256/284 no IG = mesma faixa de Buzios de dia (133-341). Horario nao resolve Buzios; Guapimirim a noite segue o forte.",
+  "reel_teste_x_normal": "1 comparacao direta (26/12 duplex): normal 747 views/6 s x teste 190/3,3 s. Amostra pequena; teste nao mostrou ganho ate agora.",
+  "comentarios": "IG com 0 comentarios desde 20/12; TT 4 no 174569 (23/12). Datas (Natal/sonho 2027) foram o pior formato (IG 22-45 views).",
+  "referencias": "IG mediana 2 semanas 341 views (media 788, puxada pelos campeoes), ~6 s; TT mediana ~450 (media distorcida pelos virais), ~5,5 s. Manter ref IG 420 e subir TT para 450.",
+  "proposta": "Enviada ao Cristiano: voltar a 2 imoveis/dia (Guapimirim/serra sempre a noite + 2o imovel de dia), Buzios de dia 2-3x/semana, manter IG normal+teste por mais 1 semana para ter amostra. Aguardando ok; sem ok vale o ritmo anterior (regra de 20/12)."
  }
 }
