@@ -1,0 +1,95 @@
+{
+ "selo": "Tucuns • Armação dos Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "saida": "out/igt_mudo.mp4",
+ "musica_wav": "out/igt.wav",
+ "bpm": 112,
+ "gancho_tams": [
+  90,
+  90,
+  90
+ ],
+ "gancho": "Casa a ~3 min\nda praia em Búzios\npor R$ 449 mil",
+ "gancho_sub": "Tucuns • 2 suítes • condomínio tranquilo",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/21.jpg",
+   "seg": 2.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/08.jpg",
+   "seg": 2.1,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Sala"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/13.jpg",
+   "seg": 2.1,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Cozinha"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/11.jpg",
+   "seg": 2.1,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "2 suítes"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/10.jpg",
+   "seg": 2.1,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Andar de cima",
+   "sub": "casa duplex"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/15.jpg",
+   "seg": 2.1,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Churrasqueira"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/18.jpg",
+   "seg": 2.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Quintal privativo murado",
+   "sub": "Manda pra quem sonha com casa na praia"
+  }
+ ],
+ "final": {
+  "titulo": "Casa duplex • 2 suítes",
+  "local": "Tucuns • Armação dos Búzios-RJ",
+  "preco": "R$ 449.000",
+  "pergunta": "Morar ou fim de semana? Comenta 1 ou 2",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}

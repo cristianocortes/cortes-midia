@@ -1,0 +1,84 @@
+{
+ "selo": "Tucuns • Armação dos Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "saida": "out/tt_mudo.mp4",
+ "musica_wav": "out/tt.wav",
+ "bpm": 129,
+ "gancho_tams": [
+  96,
+  96
+ ],
+ "gancho": "R$ 449 mil\nem Búzios",
+ "gancho_sub": "2 suítes • ~3 min da praia • Tucuns",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/22.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/03.jpg",
+   "seg": 1.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Casa duplex"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/08.jpg",
+   "seg": 1.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Sala"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/12.jpg",
+   "seg": 1.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Suíte"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/15.jpg",
+   "seg": 1.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Churrasqueira"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/21.jpg",
+   "seg": 2.6,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Quintal privativo",
+   "sub": "área externa murada"
+  }
+ ],
+ "final": {
+  "titulo": "Casa duplex • 2 suítes",
+  "local": "Tucuns • Armação dos Búzios-RJ",
+  "preco": "R$ 449.000",
+  "pergunta": "Você moraria aqui? SIM ou NÃO",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}

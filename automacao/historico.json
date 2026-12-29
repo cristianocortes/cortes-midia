@@ -718,13 +718,29 @@
     "IG": "2026-12-28",
     "TT": "2026-12-28"
    },
-   "desempenho": {},
+   "desempenho": {
+    "IG_teste_2812": {
+     "views": 934,
+     "tempo_s": 5.16,
+     "coment": 1,
+     "compart": 1
+    },
+    "IG_2812": {
+     "views": 219,
+     "tempo_s": 4.95
+    },
+    "TT_2812": {
+     "views": 172,
+     "tempo_s": 4.51
+    }
+   },
    "obs": "Casa linear Unamar, Cabo Frio R$ 410.000; 3q; 2 banh; 2 vagas; 200 m da praia; RGI; aceita financiamento; fora de condominio. Metragem 168 x 160 m2 (nao usar). Fotos sem logo. Aereas 06/07/19 (19 mostra a casa + mar).",
    "formatos_2812": {
     "IG_teste": "12:32 gancho preco+praia sobre varanda 08, pergunta escolha 1/2, Break_It",
     "IG_normal": "19:31 'A 200 m da praia' sobre varanda 03, opiniao barato ou caro, Better",
     "TT": "19:00 'R$ 410 mil a 200 m da praia' sobre area gourmet 02, SIM/NAO, Thunderfront"
-   }
+   },
+   "candidato_campeao": "IG teste 28/12 > 2x ref"
   },
   "canecafina_280k": {
    "ultimo": {
@@ -733,6 +749,14 @@
    },
    "desempenho": {},
    "obs": "Casa Caneca Fina Guapimirim R$ 280 mil, 2q, quintal amplo, perto do rio (material do Cristiano 28/12, sem codigo)."
+  },
+  "179222": {
+   "ultimo": {
+    "IG": "2026-12-30",
+    "TT": "2026-12-30"
+   },
+   "desempenho": {},
+   "obs": "Casa duplex em condominio Tucuns, Armacao dos Buzios R$ 449.000; 2 suites; 3 vagas; churrasqueira; ~3 min da praia; nao aceita financiamento. Fotos com logo nova (LaMa ok). 30/12: IG teste abertura varanda/quintal + preco/praia (1 ou 2); TT preco no 1o quadro (SIM/NAO); IG normal POV + chute do preco."
   }
  },
  "campeoes": {

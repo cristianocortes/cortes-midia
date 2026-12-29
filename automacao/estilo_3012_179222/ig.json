@@ -1,0 +1,96 @@
+{
+ "selo": "Tucuns • Armação dos Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "capa_no_gancho": true,
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "saida": "out/ig_mudo.mp4",
+ "musica_wav": "out/ig.wav",
+ "bpm": 144,
+ "gancho_tams": [
+  84,
+  84
+ ],
+ "contagem": true,
+ "gancho": "POV: sábado de manhã\nna sua casa em Búzios",
+ "gancho_sub": "Quanto você acha que ela custa?",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/19.jpg",
+   "seg": 2.9,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/01.jpg",
+   "seg": 2.2,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Casa duplex",
+   "sub": "~3 min da praia"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/14.jpg",
+   "seg": 2.2,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "entra_esq",
+   "texto": "Sala e cozinha"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/12.jpg",
+   "seg": 2.2,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Suíte"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/09.jpg",
+   "seg": 2.2,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Andar de cima",
+   "sub": "Salva pra comparar depois"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/16.jpg",
+   "seg": 2.2,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Churrasqueira"
+  },
+  {
+   "arquivo": "/tmp/claude-0/d30/179222/sel/limpa/22.jpg",
+   "seg": 3.0,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Área externa coberta",
+   "sub": "quintal com espaço privativo"
+  }
+ ],
+ "final": {
+  "titulo": "Casa duplex • 2 suítes",
+  "local": "Tucuns • Armação dos Búzios-RJ",
+  "preco": "R$ 449.000",
+  "pergunta": "Você chutou quanto? Comenta",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}
