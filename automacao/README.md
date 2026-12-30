@@ -1,3 +1,10 @@
+# ⚠️⚠️ TIKTOK: 2 VÍDEOS POR DIA — CRISTIANO, 30/12/2026 (vale a partir de 31/12; sobre o '1 post por dia' no TikTok)
+- Motivo: TikTok com poucas views. Análise de 30/12 (60 posts, 30/11-29/12): os virais foram todos Guapimirim/serra (02/12 R$ 260 mil piscina 33 mil; 16/12 sítio Parada Modelo 28 mil; 14/12 R$ 170 mil 5,9 mil; 05/12 POV 5,8 mil); Búzios/Cabo Frio nunca passaram de 653 no TT; desde 20/12 (1 TT/dia, metade Lagos) o máximo foi 741.
+- Daqui para frente: 2 TikToks por dia, 14:00 e 19:00, cada um de um imóvel DIFERENTE, com vídeo, gancho e música (acervo tiktok/) próprios. Instagram continua 1 imóvel por dia (Reel teste + Reel normal) e sem post separado no Facebook.
+- O 1º TikTok é o imóvel do dia (Lagos no dia de Lagos, de preferência às 14h). O 2º é outro imóvel: de preferência Guapimirim/serra, preço surpresa (até ~R$ 300 mil) ou natureza/piscina, ou um campeão em nova rodada (vídeo e gancho novos, 1x/semana).
+- O Cristiano NÃO aprovou (30/12) tirar Lagos do TikTok nem repostar campeão no mesmo dia: Lagos continua podendo ir ao TikTok.
+- Aprovação automática das 07h01: tratar os 2 TikToks do dia como os demais rascunhos.
+
 # ⚠️ REEL NORMAL + REEL DE TESTE — CRISTIANO, 26/12/2026 (substitui o 'só teste' de 24/12 abaixo)
 - Cristiano esperava DOIS posts no Instagram por imóvel: um Reel NORMAL (aparece na grade/seguidores) e um Reel de TESTE (não seguidores). Daqui para frente, cada imóvel no Instagram sai nos dois formatos, com VERSÕES DIFERENTES (gancho/ordem/música do acervo meta/ diferentes, para não ser vídeo repetido) e em horários diferentes dentro das janelas (ex.: normal 19:31 e teste 12h30-13h30, ou vice-versa). Normal: `{"type":"reel","shouldShareToFeed":true}`; teste: + `"trialReelGraduationStrategy":"automatic"`.
 - Conta como 2 Reels no dia (nunca 3). O Facebook pode repostar o Reel sozinho (via network): não duplicar o mesmo vídeo no FB.
