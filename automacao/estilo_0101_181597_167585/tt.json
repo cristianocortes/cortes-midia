@@ -1,0 +1,84 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Rasa • Armação dos Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "saida": "out/tt_mudo.mp4",
+ "musica_wav": "out/tt.wav",
+ "bpm": 108,
+ "gancho_tams": [
+  96,
+  96
+ ],
+ "gancho": "R$ 590 mil\nem Búzios",
+ "gancho_sub": "casa com piscina • mobiliada • Rasa",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/21.jpg",
+   "seg": 2.22,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/05.jpg",
+   "seg": 2.22,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Varanda"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/08.jpg",
+   "seg": 2.22,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Cozinha"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/19.jpg",
+   "seg": 2.22,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Suíte"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/24.jpg",
+   "seg": 2.22,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Churrasqueira"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/22.jpg",
+   "seg": 2.22,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Quintal gramado",
+   "sub": "condomínio fechado"
+  }
+ ],
+ "final": {
+  "titulo": "Casa duplex mobiliada",
+  "local": "Rasa • Armação dos Búzios-RJ",
+  "preco": "R$ 590.000",
+  "pergunta": "Morar ou fim de semana? Comenta 1 ou 2",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}

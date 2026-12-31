@@ -341,5 +341,11 @@
   "aprovacao": "Cristiano aprovou em 30/12 ~19h20 ('Aprovado'). Agendados com tag aprovado: TT 19:00 6b34e0c7131484acae750bf7, IG 19:31 6b34e0c883506ddadd37bd2e. Nada a fazer na 07h01.",
   "obs_2001": "Tarefa 20h01 (30/12): 31/12 tem anuncios de imoveis suspensos (pedido do Cristiano). Conferido no Buffer: TT 19:00 e IG 19:31 (Feliz 2027) agendados com tag aprovado. Nenhum post criado, sem Plano B. Grade de imoveis volta em 01/01 (tarefa 20h01 de 31/12).",
   "aprovacao_auto_0701": "31/12 07h01: nenhum rascunho de hoje pendente no Buffer (Feliz 2027 TT 19:00 e IG 19:31 ja aprovados pelo Cristiano em 30/12). Nada aprovado, sem notificacao."
+ },
+ "2027-01-01": {
+  "status": "PLANO B 20h01 (31/12): sem material do Cristiano. Dia da Regiao dos Lagos (alternancia) + 2o TikTok de Guapimirim (regra 30/12). Formato: IG teste + IG normal do imovel do dia, 2 TikToks, sem FB.",
+  "posts": "Rascunhos 'aguardando aprovacao': IG TESTE 12:32 6b36e4321ce30ac4b7bbeaf3 (181597), TT 14:00 6b36e433bb0f54f22d22dbb7 (181597), TT 19:00 6b36e433bb0f54f22d22dbb9 (167585), IG NORMAL 19:31 6b36e434e2ea5b48368e24d8 (181597). midia/2027-01-01/. Configs automacao/estilo_0101_181597_167585/.",
+  "confirmar": "167585: R$ 169.000 (ficha) x 'por apenas 180 mil' (titulo). 181597: 1 suite (ficha) x 3 suites (descricao).",
+  "checagem_48h": "Caneca Fina (29/12): IG normal 10.304 views/9,5 s/95 compart/26 salvos/4 coment (candidato a campeao), IG teste 1.889, TT 575/7 s. 179222 Buzios (30/12): IG teste 617/6,4 s, IG normal 253/5,1 s, TT 148/4,7 s (abaixo da metade da ref 450), 0 coment. Ajuste: 2o TikTok do dia (19h) de Guapimirim com preco surpresa (R$ 169 mil) no 1o quadro."
  }
 }

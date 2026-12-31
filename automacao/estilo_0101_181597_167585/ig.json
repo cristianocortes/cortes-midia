@@ -1,0 +1,104 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Rasa • Armação dos Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "saida": "out/ig_mudo.mp4",
+ "musica_wav": "out/ig.wav",
+ "bpm": 144,
+ "gancho_tams": [
+  84,
+  84
+ ],
+ "contagem": true,
+ "gancho": "Já vem mobiliada:\né só trazer a mala",
+ "gancho_sub": "Casa com piscina na Rasa, Búzios",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/20.jpg",
+   "seg": 2.5,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/01.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Casa duplex",
+   "sub": "condomínio fechado"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/07.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "entra_esq",
+   "texto": "Sala de jantar"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/11.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Cozinha equipada"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/18.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Quarto",
+   "sub": "Salva pra comparar depois"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/17.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Banheiro"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/25.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Churrasqueira"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/21.jpg",
+   "seg": 2.5,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Piscina privativa"
+  }
+ ],
+ "final": {
+  "titulo": "Casa duplex mobiliada • RGI",
+  "local": "Rasa • Armação dos Búzios-RJ",
+  "preco": "R$ 590.000",
+  "pergunta": "Piscina ou churrasqueira? Comenta 1 ou 2",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}

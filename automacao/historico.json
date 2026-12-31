@@ -757,6 +757,32 @@
    },
    "desempenho": {},
    "obs": "Casa duplex em condominio Tucuns, Armacao dos Buzios R$ 449.000; 2 suites; 3 vagas; churrasqueira; ~3 min da praia; nao aceita financiamento. Fotos com logo nova (LaMa ok). 30/12: IG teste abertura varanda/quintal + preco/praia (1 ou 2); TT preco no 1o quadro (SIM/NAO); IG normal POV + chute do preco."
+  },
+  "181597": {
+   "ultimo": {
+    "IG": "2027-01-01",
+    "TT": "2027-01-01"
+   },
+   "desempenho": {},
+   "obs_0101": "NOVO. Casa duplex mobiliada (porteira fechada) com piscina privativa em condominio, Rasa, Armacao dos Buzios, R$ 590.000, RGI, apta a financiamento (descricao). CONFIRMAR: ficha 3 dorm/1 suite x descricao 3 suites (usado '3 quartos'). Fotos 03/04 com TV ligada (fora); 04 com pe de pessoa (fora).",
+   "formatos_0101": {
+    "IG_teste": "12:32 trial 19,1 s; piscina (21) + 'Casa com piscina em Buzios por R$ 590 mil'; SIM/NAO; El_mismo_ritmo (meta 123)",
+    "TT": "14:00 16,8 s; piscina + 'R$ 590 mil em Buzios'; 1 ou 2 (morar ou fim de semana); Suns (tiktok 108)",
+    "IG_normal": "19:31 18,6 s; varanda c/ vista p/ piscina (20) + 'Ja vem mobiliada: e so trazer a mala'; 1 ou 2 (piscina ou churrasqueira) + contagem; To_The_Top (meta 144)"
+   }
+  },
+  "167585": {
+   "ultimo": {
+    "TT": "2027-01-01"
+   },
+   "desempenho": {},
+   "obs_0101": "NOVO. Casa 3 quartos, 90 m2, terreno 420 m2, Cadetes Fabres, Guapimirim. PRECO: ficha R$ 169.000 x titulo 'por apenas 180 mil' (usado R$ 169 mil, CONFIRMAR). R$ 1,9 mil/m2 (abaixo da media). Logo nova removida com LaMa (02,09,12,13 limpas).",
+   "formatos_0101": {
+    "TT": "19:00 18,3 s; terreno (07) + 'Casa com 3 quartos por R$ 169 mil'; barato ou caro?; Quiet_Morning_Air (tiktok 129)"
+   }
+  },
+  "canecafina": {
+   "campeao_0101": "IG normal 29/12 19:31: 10.304 views, 9,5 s, 95 compart., 26 salvos, 4 coment. (24x a ref 420) -> CANDIDATO A CAMPEAO; IG teste 1.889; TT 575."
   }
  },
  "campeoes": {

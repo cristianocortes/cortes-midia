@@ -1,0 +1,96 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Rasa • Armação dos Búzios-RJ",
+ "serie": "CÔRTES BÚZIOS",
+ "saida": "out/igt_mudo.mp4",
+ "musica_wav": "out/igt.wav",
+ "bpm": 123,
+ "gancho_tams": [
+  90,
+  90,
+  90
+ ],
+ "gancho": "Casa com piscina\nem Búzios\npor R$ 590 mil",
+ "gancho_sub": "Rasa • mobiliada • RGI",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/21.jpg",
+   "seg": 2.93,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/05.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Varanda"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/07.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Sala de jantar",
+   "sub": "teto de vidro"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/08.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Cozinha planejada"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/19.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Suíte"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/24.jpg",
+   "seg": 1.95,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Churrasqueira",
+   "sub": "Manda pra quem sonha com casa na praia"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w181597/orig/20.jpg",
+   "seg": 2.93,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Piscina privativa",
+   "sub": "vista da varanda"
+  }
+ ],
+ "final": {
+  "titulo": "Casa duplex mobiliada",
+  "local": "Rasa • Armação dos Búzios-RJ",
+  "preco": "R$ 590.000",
+  "pergunta": "Você moraria aqui? SIM ou NÃO",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Búzios pra vender?\nFale com a Côrtes"
+ }
+}

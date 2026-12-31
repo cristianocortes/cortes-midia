@@ -1,0 +1,92 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Cadetes Fabres • Guapimirim-RJ",
+ "saida": "out/tg_mudo.mp4",
+ "musica_wav": "out/tg.wav",
+ "bpm": 129,
+ "gancho_tams": [
+  92,
+  92
+ ],
+ "gancho": "Casa com 3 quartos\npor R$ 169 mil",
+ "gancho_sub": "Guapimirim • terreno de 420 m²",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w167585/orig/07.jpg",
+   "seg": 2.79,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w167585/orig/01.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Varanda frontal"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w167585/sel/limpa/02.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Sala"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w167585/sel/limpa/09.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Cozinha"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w167585/sel/limpa/12.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "3 quartos"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w167585/sel/limpa/13.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Banheiro"
+  },
+  {
+   "arquivo": "/tmp/claude-0/-home-claude/07ae403a-1a16-5879-8896-f385aee15057/scratchpad/w167585/orig/06.jpg",
+   "seg": 2.79,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Terreno de 420 m²",
+   "sub": "R$ 1,9 mil/m²: abaixo da média da região"
+  }
+ ],
+ "final": {
+  "titulo": "Casa • 3 quartos • 420 m²",
+  "local": "Cadetes Fabres • Guapimirim-RJ",
+  "preco": "R$ 169.000",
+  "pergunta": "R$ 169 mil: barato ou caro? Comenta",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}
