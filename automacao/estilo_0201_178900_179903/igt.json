@@ -1,0 +1,94 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Quinta Mariana • Guapimirim-RJ",
+ "saida": "out/igt_mudo.mp4",
+ "musica_wav": "out/igt.wav",
+ "bpm": 129,
+ "gancho_tams": [
+  92,
+  92
+ ],
+ "gancho": "Casa nova por\nR$ 560 mil",
+ "gancho_sub": "espaço gourmet • Guapimirim",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/19.jpg",
+   "seg": 2.79,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/10.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Sala",
+   "sub": "painel ripado"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/09.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Cozinha planejada"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/13.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Suíte",
+   "sub": "Salva pra comparar depois"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/04.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Jardim"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/02.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Terreno de 420 m²"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/17.jpg",
+   "seg": 2.79,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Espaço gourmet",
+   "sub": "churrasqueira + varanda coberta"
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • 2 quartos (1 suíte)",
+  "local": "Quinta Mariana • Guapimirim-RJ",
+  "preco": "R$ 560.000",
+  "pergunta": "Você moraria aqui? SIM ou NÃO",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

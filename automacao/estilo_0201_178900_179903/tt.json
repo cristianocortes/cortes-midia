@@ -1,0 +1,83 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Quinta Mariana • Guapimirim-RJ",
+ "saida": "out/tt_mudo.mp4",
+ "musica_wav": "out/tt.wav",
+ "bpm": 152,
+ "gancho_tams": [
+  96,
+  70
+ ],
+ "gancho": "R$ 560 mil\ncasa nova em Guapimirim",
+ "gancho_sub": "espaço gourmet • terreno de 420 m²",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/18.jpg",
+   "seg": 2.37,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/09.jpg",
+   "seg": 1.58,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Cozinha"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/10.jpg",
+   "seg": 1.58,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Sala"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/13.jpg",
+   "seg": 1.58,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Suíte"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/01.jpg",
+   "seg": 1.58,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Quintal gramado"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/19.jpg",
+   "seg": 2.37,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Churrasqueira",
+   "sub": "varanda coberta"
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • 2 quartos (1 suíte)",
+  "local": "Quinta Mariana • Guapimirim-RJ",
+  "preco": "R$ 560.000",
+  "pergunta": "Você moraria aqui? SIM ou NÃO",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

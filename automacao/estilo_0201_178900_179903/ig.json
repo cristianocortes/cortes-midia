@@ -1,0 +1,104 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Quinta Mariana • Guapimirim-RJ",
+ "saida": "out/ig_mudo.mp4",
+ "musica_wav": "out/ig.wav",
+ "bpm": 108,
+ "gancho_tams": [
+  80,
+  80
+ ],
+ "contagem": true,
+ "gancho": "Quanto você acha\nque essa casa custa?",
+ "gancho_sub": "casa nova 2025 • Guapimirim",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/17.jpg",
+   "seg": 2.5,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/01.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Casa térrea",
+   "sub": "construída em 2025"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/07.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "entra_esq",
+   "texto": "Ambientes integrados"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/08.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Cozinha planejada"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/12.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Armários planejados",
+   "sub": "Manda pra quem quer sair do aluguel"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/10.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Sala"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/16.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Varanda coberta"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m178900/limpa/18.jpg",
+   "seg": 2.5,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Espaço gourmet",
+   "sub": "com churrasqueira"
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • terreno 420 m²",
+  "local": "Quinta Mariana • Guapimirim-RJ",
+  "preco": "R$ 560.000",
+  "pergunta": "Acertou o preço? Comenta",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

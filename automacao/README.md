@@ -374,7 +374,7 @@ Antes de usar fotos, conferir também sombra/reflexo do fotógrafo (ex.: 169476 
 - 12/12 (Cristiano): captação = 7 anos de experiência; sem asterisco; cenas de 7-9 s (mais lento, pode passar de 60 s); letras grandes. ILUSTRAÇÕES (unDraw) REPROVADAS pelo Cristiano: captação sem figuras, só azul escuro + texto grande.
 
 ## LOGO NOVA com LaMa (12/12/2026) — melhor que o FSR
-- `pip install --break-system-packages torch torchvision && pip install --break-system-packages --no-deps simple-lama-inpainting` (modelo baixa do GitHub na 1ª vez).
+- `pip install --break-system-packages "torch==2.8.0" "torchvision==0.23.0" && pip install --break-system-packages --no-deps simple-lama-inpainting` (modelo baixa do GitHub na 1ª vez). 01/01/2027: torch 2.16 não tem mais `torch.jit.load` (LaMa quebra): fixar torch 2.8. Com 7 GB de RAM, não renderizar vídeo enquanto o LaMa roda (processo morto por falta de memória).
 - `python3 remover_logo_nova.py pasta --so-mascara && python3 remover_logo_lama.py pasta` (uma foto por vez; ~50 s/foto em CPU; rodar com nohup, o processo único estourava memória).
 - Sobra às vezes um pedacinho ciano no centro: 2ª passada com máscara de ciano (B-R>40, G-R>25, B>120) na caixa central + LaMa.
 - Mesma técnica tira objetos pedidos pelo Cristiano (ex.: cadeira azul e caixote do 102362): máscara retangular no objeto + LaMa no recorte. Só objetos soltos (cadeira, balde, caixote); nunca alterar o imóvel.

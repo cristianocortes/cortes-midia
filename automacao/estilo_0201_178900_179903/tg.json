@@ -1,0 +1,83 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Parada Ideal • Guapimirim-RJ",
+ "saida": "out/tg_mudo.mp4",
+ "musica_wav": "out/tg.wav",
+ "bpm": 136,
+ "gancho_tams": [
+  92,
+  92
+ ],
+ "gancho": "Casa com piscina\npor R$ 260 mil",
+ "gancho_sub": "Guapimirim • terreno de 906 m²",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @cristianocortes.imoveis",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "<pasta_de_trabalho>/c179903/orig/17.jpg",
+   "seg": 2.65,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m179903/limpa/03.jpg",
+   "seg": 1.76,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Churrasqueira"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m179903/limpa/08.jpg",
+   "seg": 1.76,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Sala"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m179903/limpa/15.jpg",
+   "seg": 1.76,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Varanda"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/m179903/limpa/02.jpg",
+   "seg": 1.76,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Terreno de esquina",
+   "sub": "906 m² • vista para a montanha"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c179903/orig/16.jpg",
+   "seg": 2.65,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Piscina privativa"
+  }
+ ],
+ "final": {
+  "titulo": "Casa com piscina • 906 m²",
+  "local": "Parada Ideal • Guapimirim-RJ",
+  "preco": "R$ 260.000",
+  "pergunta": "Piscina ou varanda? Comenta 1 ou 2",
+  "segue": "Segue @cristianocortes.imoveis",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}
