@@ -1,0 +1,103 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Parada Modelo • Guapimirim-RJ",
+ "saida": "out/b_ig_mudo.mp4",
+ "musica_wav": "out/b_ig.wav",
+ "bpm": 108,
+ "gancho_tams": [
+  80,
+  80
+ ],
+ "contagem": true,
+ "gancho": "Quanto você acha\nque essa casa custa?",
+ "gancho_sub": "casa nova • Parada Modelo",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 3
+ },
+ "fotos": [
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/04.jpg",
+   "seg": 2.5,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/07.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Varanda gourmet"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/15.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "entra_esq",
+   "texto": "Sala 2 ambientes"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/16.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Cozinha americana"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/17.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Quarto",
+   "sub": "Manda pra quem quer sair do aluguel"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/10.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "corte",
+   "texto": "Banheiro"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/14.jpg",
+   "seg": 1.67,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "whip",
+   "texto": "Churrasqueira"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/02.jpg",
+   "seg": 2.5,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "zoom",
+   "texto": "Casa recém-construída",
+   "sub": "documentação OK"
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • terreno 364 m²",
+  "local": "Parada Modelo • Guapimirim-RJ",
+  "preco": "R$ 390.000",
+  "pergunta": "Acertou o preço? Comenta",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}

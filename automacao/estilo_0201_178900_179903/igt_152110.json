@@ -1,0 +1,94 @@
+{
+ "preset": "medium",
+ "crf": 18,
+ "gancho_sub_tam": 46,
+ "capa_no_gancho": true,
+ "selo": "Parada Modelo • Guapimirim-RJ",
+ "saida": "out/b_igt_mudo.mp4",
+ "musica_wav": "out/b_igt.wav",
+ "bpm": 129,
+ "gancho_tams": [
+  92,
+  92
+ ],
+ "gancho": "Casa nova por\nR$ 390 mil",
+ "gancho_sub": "aceita financiamento • Guapimirim",
+ "segue_faixa": {
+  "texto": "TODO DIA UM IMÓVEL NOVO AQUI\nSegue @imobiliariacortes",
+  "cena": 2
+ },
+ "fotos": [
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/02.jpg",
+   "seg": 2.79,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/15.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Sala + cozinha americana"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/09.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "2 quartos",
+   "sub": "1 suíte"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/12.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "entra_dir",
+   "texto": "Porcelanato marmorizado",
+   "sub": "Salva pra comparar depois"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/04.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "corte",
+   "texto": "Quintal gramado"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/07.jpg",
+   "seg": 1.86,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": true,
+   "trans": "whip",
+   "texto": "Varanda gourmet"
+  },
+  {
+   "arquivo": "<pasta_de_trabalho>/c152110/orig/14.jpg",
+   "seg": 2.79,
+   "mov": "rodar",
+   "zoom": 0,
+   "rev": false,
+   "trans": "zoom",
+   "texto": "Churrasqueira",
+   "sub": "casa recém-construída"
+  }
+ ],
+ "final": {
+  "titulo": "Casa nova • 2 quartos (1 suíte)",
+  "local": "Parada Modelo • Guapimirim-RJ",
+  "preco": "R$ 390.000",
+  "pergunta": "Você moraria aqui? SIM ou NÃO",
+  "segue": "Segue a Côrtes: todo dia um imóvel novo",
+  "proprietario": "Tem imóvel em Guapimirim,\nMagé ou Teresópolis pra vender?\nFale com a Côrtes"
+ }
+}
