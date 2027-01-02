@@ -144,7 +144,8 @@
    "codigo": "175730",
    "imovel": "Casa nova Cotia R$ 369.000",
    "informado": "2026-12-01"
-  }
+  },
+  "178900 (02/01/2027)"
  ],
  "plano_semana_0212": {
   "02/12": "154218 V1: TT 18h, FB 19h30, IG 21h (agendados)",
@@ -788,17 +789,17 @@
    "campeao_0101": "IG normal 29/12 19:31: 10.304 views, 9,5 s, 95 compart., 26 salvos, 4 coment. (24x a ref 420) -> CANDIDATO A CAMPEAO; IG teste 1.889; TT 575."
   },
   "178900": {
+   "obs": "VENDIDO (Cristiano 02/01/2027 ~2h): fora do rodizio. Nao chegou a ser publicado (rascunhos de 02/01 trocados pelo 152110)."
+  },
+  "152110": {
    "ultimo": {
     "IG": "2027-01-02",
+    "FB": "2026-12-19",
     "TT": "2027-01-02"
    },
    "desempenho": {},
-   "obs_0201": "NOVO. Casa nova (2025) terrea, Quinta Mariana, Guapimirim, R$ 560.000; 121 m2 / terreno 420 m2; 2 dorm (1 suite); 3 vagas; espaco gourmet com churrasqueira e varanda coberta; armarios planejados. Logo nova removida com LaMa (13 fotos limpas; torch 2.8 - torch 2.16 nao tem torch.jit.load). Site diz '1 banheiro' mas fotos mostram mais de um: banheiros fora da tela.",
-   "formatos_0201": {
-    "IG_teste": "12:32, 18,3 s, abre gourmet (19), preco no gancho 'Casa nova por R$ 560 mil', SIM/NAO, Ritmo",
-    "TT": "14:00, 14,6 s, abre gourmet (18), preco no 1o quadro, SIM/NAO, Volcanic_Thrust",
-    "IG_normal": "19:31, 21,2 s, abre gourmet (17), chute do preco com contagem 3-2-1, Driftwood_Hymn"
-   }
+   "obs": "Casa nova Parada Modelo, Guapimirim R$ 390.000; 2 quartos (1 suite); varanda gourmet com churrasqueira; documentacao OK, aceita financiamento. Saiu 06/12 (videos do Cristiano) e 19/12.",
+   "formatos_0201": "NOVA RODADA no lugar do 178900 vendido. IG teste 12:32 (18,3 s, abre foto 02, 'Casa nova por R$ 390 mil', SIM/NAO, Ritmo); TT 14:00 (14,6 s, preco no 1o quadro, SIM/NAO, Volcanic_Thrust); IG normal 19:31 (21,2 s, abre foto 04, chute do preco com contagem, Driftwood_Hymn)."
   }
  },
  "campeoes": {
